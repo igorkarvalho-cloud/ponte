@@ -8,3 +8,5 @@ App web para aprender **inglês** (para quem fala português) ou **português br
 - O progresso fica salvo no próprio aparelho
 
 Feito por Igor Oliveira de Carvalho. Publicado com GitHub Pages.
+
+**Teste o app:** https://igorkarvalho-cloud.github.io/ponte/
