@@ -40,9 +40,9 @@ function registrarServiceWorker() {
 }
 
 function aplicarTema() {
-  const tema = db.perfilAtivo()?.config?.tema || 'auto';
-  if (tema === 'auto') delete document.documentElement.dataset.tema;
-  else document.documentElement.dataset.tema = tema;
+  // O visual padrão é o claro e colorido; o escuro só entra se a pessoa escolher nos Ajustes.
+  const tema = db.perfilAtivo()?.config?.tema;
+  document.documentElement.dataset.tema = tema === 'escuro' ? 'escuro' : 'claro';
 }
 
 /** Dados do perfil ativo prontos para as telas. */
@@ -659,7 +659,7 @@ function telaAjustes() {
 
     <section class="cartao">
       <strong>${esc(t('tema'))}</strong>
-      ${segmentos('tema', [['auto', t('temaAuto')], ['claro', t('temaClaro')], ['escuro', t('temaEscuro')]], p.config.tema)}
+      ${segmentos('tema', [['claro', t('temaClaro')], ['escuro', t('temaEscuro')]], p.config.tema === 'escuro' ? 'escuro' : 'claro')}
       <strong>${esc(t('meta'))}</strong>
       ${segmentos('meta', [1, 2, 3].map((n) => [n, t('porDia', { n })]), p.config.meta)}
     </section>
