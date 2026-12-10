@@ -76,7 +76,9 @@ function rota() {
   const [, nome = '', arg = ''] = (location.hash || '#/').split('/');
   const perfis = db.listarPerfis();
 
-  if (nome === 'novo' || !perfis.length) return telaBoasVindas();
+  // ?entrada no endereço (sem outra tela pedida) também abre a tela de entrada — útil para mostrar o app a alguém.
+  const pediuEntrada = new URLSearchParams(location.search).has('entrada') && !nome;
+  if (nome === 'novo' || pediuEntrada || !perfis.length) return telaBoasVindas();
   if (!db.perfilAtivo()) return telaPerfis();
 
   switch (nome) {
