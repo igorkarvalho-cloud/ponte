@@ -31,7 +31,7 @@ Pronto. A partir daí, cada vez que alguém abrir o app aparece na planilha.
 |---|---|
 | Nome · Aprendendo · Cadastro | quem é, qual idioma estuda, quando criou o perfil |
 | Último acesso | dia e hora da última vez que abriu o app |
-| Acessou hoje? | ✅ Sim (verde) ou — |
+| Acessou hoje? | caixinha ☑ marcada (verde) se entrou hoje |
 | Dias sem entrar | fica **vermelho** quando passa de 3 dias |
 | Dias de estudo · Verbos · Base | progresso no curso |
 | Total de acessos | quantos dias diferentes a pessoa entrou |

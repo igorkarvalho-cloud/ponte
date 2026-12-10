@@ -33,9 +33,13 @@ function configurar() {
   alunos.setConditionalFormatRules([
     SpreadsheetApp.newConditionalFormatRule().whenNumberGreaterThan(3)
       .setBackground('#fde8e3').setFontColor('#c2412d').setRanges([colDias]).build(),
-    SpreadsheetApp.newConditionalFormatRule().whenTextEqualTo('✅ Sim')
+    SpreadsheetApp.newConditionalFormatRule().whenFormulaSatisfied('=$F2=TRUE')
       .setBackground('#e2f5e8').setFontColor('#007a2e').setRanges([colHoje]).build()
   ]);
+
+  // "Acessou hoje?" vira caixinha ☑ (fórmula sem vírgula/ponto e vírgula: funciona em planilha em qualquer idioma).
+  // Também corrige linhas antigas que mostravam #ERROR!.
+  for (let linha = 2; linha <= alunos.getLastRow(); linha++) acessouHoje(alunos, linha);
 
   // apaga a aba vazia que vem com toda planilha nova ("Página1" / "Sheet1")
   ss.getSheets().forEach((aba) => {
@@ -79,7 +83,7 @@ function doPost(e) {
       alunos.getRange(linha, 2, 1, 2).setValues([[nome, aprendendo]]);
     }
     alunos.getRange(linha, 5).setValue(agora).setNumberFormat('dd/MM/yyyy HH:mm');
-    alunos.getRange(linha, 6).setFormula(`=IF(INT(E${linha})=TODAY(),"✅ Sim","—")`);
+    acessouHoje(alunos, linha);
     alunos.getRange(linha, 7).setFormula(`=TODAY()-INT(E${linha})`).setNumberFormat("0");
     alunos.getRange(linha, 8, 1, 4).setValues([[dias, verbos, base, total]]);
     return resposta('ok');
@@ -88,6 +92,11 @@ function doPost(e) {
   } finally {
     trava.releaseLock();
   }
+}
+
+/** Coluna F: caixinha marcada se o último acesso (coluna E) foi hoje. */
+function acessouHoje(alunos, linha) {
+  alunos.getRange(linha, 6).insertCheckboxes().setFormula(`=INT(E${linha})=TODAY()`).setHorizontalAlignment('center');
 }
 
 /** Abrir o endereço no navegador só mostra que está funcionando. */
