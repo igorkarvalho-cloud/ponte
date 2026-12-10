@@ -407,3 +407,11 @@ textarea.campo { resize: vertical; min-height: 96px; line-height: 1.4; }
 @media (max-width: 360px) {
   .grade-base { grid-template-columns: 1fr; }
 }
+
+/* apresentação do criador (tela de entrada) */
+.apresentacao { margin-top: 1rem; text-align: left; line-height: 1.55; }
+.apresentacao h2 { font-size: 1.05rem; margin: 0 0 .5rem; color: var(--destaque); }
+.apresentacao p { margin: 0 0 .7rem; }
+.apresentacao .assinatura { font-weight: 700; text-align: right; margin-bottom: .2rem; }
+.apresentacao details { margin-top: .6rem; border-top: 1px solid var(--borda); padding-top: .6rem; }
+.apresentacao summary { cursor: pointer; font-weight: 600; color: var(--destaque); margin-bottom: .5rem; }

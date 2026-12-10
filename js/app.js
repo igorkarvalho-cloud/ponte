@@ -138,6 +138,20 @@ function telaBoasVindas() {
         </div>
         <button class="btn btn-principal" type="submit" disabled>Começar · Start</button>
       </form>
+      <section class="cartao apresentacao" aria-labelledby="titulo-apresentacao">
+        <h2 id="titulo-apresentacao">Uma palavra do criador</h2>
+        <p>Olá! Eu sou o Igor e desenvolvi este app para ajudar quem quer aprender inglês ou português.</p>
+        <p>Criei esta metodologia a partir da minha própria experiência. Quando comecei a aprender minha segunda língua, tive muita dificuldade, porque os apps e sites de idiomas que eu usava não eram didáticos o suficiente para eu ter o progresso que desejava.</p>
+        <p>Garanto a você que, com a metodologia dos 100 verbos, você vai conseguir manter uma conversa em nível básico a intermediário. E, depois que a base do idioma estiver estruturada, vamos começar a construir os pilares que vão levar você à fluência.</p>
+        <p class="assinatura">— Igor</p>
+        <details lang="en">
+          <summary>A word from the creator (English)</summary>
+          <p>Hi! I'm Igor, and I built this app to help anyone who wants to learn English or Portuguese.</p>
+          <p>I created this method from my own experience. When I started learning my second language, I struggled a lot, because the language apps and websites I used weren't teaching in a way that helped me make the progress I wanted.</p>
+          <p>I promise that with the 100-verb method, you'll be able to hold a conversation at a basic to intermediate level. And once the foundation of the language is in place, we'll start building the pillars that will take you to fluency.</p>
+          <p class="assinatura">— Igor</p>
+        </details>
+      </section>
       <p class="sub centro">🔒 O progresso fica salvo só neste aparelho. · Progress stays on this device.</p>
     </div>`;
 
