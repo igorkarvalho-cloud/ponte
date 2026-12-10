@@ -12,6 +12,27 @@ const indices = { pt: null, en: null };
 let player = null;
 let atual = null; // { parar }
 
+/** Ícone de alto-falante (SVG) usado em todos os botões de ouvir. */
+export const ICONE_SOM = '<svg class="ico-som" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+  '<path d="M3.5 9.2v5.6h3.8l4.9 4.1V5.1L7.3 9.2z" fill="currentColor"/>' +
+  '<path class="onda onda1" d="M15.3 9a4.2 4.2 0 0 1 0 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>' +
+  '<path class="onda onda2" d="M18 6.3a8 8 0 0 1 0 11.4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
+
+// Animação ao tocar em qualquer botão de som + estado "tocando" enquanto a frase é falada.
+const SELETOR_SOM = '.btn-som, [data-falar], [data-falar-verbo], [data-tocar], [data-ouvir], [data-ouvir-tudo], [data-missao], [data-lento], .btn-audio';
+let ultimoBotao = null;
+if (typeof document !== 'undefined') {
+  document.addEventListener('click', (e) => {
+    const el = e.target.closest?.(SELETOR_SOM);
+    if (!el) return;
+    ultimoBotao = el;
+    el.classList.remove('pop');
+    void el.offsetWidth; // reinicia a animação
+    el.classList.add('pop');
+    setTimeout(() => el.classList.remove('pop'), 450);
+  }, true);
+}
+
 export const limparFrase = (frase) => String(frase).split('|').map((p) => p.trim()).filter(Boolean).join(' ');
 
 /** Carrega a lista de áudios gravados de um idioma. */
@@ -49,6 +70,14 @@ export function parar() {
  * Devolve uma Promise que termina quando o áudio acaba.
  */
 export function tocar(frase, idioma, opcoes = {}) {
+  const botao = ultimoBotao;
+  ultimoBotao = null;
+  document.querySelectorAll('.tocando').forEach((b) => b.classList.remove('tocando'));
+  if (botao) botao.classList.add('tocando');
+  return tocarFrase(frase, idioma, opcoes).finally(() => botao?.classList.remove('tocando'));
+}
+
+function tocarFrase(frase, idioma, opcoes) {
   parar();
   const texto = limparFrase(frase);
   const { velocidade = 1, lento = false, aoProgresso = () => {}, vozDoAparelho = false } = opcoes;

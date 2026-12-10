@@ -3,6 +3,7 @@
 // e vai destacando o bloco que está sendo falado.
 
 import { esc } from './util.js';
+import { ICONE_SOM } from './speech.js';
 
 const LANG = { pt: 'pt-BR', en: 'en-US' };
 
@@ -18,8 +19,8 @@ export function cartaoFrase(par, { alvo, nativo, t, rotulo = '', id }) {
         `<button class="bloco-txt" data-i="${i}">${esc(b)}</button>`).join(' ')}</p>
       <p class="glosa" aria-live="polite" hidden></p>
       <div class="acoes">
-        <button class="btn-mini" data-tocar aria-label="${esc(t('ouvir'))}">▶ ${esc(t('ouvir'))}</button>
-        <button class="btn-mini" data-tocar data-lento="1" aria-label="${esc(t('devagar'))}">🐢</button>
+        <button class="btn-mini btn-som" data-tocar aria-label="${esc(t('ouvir'))}">${ICONE_SOM}<span>${esc(t('ouvir'))}</span></button>
+        <button class="btn-mini btn-som btn-som-lento" data-tocar data-lento="1" aria-label="${esc(t('devagar'))}">🐢</button>
         <button class="btn-mini" data-traduzir aria-expanded="false">${esc(t('traducao'))}</button>
       </div>
       <p class="traducao-inteira" lang="${LANG[nativo]}" hidden>${esc(blocosDe(par[nativo]).join(' '))}</p>

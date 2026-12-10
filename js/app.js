@@ -8,7 +8,7 @@ import { cartaoFrase, ligarLeitor } from './reader.js';
 import { executar, construirPratica, construirRevisao, construirDesafio } from './lesson.js';
 import { montarConstrutor, montarCrescer, complementosDe, rotuloEstrutura, totalFrases } from './builder.js';
 import { registrar, devidos, aprendidas } from './srs.js';
-import { tocar, parar, carregarIndice, limparFrase } from './speech.js';
+import { tocar, parar, carregarIndice, limparFrase, ICONE_SOM } from './speech.js';
 import { talvezEnviar } from './relatorio.js';
 import { bannerInstalar, ligarBanner } from './instalar.js';
 
@@ -36,9 +36,9 @@ async function iniciar() {
 }
 
 function registrarServiceWorker() {
+  // O service worker atrapalhava os áudios no iPhone; aqui só removemos versões antigas que ficaram instaladas.
   if (!('serviceWorker' in navigator)) return;
-  if (location.protocol !== 'https:' && location.hostname !== 'localhost') return;
-  navigator.serviceWorker.register('sw.js').catch(() => { /* sem modo offline aqui */ });
+  navigator.serviceWorker.getRegistrations().then((rs) => rs.forEach((r) => r.update().catch(() => r.unregister()))).catch(() => {});
 }
 
 function aplicarTema() {
@@ -332,7 +332,7 @@ function telaInicio() {
     ${missao ? `
       <div class="cartao missao">
         <small>🎯 ${esc(t('missaoDia'))}</small>
-        <button class="frase-grande link" data-missao lang="${LANG[alvo]}">${esc(limparFrase(missao[alvo]))} 🔊</button>
+        <button class="frase-grande link" data-missao lang="${LANG[alvo]}">${esc(limparFrase(missao[alvo]))} <span class="som-inline">${ICONE_SOM}</span></button>
         <p class="traducao">${esc(limparFrase(missao[nativo]))}</p>
         <p class="sub">${esc(missao.contexto?.[nativo] || '')}</p>
         <button class="btn ${missaoFeita ? 'feito' : ''}" data-fiz ${missaoFeita ? 'disabled' : ''}>${esc(missaoFeita ? t('feita') : t('fiz'))}</button>
@@ -384,7 +384,7 @@ function telaBase(id) {
     <div class="cartao tabela-base">
       ${b.tabela[nativo].map(([a, c]) => `
         <button class="linha-tabela" data-falar="${esc(textoTabela(a))}">
-          <span lang="${LANG[alvo]}">🔊 ${esc(a)}</span><span>${esc(c)}</span>
+          <span lang="${LANG[alvo]}"><span class="som-inline">${ICONE_SOM}</span> ${esc(a)}</span><span>${esc(c)}</span>
         </button>`).join('')}
     </div>
     <ul class="dicas">${b.dicas[nativo].map((d) => `<li>${esc(d)}</li>`).join('')}</ul>
@@ -436,7 +436,7 @@ function telaVerbo(id) {
     <header class="verbo-topo">
       <span class="num-grande">${v.numero}</span>
       <div>
-        <h1 lang="${LANG[alvo]}">${esc(v[alvo])} <button class="btn-icone" data-falar-verbo aria-label="${esc(t('ouvir'))}">🔊</button></h1>
+        <h1 lang="${LANG[alvo]}">${esc(v[alvo])} <button class="btn-som btn-som-redondo" data-falar-verbo aria-label="${esc(t('ouvir'))}">${ICONE_SOM}</button></h1>
         <p class="traducao">${esc(v[nativo])}</p>
       </div>
       ${p.verbos[v.id] ? `<span class="selo-ok">✓ ${esc(t('estudado'))}</span>` : ''}
@@ -448,7 +448,7 @@ function telaVerbo(id) {
     ${v.nota?.[nativo] ? `<div class="dica"><span aria-hidden="true">💡</span> ${esc(v.nota[nativo])}</div>` : ''}
     <div class="linha-entre">
       <p class="sub">${esc(t('toqueBloco'))}</p>
-      <button class="btn-mini" data-ouvir-tudo>▶ ${esc(t('ouvirTudo'))}</button>
+      <button class="btn-mini btn-som" data-ouvir-tudo>${ICONE_SOM}<span>${esc(t('ouvirTudo'))}</span></button>
     </div>
     <div class="leitor">
       ${v.frases.map((f, k) => cartaoFrase(f, { alvo, nativo, t, id: `${v.id}-${k}`, rotulo: t('tempo.' + f.t) })).join('')}
@@ -462,10 +462,10 @@ function telaVerbo(id) {
   const botaoTudo = app.querySelector('[data-ouvir-tudo]');
   let tocandoTudo = false;
   botaoTudo.addEventListener('click', () => {
-    if (tocandoTudo) { leitor.pararTodos(); parar(); tocandoTudo = false; botaoTudo.textContent = `▶ ${t('ouvirTudo')}`; return; }
+    if (tocandoTudo) { leitor.pararTodos(); parar(); tocandoTudo = false; botaoTudo.innerHTML = `${ICONE_SOM}<span>${esc(t('ouvirTudo'))}</span>`; return; }
     tocandoTudo = true;
     botaoTudo.textContent = `■ ${t('parar')}`;
-    leitor.tocarTodos((ativo) => { if (!ativo) { tocandoTudo = false; botaoTudo.textContent = `▶ ${t('ouvirTudo')}`; } });
+    leitor.tocarTodos((ativo) => { if (!ativo) { tocandoTudo = false; botaoTudo.innerHTML = `${ICONE_SOM}<span>${esc(t('ouvirTudo'))}</span>`; } });
   });
 }
 
@@ -631,7 +631,7 @@ function telaProgresso() {
     <h2 class="subtitulo">${esc(t('errosRecentes'))}</h2>
     ${erros.length ? `<ul class="lista-frases">
       ${erros.map((er) => { sons.push(er[alvo]); return `<li><button class="item-frase" data-som="${sons.length - 1}">
-        <span class="icone" aria-hidden="true">🔊</span>
+        <span class="icone som-inline" aria-hidden="true">${ICONE_SOM}</span>
         <span><strong lang="${LANG[alvo]}">${esc(limparFrase(er[alvo]))}</strong><small>${esc(limparFrase(er[nativo]))}</small>
         ${er.resposta ? `<small class="riscado">${esc(t('voceDisse'))} ${esc(er.resposta)}</small>` : ''}</span>
       </button></li>`; }).join('')}

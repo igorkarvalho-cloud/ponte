@@ -3,6 +3,7 @@
 // a parte trocada aparece destacada, com tradução e áudio.
 
 import { esc } from './util.js';
+import { ICONE_SOM } from './speech.js';
 
 const LANG = { pt: 'pt-BR', en: 'en-US' };
 
@@ -50,7 +51,7 @@ export function montarConstrutor(el, estrutura, complementos, opcoes) {
         <p class="frase-grande"></p>
         <p class="traducao"></p>
         <div class="audio">
-          <button class="btn btn-audio" data-falar>🔊 ${esc(t('ouvirBtn'))}</button>
+          <button class="btn btn-audio btn-som" data-falar>${ICONE_SOM}<span>${esc(t('ouvirBtn'))}</span></button>
           <button class="btn btn-audio btn-lento" data-falar data-lento="1">🐢 ${esc(t('devagar'))}</button>
         </div>
       </div>
@@ -141,7 +142,7 @@ export function montarCrescer(el, cadeias, opcoes) {
         <p class="frase-grande">${camadaDestacada(anterior?.[alvo], atual[alvo], LANG[alvo])}</p>
         <p class="traducao">${camadaDestacada(anterior?.[nativo], atual[nativo], LANG[nativo])}</p>
         <div class="audio">
-          <button class="btn btn-audio" data-ouvir>▶ ${esc(t('ouvir'))}</button>
+          <button class="btn btn-audio btn-som" data-ouvir>${ICONE_SOM}<span>${esc(t('ouvir'))}</span></button>
           <button class="btn btn-audio btn-lento" data-ouvir data-lento="1">🐢</button>
         </div>
         ${n < cadeia.length - 1

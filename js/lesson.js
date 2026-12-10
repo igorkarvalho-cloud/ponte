@@ -3,7 +3,7 @@
 
 import { esc, embaralhar, sortear } from './util.js';
 import { corrigir, semelhanca } from './check.js';
-import { tocar, ouvir, temMicrofone, parar, limparFrase } from './speech.js';
+import { tocar, ouvir, temMicrofone, parar, limparFrase, ICONE_SOM } from './speech.js';
 import { blocosDe } from './reader.js';
 
 const LANG = { pt: 'pt-BR', en: 'en-US' };
@@ -122,7 +122,7 @@ export function telaRepetir(par) {
           ${fraseEmBlocos(par[alvo], alvo)}
           <p class="traducao">${esc(limparFrase(par[nativo]))}</p>
           <div class="audio">
-            <button class="btn btn-audio" data-ouvir>▶ ${esc(t('ouvir'))}</button>
+            <button class="btn btn-audio btn-som" data-ouvir>${ICONE_SOM}<span>${esc(t('ouvir'))}</span></button>
             <button class="btn btn-audio btn-lento" data-lento>🐢</button>
             <button class="btn btn-audio" data-pedacos>${esc(t('pedacos'))}</button>
           </div>
