@@ -1,0 +1,324 @@
+{
+  "verbos": [
+    {
+      "id": "sell", "en": "sell", "pt": "vender",
+      "formas": { "en": "sell · sells · sold · selling", "pt": "vendo · vende · vendi · vendendo" },
+      "nota": {
+        "en": "Regular -er verb: vendo, vende, vendi. \"À venda\" = for sale.",
+        "pt": "\"Sell\" no passado: \"sold\". \"Sold out\" = esgotado."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My uncle sells | homemade cakes | to people in the neighborhood.", "pt": "Meu tio vende | bolo caseiro | pro pessoal do bairro." },
+        { "t": "agora", "en": "They're selling | everything at half price | this weekend.", "pt": "Eles tão vendendo | tudo pela metade do preço | nesse fim de semana." },
+        { "t": "passado", "en": "We sold our old car | and bought | a smaller one.", "pt": "A gente vendeu nosso carro velho | e comprou | um menor." },
+        { "t": "futuro", "en": "I'm going to sell | my old phone | online.", "pt": "Eu vou vender | meu celular antigo | pela internet." },
+        { "t": "nao", "en": "Sorry, | we don't sell | cigarettes here.", "pt": "Desculpa, | a gente não vende | cigarro aqui." },
+        { "t": "pergunta", "en": "Do you sell | phone chargers? | Mine just broke.", "pt": "Vocês vendem | carregador de celular? | O meu acabou de quebrar." }
+      ]
+    },
+    {
+      "id": "find", "en": "find", "pt": "achar / encontrar",
+      "formas": { "en": "find · finds · found · finding", "pt": "acho · acha · achei · encontrei" },
+      "nota": {
+        "en": "\"Achar\" means both \"to find\" and \"to think\" (opinion). Context tells you which.",
+        "pt": "\"Find\" no passado: \"found\". \"Find out\" = descobrir."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I always find | good deals | at that store.", "pt": "Eu sempre acho | promoções boas | naquela loja." },
+        { "t": "agora", "en": "I'm finding it hard | to wake up early | in the winter.", "pt": "Tá sendo difícil | acordar cedo | no inverno." },
+        { "t": "passado", "en": "I found | your keys | under the couch.", "pt": "Eu achei | suas chaves | embaixo do sofá." },
+        { "t": "futuro", "en": "Don't worry, | we're going to find | a solution together.", "pt": "Não se preocupa, | a gente vai encontrar | uma solução juntos." },
+        { "t": "nao", "en": "I can't find | my phone, | can you call me?", "pt": "Não tô achando | meu celular, | você pode me ligar?" },
+        { "t": "pergunta", "en": "Where can I find | a good Brazilian restaurant | around here?", "pt": "Onde eu encontro | um bom restaurante brasileiro | por aqui?" }
+      ]
+    },
+    {
+      "id": "lose", "en": "lose", "pt": "perder",
+      "formas": { "en": "lose · loses · lost · losing", "pt": "perco · perde · perdi · perdendo" },
+      "nota": {
+        "en": "\"Perder\" also means to miss (a bus, a flight): \"perdi o ônibus\".",
+        "pt": "\"Lose\" é perder algo; \"miss\" é perder o ônibus ou um evento. Passado: \"lost\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I always lose | my sunglasses, | I've bought five this year.", "pt": "Eu sempre perco | meus óculos de sol, | já comprei cinco esse ano." },
+        { "t": "agora", "en": "We're losing | so much time | in this traffic.", "pt": "A gente tá perdendo | muito tempo | nesse trânsito." },
+        { "t": "passado", "en": "I lost my wallet | on the subway | and someone found it.", "pt": "Eu perdi minha carteira | no metrô | e alguém achou." },
+        { "t": "futuro", "en": "If we don't hurry, | we're going to lose | our reservation.", "pt": "Se a gente não se apressar, | vai perder | a reserva." },
+        { "t": "nao", "en": "Don't lose | this paper, | it's really important.", "pt": "Não perde | esse papel, | é muito importante." },
+        { "t": "pergunta", "en": "Did your team lose | again? | That's the third time this month.", "pt": "Seu time perdeu | de novo? | É a terceira vez esse mês." }
+      ]
+    },
+    {
+      "id": "use", "en": "use", "pt": "usar",
+      "formas": { "en": "use · uses · used · using", "pt": "uso · usa · usei · usando" },
+      "nota": {
+        "en": "Regular -ar verb. \"Usar\" is also \"to wear\": \"ela usa óculos\".",
+        "pt": "\"Used to\" + verbo = costumava: \"I used to live in Rio\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I use this app | every day | on my way to work.", "pt": "Eu uso esse aplicativo | todo dia | no caminho pro trabalho." },
+        { "t": "agora", "en": "Is anyone using | this chair? | Can I take it?", "pt": "Alguém tá usando | essa cadeira? | Posso pegar?" },
+        { "t": "passado", "en": "I used | all the milk | for the cake, sorry.", "pt": "Eu usei | todo o leite | pro bolo, desculpa." },
+        { "t": "futuro", "en": "I'm going to use | my day off | to clean the house.", "pt": "Eu vou usar | minha folga | pra limpar a casa." },
+        { "t": "nao", "en": "I don't use | social media | as much as before.", "pt": "Eu não uso | rede social | tanto quanto antes." },
+        { "t": "pergunta", "en": "Can I use | your bathroom? | It's kind of urgent.", "pt": "Posso usar | seu banheiro? | É meio urgente." }
+      ]
+    },
+    {
+      "id": "put", "en": "put", "pt": "colocar / pôr",
+      "formas": { "en": "put · puts · put · putting", "pt": "coloco · coloca · coloquei · colocando" },
+      "nota": {
+        "en": "In speech, \"colocar\" or \"botar\" are more common than \"pôr\".",
+        "pt": "\"Put\" é igual no presente e no passado. \"Put on\" = vestir: \"put on a jacket\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I always put | my keys | in the same place.", "pt": "Eu sempre coloco | minhas chaves | no mesmo lugar." },
+        { "t": "agora", "en": "I'm putting | the kids to bed, | I'll call you in ten minutes.", "pt": "Tô colocando | as crianças pra dormir, | te ligo em dez minutos." },
+        { "t": "passado", "en": "Where did you put | the remote? | I can't find it.", "pt": "Onde você colocou | o controle? | Não tô achando." },
+        { "t": "futuro", "en": "I'm going to put | some music on, | is that okay?", "pt": "Vou colocar | uma música, | tudo bem?" },
+        { "t": "nao", "en": "Don't put | sugar in my coffee, | please.", "pt": "Não coloca | açúcar no meu café, | por favor." },
+        { "t": "pergunta", "en": "Can you put | this in the fridge | for me?", "pt": "Você pode colocar | isso na geladeira | pra mim?" }
+      ]
+    },
+    {
+      "id": "open", "en": "open", "pt": "abrir",
+      "formas": { "en": "open · opens · opened · opening", "pt": "abro · abre · abri · abrindo" },
+      "nota": {
+        "en": "\"Aberto\" = open; \"fechado\" = closed. You'll see both on every store door.",
+        "pt": "\"Open\" também é adjetivo: \"The store is open\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "The bakery opens | at six | every morning.", "pt": "A padaria abre | às seis | toda manhã." },
+        { "t": "agora", "en": "They're opening | a new gym | on my street.", "pt": "Tão abrindo | uma academia nova | na minha rua." },
+        { "t": "passado", "en": "I opened the window | because it was | so hot in here.", "pt": "Eu abri a janela | porque tava | muito quente aqui." },
+        { "t": "futuro", "en": "I'm going to open | a bank account | next week.", "pt": "Eu vou abrir | uma conta no banco | semana que vem." },
+        { "t": "nao", "en": "Don't open | the door | for strangers.", "pt": "Não abre | a porta | pra estranhos." },
+        { "t": "pergunta", "en": "What time does the store open | on Sundays?", "pt": "Que horas a loja abre | no domingo?" }
+      ]
+    },
+    {
+      "id": "close", "en": "close", "pt": "fechar",
+      "formas": { "en": "close · closes · closed · closing", "pt": "fecho · fecha · fechei · fechando" },
+      "nota": {
+        "en": "\"Fechado!\" is also slang for \"Deal!\".",
+        "pt": "\"Close\" (verbo) se pronuncia com \"z\"; \"close\" (perto) com \"s\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "The supermarket closes | at ten | on weekdays.", "pt": "O mercado fecha | às dez | durante a semana." },
+        { "t": "agora", "en": "Hurry up, | they're closing | the doors!", "pt": "Corre, | eles tão fechando | as portas!" },
+        { "t": "passado", "en": "Did you close | the windows | before we left?", "pt": "Você fechou | as janelas | antes da gente sair?" },
+        { "t": "futuro", "en": "I'm going to close | my eyes | for five minutes.", "pt": "Eu vou fechar | os olhos | por cinco minutinhos." },
+        { "t": "nao", "en": "Don't close | the door, | the cat is still outside.", "pt": "Não fecha | a porta, | o gato ainda tá lá fora." },
+        { "t": "pergunta", "en": "Could you close | the window? | It's getting cold.", "pt": "Você pode fechar | a janela? | Tá ficando frio." }
+      ]
+    },
+    {
+      "id": "start", "en": "start", "pt": "começar",
+      "formas": { "en": "start · starts · started · starting", "pt": "começo · começa · comecei · começando" },
+      "nota": {
+        "en": "\"Começar a\" + verb: \"comecei a estudar\". Note the spelling change: \"comecei\".",
+        "pt": "\"Start\" e \"begin\" são quase iguais. \"Start\" é mais comum na fala."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I start work | at seven, | so I wake up at five.", "pt": "Eu começo a trabalhar | às sete, | então acordo às cinco." },
+        { "t": "agora", "en": "It's starting to rain, | let's go inside.", "pt": "Tá começando a chover, | vamos entrar." },
+        { "t": "passado", "en": "I started | learning English | three months ago.", "pt": "Eu comecei | a aprender inglês | três meses atrás." },
+        { "t": "futuro", "en": "The movie is going to start | in five minutes, | turn off your phone.", "pt": "O filme vai começar | em cinco minutos, | desliga o celular." },
+        { "t": "nao", "en": "Don't start | eating yet, | we're waiting for grandma.", "pt": "Não começa | a comer ainda, | a gente tá esperando a vó." },
+        { "t": "pergunta", "en": "When do you start | your new job? | Are you excited?", "pt": "Quando você começa | no emprego novo? | Tá animado?" }
+      ]
+    },
+    {
+      "id": "finish", "en": "finish", "pt": "terminar / acabar",
+      "formas": { "en": "finish · finishes · finished · finishing", "pt": "termino · termina · terminei · terminando" },
+      "nota": {
+        "en": "\"Acabar\" is very common too: \"acabei\" = \"I'm done\". \"Acabou!\" = \"It's over!\" or \"It's all gone!\".",
+        "pt": "\"Finish\" + verbo com -ing: \"finish eating\". \"I'm done\" = terminei."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I usually finish work | around five | and go straight home.", "pt": "Eu normalmente termino o trabalho | lá pelas cinco | e vou direto pra casa." },
+        { "t": "agora", "en": "I'm finishing | my homework, | I'll be there in ten minutes.", "pt": "Tô terminando | a lição, | chego aí em dez minutos." },
+        { "t": "passado", "en": "We finished | the whole pizza | in fifteen minutes.", "pt": "A gente acabou | com a pizza inteira | em quinze minutos." },
+        { "t": "futuro", "en": "I'm going to finish this | and then | we can go out.", "pt": "Eu vou terminar isso | e depois | a gente pode sair." },
+        { "t": "nao", "en": "I didn't finish | the book | because it was boring.", "pt": "Eu não terminei | o livro | porque era chato." },
+        { "t": "pergunta", "en": "Are you finished | with your plate, | or are you still eating?", "pt": "Você já terminou | o prato, | ou ainda tá comendo?" }
+      ]
+    },
+    {
+      "id": "stop", "en": "stop", "pt": "parar",
+      "formas": { "en": "stop · stops · stopped · stopping", "pt": "paro · para · parei · parando" },
+      "nota": {
+        "en": "\"Parar de\" + verb = to stop doing something: \"parei de fumar\". \"Para!\" = \"Stop it!\".",
+        "pt": "\"Stop\" + verbo com -ing: \"stop smoking\". \"Bus stop\" = ponto de ônibus."
+      },
+      "frases": [
+        { "t": "rotina", "en": "This bus stops | right in front | of my house.", "pt": "Esse ônibus para | bem na frente | da minha casa." },
+        { "t": "agora", "en": "I'm trying to stop | drinking soda, | but it's hard.", "pt": "Tô tentando parar | de tomar refrigerante, | mas é difícil." },
+        { "t": "passado", "en": "It finally stopped raining, | let's go | for a walk.", "pt": "Finalmente parou de chover, | vamos | dar uma volta." },
+        { "t": "futuro", "en": "We're going to stop | for gas | on the way.", "pt": "A gente vai parar | pra abastecer | no caminho." },
+        { "t": "nao", "en": "Don't stop | now, | you're doing great!", "pt": "Não para | agora, | você tá indo muito bem!" },
+        { "t": "pergunta", "en": "Can you stop | here, please? | This is my building.", "pt": "Você pode parar | aqui, por favor? | É o meu prédio." }
+      ]
+    },
+    {
+      "id": "wait", "en": "wait", "pt": "esperar",
+      "formas": { "en": "wait · waits · waited · waiting", "pt": "espero · espera · esperei · esperando" },
+      "nota": {
+        "en": "\"Espera aí!\" = \"Hold on!\". \"Esperar\" also means \"to hope\".",
+        "pt": "\"Wait for\" + pessoa ou coisa: \"wait for the bus\". \"Hold on\" = espera aí."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I always wait | for my wife | after her shift.", "pt": "Eu sempre espero | minha esposa | depois do turno dela." },
+        { "t": "agora", "en": "I'm waiting for you | in front of the store, | where are you?", "pt": "Tô te esperando | na frente da loja, | cadê você?" },
+        { "t": "passado", "en": "We waited | almost an hour | for a table.", "pt": "A gente esperou | quase uma hora | por uma mesa." },
+        { "t": "futuro", "en": "I'm going to wait | until the weekend | to decide.", "pt": "Eu vou esperar | até o fim de semana | pra decidir." },
+        { "t": "nao", "en": "Don't wait for me | for dinner, | I'm going to be late.", "pt": "Não me espera | pro jantar, | vou chegar tarde." },
+        { "t": "pergunta", "en": "Can you wait | five more minutes? | I'm almost ready.", "pt": "Você pode esperar | mais cinco minutos? | Tô quase pronto." }
+      ]
+    },
+    {
+      "id": "stay", "en": "stay", "pt": "ficar",
+      "formas": { "en": "stay · stays · stayed · staying", "pt": "fico · fica · fiquei · ficando" },
+      "nota": {
+        "en": "\"Ficar\" is everywhere: to stay, to become (\"ficar nervoso\") and to be located (\"onde fica?\").",
+        "pt": "\"Stay\" = ficar num lugar. \"Stay at\" um hotel: \"We stayed at a hotel\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "On Sundays | I usually stay home | and rest.", "pt": "No domingo | eu normalmente fico em casa | e descanso." },
+        { "t": "agora", "en": "We're staying | at my aunt's house | for the holidays.", "pt": "A gente tá ficando | na casa da minha tia | nas festas." },
+        { "t": "passado", "en": "We stayed | at a small hotel | near the beach.", "pt": "A gente ficou | num hotelzinho | perto da praia." },
+        { "t": "futuro", "en": "I'm going to stay | a little longer, | the party is great.", "pt": "Eu vou ficar | mais um pouco, | a festa tá ótima." },
+        { "t": "nao", "en": "I can't stay | for dinner, | I have to work early tomorrow.", "pt": "Não posso ficar | pro jantar, | tenho que trabalhar cedo amanhã." },
+        { "t": "pergunta", "en": "How long are you going to stay | in Brazil?", "pt": "Quanto tempo você vai ficar | no Brasil?" }
+      ]
+    },
+    {
+      "id": "leave", "en": "leave", "pt": "sair / deixar / ir embora",
+      "formas": { "en": "leave · leaves · left · leaving", "pt": "saio · sai · saí · deixei" },
+      "nota": {
+        "en": "\"Sair\" = to leave a place; \"deixar\" = to leave something behind; \"ir embora\" = to go away, head home.",
+        "pt": "\"Leave\" = sair, ir embora ou deixar. Passado: \"left\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I leave the house | at six thirty | every morning.", "pt": "Eu saio de casa | às seis e meia | toda manhã." },
+        { "t": "agora", "en": "I'm leaving now, | see you | tomorrow!", "pt": "Tô indo embora, | até | amanhã!" },
+        { "t": "passado", "en": "I left my umbrella | at the restaurant, | I need to go back.", "pt": "Eu deixei meu guarda-chuva | no restaurante, | preciso voltar." },
+        { "t": "futuro", "en": "The train is going to leave | in five minutes, | let's run!", "pt": "O trem vai sair | em cinco minutos, | vamos correr!" },
+        { "t": "nao", "en": "Please don't leave | without saying goodbye.", "pt": "Por favor, não vai embora | sem se despedir." },
+        { "t": "pergunta", "en": "What time | are you leaving | tomorrow?", "pt": "Que horas | você vai sair | amanhã?" }
+      ]
+    },
+    {
+      "id": "arrive", "en": "arrive", "pt": "chegar",
+      "formas": { "en": "arrive · arrives · arrived · arriving", "pt": "chego · chega · cheguei · chegando" },
+      "nota": {
+        "en": "\"Chegar em\" in speech: \"cheguei em casa\". \"Tô chegando!\" = \"I'm almost there!\".",
+        "pt": "\"Arrive at\" um lugar, \"arrive in\" uma cidade. Na fala, \"get to\" é mais comum: \"I got home\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "The mail usually arrives | around noon.", "pt": "O correio normalmente chega | lá pelo meio-dia." },
+        { "t": "agora", "en": "I'm almost there, | I'm arriving | in five minutes.", "pt": "Tô quase aí, | chego | em cinco minutos." },
+        { "t": "passado", "en": "We arrived | at the airport | two hours early.", "pt": "A gente chegou | no aeroporto | duas horas antes." },
+        { "t": "futuro", "en": "My parents are going to arrive | on Friday | and stay for two weeks.", "pt": "Meus pais vão chegar | na sexta | e ficar duas semanas." },
+        { "t": "nao", "en": "The package didn't arrive yet, | I'm going to call | the company.", "pt": "O pacote ainda não chegou, | vou ligar | pra empresa." },
+        { "t": "pergunta", "en": "What time | does your flight arrive?", "pt": "Que horas | seu voo chega?" }
+      ]
+    },
+    {
+      "id": "meet", "en": "meet", "pt": "conhecer / encontrar",
+      "formas": { "en": "meet · meets · met · meeting", "pt": "conheço · encontra · conheci · encontrando" },
+      "nota": {
+        "en": "Meeting someone for the first time is \"conhecer\"; meeting up with a friend is \"encontrar\".",
+        "pt": "\"Meet\" = conhecer alguém pela primeira vez ou se encontrar. \"Nice to meet you!\" = prazer!"
+      },
+      "frases": [
+        { "t": "rotina", "en": "We meet for coffee | every Saturday morning | near the park.", "pt": "A gente se encontra pra um café | todo sábado de manhã | perto do parque." },
+        { "t": "agora", "en": "I'm meeting my friends | for dinner, | do you want to come?", "pt": "Vou encontrar meus amigos | pra jantar, | quer vir?" },
+        { "t": "passado", "en": "We met | at a friend's party | five years ago.", "pt": "A gente se conheceu | numa festa de um amigo | cinco anos atrás." },
+        { "t": "futuro", "en": "You're going to meet | my parents | on Sunday.", "pt": "Você vai conhecer | meus pais | no domingo." },
+        { "t": "nao", "en": "I still haven't met | your new boyfriend.", "pt": "Eu ainda não conheci | seu namorado novo." },
+        { "t": "pergunta", "en": "Where do you want to meet? | At the station?", "pt": "Onde você quer se encontrar? | Na estação?" }
+      ]
+    },
+    {
+      "id": "visit", "en": "visit", "pt": "visitar / conhecer",
+      "formas": { "en": "visit · visits · visited · visiting", "pt": "visito · visita · visitei · visitando" },
+      "nota": {
+        "en": "To visit a place for the first time, Brazilians often say \"conhecer\": \"quero conhecer o Rio\".",
+        "pt": "\"Visit\" serve para pessoas e lugares: \"visit my parents\", \"visit Paris\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I visit my grandparents | once a month, | they love it.", "pt": "Eu visito meus avós | uma vez por mês, | eles adoram." },
+        { "t": "agora", "en": "My cousins are visiting | from Brazil, | so the house is full.", "pt": "Meus primos tão visitando | do Brasil, | então a casa tá cheia." },
+        { "t": "passado", "en": "We visited | so many museums | in Washington.", "pt": "A gente visitou | muitos museus | em Washington." },
+        { "t": "futuro", "en": "Next year | I'm going to visit | Salvador for the first time.", "pt": "No ano que vem | eu vou conhecer | Salvador pela primeira vez." },
+        { "t": "nao", "en": "We didn't visit | the Statue of Liberty, | the line was too long.", "pt": "A gente não visitou | a Estátua da Liberdade, | a fila tava enorme." },
+        { "t": "pergunta", "en": "Have you ever visited | Brazil? | You would love it.", "pt": "Você já foi | pro Brasil? | Você ia amar." }
+      ]
+    },
+    {
+      "id": "travel", "en": "travel", "pt": "viajar",
+      "formas": { "en": "travel · travels · traveled · traveling", "pt": "viajo · viaja · viajei · viajando" },
+      "nota": {
+        "en": "Regular -ar verb. \"Viagem\" (noun) = trip. \"Boa viagem!\" = \"Have a good trip!\".",
+        "pt": "\"Travel\" é o verbo; \"trip\" é a viagem: \"a business trip\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I travel | for work | about twice a month.", "pt": "Eu viajo | a trabalho | umas duas vezes por mês." },
+        { "t": "agora", "en": "She's traveling | around Europe | with her friends.", "pt": "Ela tá viajando | pela Europa | com as amigas." },
+        { "t": "passado", "en": "We traveled | by car | from Rio to Bahia.", "pt": "A gente viajou | de carro | do Rio pra Bahia." },
+        { "t": "futuro", "en": "We're going to travel | together | in the summer.", "pt": "A gente vai viajar | junto | no verão." },
+        { "t": "nao", "en": "I don't like traveling | by bus, | it takes forever.", "pt": "Eu não gosto de viajar | de ônibus, | demora demais." },
+        { "t": "pergunta", "en": "Where are you traveling | for New Year's?", "pt": "Pra onde você vai viajar | no Ano Novo?" }
+      ]
+    },
+    {
+      "id": "drive", "en": "drive", "pt": "dirigir",
+      "formas": { "en": "drive · drives · drove · driving", "pt": "dirijo · dirige · dirigi · dirigindo" },
+      "nota": {
+        "en": "Spelling change: \"eu dirijo\". \"Carteira de motorista\" = driver's license.",
+        "pt": "\"Drive\" no passado: \"drove\". \"Drive someone\" = levar de carro: \"I'll drive you home\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I drive to work | because the bus | takes too long.", "pt": "Eu vou de carro pro trabalho | porque o ônibus | demora demais." },
+        { "t": "agora", "en": "I can't talk, | I'm driving, | I'll call you later.", "pt": "Não posso falar, | tô dirigindo, | te ligo depois." },
+        { "t": "passado", "en": "We drove | for six hours | to get to the mountains.", "pt": "A gente dirigiu | seis horas | pra chegar nas montanhas." },
+        { "t": "futuro", "en": "Don't worry, | I'm going to drive you | home after the party.", "pt": "Não se preocupa, | eu vou te levar | pra casa depois da festa." },
+        { "t": "nao", "en": "I don't drive | in the city, | the traffic is crazy.", "pt": "Eu não dirijo | na cidade, | o trânsito é uma loucura." },
+        { "t": "pergunta", "en": "Do you know how to drive? | I can teach you.", "pt": "Você sabe dirigir? | Eu posso te ensinar." }
+      ]
+    },
+    {
+      "id": "walk", "en": "walk", "pt": "andar / caminhar",
+      "formas": { "en": "walk · walks · walked · walking", "pt": "ando · anda · andei · andando" },
+      "nota": {
+        "en": "\"Ir a pé\" = to walk somewhere. \"Dar uma volta\" = to go for a walk.",
+        "pt": "\"Walk\" = andar a pé. \"Go for a walk\" = dar uma volta. O \"l\" não se pronuncia."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I walk my daughter | to school | every morning.", "pt": "Eu levo minha filha a pé | pra escola | toda manhã." },
+        { "t": "agora", "en": "I'm walking home | from the station, | I'll be there soon.", "pt": "Tô voltando a pé | da estação, | chego logo." },
+        { "t": "passado", "en": "We walked | along the beach | until the sun went down.", "pt": "A gente caminhou | pela praia | até o sol se pôr." },
+        { "t": "futuro", "en": "It's close, | we're going to walk, | no need for a taxi.", "pt": "É perto, | a gente vai a pé, | não precisa de táxi." },
+        { "t": "nao", "en": "Don't walk | alone here | at night.", "pt": "Não anda | sozinho aqui | à noite." },
+        { "t": "pergunta", "en": "Do you want to go | for a walk | after dinner?", "pt": "Você quer | dar uma volta | depois do jantar?" }
+      ]
+    },
+    {
+      "id": "run", "en": "run", "pt": "correr",
+      "formas": { "en": "run · runs · ran · running", "pt": "corro · corre · corri · correndo" },
+      "nota": {
+        "en": "Regular -er verb. \"Corre!\" = \"Hurry!\". \"Correr atrás\" = to chase, or to work hard for something.",
+        "pt": "\"Run\" no passado: \"ran\". \"Run out of\" = ficar sem: \"We ran out of milk\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I run | in the park | three times a week.", "pt": "Eu corro | no parque | três vezes por semana." },
+        { "t": "agora", "en": "I'm running late, | start without me!", "pt": "Tô atrasado, | começa sem mim!" },
+        { "t": "passado", "en": "We ran out of coffee, | can you buy some | on your way home?", "pt": "Acabou o café, | você pode comprar | no caminho pra casa?" },
+        { "t": "futuro", "en": "I'm going to run | my first race | in April.", "pt": "Eu vou correr | minha primeira corrida | em abril." },
+        { "t": "nao", "en": "Don't run | by the pool, | it's slippery.", "pt": "Não corre | perto da piscina, | é escorregadio." },
+        { "t": "pergunta", "en": "Do you run | in the morning | or at night?", "pt": "Você corre | de manhã | ou à noite?" }
+      ]
+    }
+  ]
+}

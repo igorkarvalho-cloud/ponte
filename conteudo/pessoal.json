@@ -1,0 +1,23 @@
+{
+  "_comoUsar": "Edite este arquivo para trocar as frases especiais e as missões do dia. Cada frase precisa ter 'pt' e 'en'. Faça o commit no GitHub e o app atualiza sozinho.",
+  "frasesEspeciais": [
+    { "pt": "Bom dia, amor!", "en": "Good morning, love!" },
+    { "pt": "Te amo.", "en": "I love you." },
+    { "pt": "Você tá linda hoje.", "en": "You look beautiful today." },
+    { "pt": "Que saudade!", "en": "I missed you so much!" },
+    { "pt": "Tô com fome, bora comer?", "en": "I'm hungry, wanna eat?" },
+    { "pt": "Como foi o seu dia?", "en": "How was your day?" },
+    { "pt": "Dorme bem.", "en": "Sleep well." },
+    { "pt": "Tô orgulhoso de você.", "en": "I'm proud of you." }
+  ],
+  "missoes": [
+    { "pt": "Bom dia! Tudo bem?", "en": "Good morning! How are you?", "contexto": { "pt": "Diga para alguém de manhã.", "en": "Say it to someone in the morning." } },
+    { "pt": "Eu queria um café, por favor.", "en": "I'd like a coffee, please.", "contexto": { "pt": "Use ao pedir algo hoje.", "en": "Use it when you order something today." } },
+    { "pt": "Tô com fome, bora comer?", "en": "I'm hungry, wanna eat?", "contexto": { "pt": "Convide alguém para comer.", "en": "Invite someone to eat." } },
+    { "pt": "Como foi o seu dia?", "en": "How was your day?", "contexto": { "pt": "Pergunte para alguém à noite.", "en": "Ask someone in the evening." } },
+    { "pt": "Eu gosto de…", "en": "I like…", "contexto": { "pt": "Conte três coisas de que você gosta.", "en": "Say three things you like." } },
+    { "pt": "Tô chegando!", "en": "I'm on my way!", "contexto": { "pt": "Mande por mensagem quando estiver a caminho.", "en": "Text it when you're on your way." } },
+    { "pt": "Você quer dar uma volta?", "en": "Do you want to go for a walk?", "contexto": { "pt": "Faça um convite hoje.", "en": "Invite someone today." } },
+    { "pt": "Que saudade!", "en": "I missed you so much!", "contexto": { "pt": "Diga para alguém que você não vê há um tempo.", "en": "Say it to someone you haven't seen in a while." } }
+  ]
+}

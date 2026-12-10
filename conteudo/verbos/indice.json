@@ -1,0 +1,4 @@
+{
+  "_comoUsar": "Lista dos arquivos de verbos, na ordem em que aparecem no app.",
+  "arquivos": ["verbos-1.json", "verbos-2.json", "verbos-3.json", "verbos-4.json", "verbos-5.json"]
+}

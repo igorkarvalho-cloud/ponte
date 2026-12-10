@@ -1,0 +1,995 @@
+{
+  "_comoUsar": "Cada estrutura tem um molde com {x} no lugar do complemento. 'complementos' são só daquela estrutura. Se 'usaVerbos' for true, a estrutura também combina com a lista 'verbos' (todos no infinitivo em português e na forma base em inglês, então a combinação é sempre correta). 'crescer' são frases que crescem em camadas: cada camada repete a anterior e acrescenta um pedaço.",
+  "verbos": [
+    {
+      "pt": "trabalhar",
+      "en": "work"
+    },
+    {
+      "pt": "dormir",
+      "en": "sleep"
+    },
+    {
+      "pt": "estudar",
+      "en": "study"
+    },
+    {
+      "pt": "comer",
+      "en": "eat"
+    },
+    {
+      "pt": "descansar",
+      "en": "rest"
+    },
+    {
+      "pt": "cozinhar",
+      "en": "cook"
+    },
+    {
+      "pt": "dançar",
+      "en": "dance"
+    },
+    {
+      "pt": "viajar",
+      "en": "travel"
+    },
+    {
+      "pt": "correr",
+      "en": "run"
+    },
+    {
+      "pt": "ler",
+      "en": "read"
+    },
+    {
+      "pt": "cantar",
+      "en": "sing"
+    },
+    {
+      "pt": "sair",
+      "en": "go out"
+    },
+    {
+      "pt": "ir pra casa",
+      "en": "go home"
+    },
+    {
+      "pt": "conversar",
+      "en": "talk"
+    },
+    {
+      "pt": "esperar",
+      "en": "wait"
+    },
+    {
+      "pt": "praticar",
+      "en": "practice"
+    }
+  ],
+  "estruturas": [
+    {
+      "id": "need-to",
+      "molde": {
+        "en": "I need to {x}.",
+        "pt": "Eu preciso {x}."
+      },
+      "usaVerbos": true,
+      "dica": {
+        "en": "Before a verb, no \"de\": \"Eu preciso trabalhar\". Before a thing, use \"preciso de\" (next structure).",
+        "pt": "\"I need to\" + verbo. Com coisa não tem \"to\": \"I need help\" (próxima estrutura)."
+      },
+      "complementos": [
+        {
+          "pt": "falar com você",
+          "en": "talk to you"
+        },
+        {
+          "pt": "comer alguma coisa",
+          "en": "eat something"
+        },
+        {
+          "pt": "ligar pra minha mãe",
+          "en": "call my mom"
+        },
+        {
+          "pt": "comprar leite",
+          "en": "buy milk"
+        },
+        {
+          "pt": "acordar cedo",
+          "en": "wake up early"
+        }
+      ],
+      "crescer": [
+        [
+          {
+            "en": "I need to call",
+            "pt": "Eu preciso ligar"
+          },
+          {
+            "en": "I need to call my mom",
+            "pt": "Eu preciso ligar pra minha mãe"
+          },
+          {
+            "en": "I need to call my mom tonight",
+            "pt": "Eu preciso ligar pra minha mãe hoje à noite"
+          },
+          {
+            "en": "I need to call my mom tonight because it's her birthday.",
+            "pt": "Eu preciso ligar pra minha mãe hoje à noite porque é aniversário dela."
+          }
+        ],
+        [
+          {
+            "en": "I need to study",
+            "pt": "Eu preciso estudar"
+          },
+          {
+            "en": "I need to study more",
+            "pt": "Eu preciso estudar mais"
+          },
+          {
+            "en": "I need to study more this week",
+            "pt": "Eu preciso estudar mais essa semana"
+          },
+          {
+            "en": "I need to study more this week because I have a test on Friday.",
+            "pt": "Eu preciso estudar mais essa semana porque tenho prova na sexta."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "need",
+      "molde": {
+        "en": "I need {x}.",
+        "pt": "Eu preciso de {x}."
+      },
+      "usaVerbos": false,
+      "dica": {
+        "en": "With a thing, use \"preciso de\": \"preciso de ajuda\". Never just \"preciso ajuda\".",
+        "pt": "\"I need\" + coisa, sem \"to\" e sem preposição: \"I need money\"."
+      },
+      "complementos": [
+        {
+          "pt": "dinheiro",
+          "en": "money"
+        },
+        {
+          "pt": "ajuda",
+          "en": "help"
+        },
+        {
+          "pt": "água",
+          "en": "water"
+        },
+        {
+          "pt": "um café",
+          "en": "a coffee"
+        },
+        {
+          "pt": "uma pausa",
+          "en": "a break"
+        },
+        {
+          "pt": "mais tempo",
+          "en": "more time"
+        },
+        {
+          "pt": "um médico",
+          "en": "a doctor"
+        },
+        {
+          "pt": "férias",
+          "en": "a vacation"
+        },
+        {
+          "pt": "um abraço",
+          "en": "a hug"
+        },
+        {
+          "pt": "um táxi",
+          "en": "a taxi"
+        }
+      ],
+      "crescer": [
+        [
+          {
+            "en": "I need a break",
+            "pt": "Eu preciso de uma pausa"
+          },
+          {
+            "en": "I need a break from work",
+            "pt": "Eu preciso de uma pausa do trabalho"
+          },
+          {
+            "en": "I need a break from work for a few days",
+            "pt": "Eu preciso de uma pausa do trabalho por uns dias"
+          },
+          {
+            "en": "I need a break from work for a few days, I'm exhausted.",
+            "pt": "Eu preciso de uma pausa do trabalho por uns dias, tô exausto."
+          }
+        ],
+        [
+          {
+            "en": "I need help",
+            "pt": "Eu preciso de ajuda"
+          },
+          {
+            "en": "I need help with this box",
+            "pt": "Eu preciso de ajuda com essa caixa"
+          },
+          {
+            "en": "I need help with this box, it's really heavy",
+            "pt": "Eu preciso de ajuda com essa caixa, ela é muito pesada"
+          },
+          {
+            "en": "I need help with this box, it's really heavy and I can't lift it alone.",
+            "pt": "Eu preciso de ajuda com essa caixa, ela é muito pesada e eu não consigo levantar sozinho."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "want-to",
+      "molde": {
+        "en": "I want to {x}.",
+        "pt": "Eu quero {x}."
+      },
+      "usaVerbos": true,
+      "dica": {
+        "en": "\"Eu quero\" + verb, no extra word in between: \"Eu quero viajar\".",
+        "pt": "\"I want to\" + verbo. Na fala, vira \"I wanna\": \"I wanna travel\"."
+      },
+      "complementos": [
+        {
+          "pt": "aprender mais",
+          "en": "learn more"
+        },
+        {
+          "pt": "ir pra praia",
+          "en": "go to the beach"
+        },
+        {
+          "pt": "comer pizza",
+          "en": "eat pizza"
+        },
+        {
+          "pt": "te ver",
+          "en": "see you"
+        },
+        {
+          "pt": "ver um filme",
+          "en": "watch a movie"
+        },
+        {
+          "pt": "dormir até tarde",
+          "en": "sleep in"
+        }
+      ],
+      "crescer": [
+        [
+          {
+            "en": "I want to travel",
+            "pt": "Eu quero viajar"
+          },
+          {
+            "en": "I want to travel to Brazil",
+            "pt": "Eu quero viajar pro Brasil"
+          },
+          {
+            "en": "I want to travel to Brazil next year",
+            "pt": "Eu quero viajar pro Brasil no ano que vem"
+          },
+          {
+            "en": "I want to travel to Brazil next year to meet your family.",
+            "pt": "Eu quero viajar pro Brasil no ano que vem pra conhecer sua família."
+          }
+        ],
+        [
+          {
+            "en": "I want to learn",
+            "pt": "Eu quero aprender"
+          },
+          {
+            "en": "I want to learn English",
+            "pt": "Eu quero aprender inglês"
+          },
+          {
+            "en": "I want to learn English because one day",
+            "pt": "Eu quero aprender inglês porque um dia"
+          },
+          {
+            "en": "I want to learn English because one day I'd like to talk to anyone without being nervous.",
+            "pt": "Eu quero aprender inglês porque um dia eu gostaria de conversar com qualquer pessoa sem ficar nervoso."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "have-to",
+      "molde": {
+        "en": "I have to {x}.",
+        "pt": "Eu tenho que {x}."
+      },
+      "usaVerbos": true,
+      "dica": {
+        "en": "\"Tenho que\" is the everyday way to say you must do something.",
+        "pt": "\"I have to\" é o jeito mais comum de falar obrigação. Também se ouve \"I've got to\"."
+      },
+      "complementos": [
+        {
+          "pt": "trabalhar amanhã",
+          "en": "work tomorrow"
+        },
+        {
+          "pt": "acordar cedo",
+          "en": "wake up early"
+        },
+        {
+          "pt": "ir agora",
+          "en": "go now"
+        },
+        {
+          "pt": "pagar o aluguel",
+          "en": "pay the rent"
+        },
+        {
+          "pt": "fazer o jantar",
+          "en": "make dinner"
+        },
+        {
+          "pt": "pegar o trem",
+          "en": "take the train"
+        },
+        {
+          "pt": "limpar a casa",
+          "en": "clean the house"
+        }
+      ],
+      "crescer": [
+        [
+          {
+            "en": "I have to work",
+            "pt": "Eu tenho que trabalhar"
+          },
+          {
+            "en": "I have to work tomorrow",
+            "pt": "Eu tenho que trabalhar amanhã"
+          },
+          {
+            "en": "I have to work tomorrow at six",
+            "pt": "Eu tenho que trabalhar amanhã às seis"
+          },
+          {
+            "en": "I have to work tomorrow at six, so I'm going to bed early.",
+            "pt": "Eu tenho que trabalhar amanhã às seis, então vou dormir cedo."
+          }
+        ],
+        [
+          {
+            "en": "I have to go",
+            "pt": "Eu tenho que ir"
+          },
+          {
+            "en": "I have to go to the bank",
+            "pt": "Eu tenho que ir no banco"
+          },
+          {
+            "en": "I have to go to the bank before it closes",
+            "pt": "Eu tenho que ir no banco antes de fechar"
+          },
+          {
+            "en": "I have to go to the bank before it closes, can we talk later?",
+            "pt": "Eu tenho que ir no banco antes de fechar, a gente pode conversar depois?"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "should",
+      "molde": {
+        "en": "I should {x}.",
+        "pt": "Eu deveria {x}."
+      },
+      "usaVerbos": true,
+      "dica": {
+        "en": "\"Eu deveria\" = I should (advice to yourself). The verb after it stays in the basic form.",
+        "pt": "\"Should\" + verbo, sem \"to\": \"I should sleep\", nunca \"I should to sleep\"."
+      },
+      "complementos": [
+        {
+          "pt": "dormir mais",
+          "en": "sleep more"
+        },
+        {
+          "pt": "beber água",
+          "en": "drink water"
+        },
+        {
+          "pt": "ligar pra ela",
+          "en": "call her"
+        },
+        {
+          "pt": "comer melhor",
+          "en": "eat better"
+        },
+        {
+          "pt": "estudar mais",
+          "en": "study more"
+        },
+        {
+          "pt": "economizar",
+          "en": "save money"
+        }
+      ],
+      "crescer": [
+        [
+          {
+            "en": "I should sleep",
+            "pt": "Eu deveria dormir"
+          },
+          {
+            "en": "I should sleep more",
+            "pt": "Eu deveria dormir mais"
+          },
+          {
+            "en": "I should sleep more during the week",
+            "pt": "Eu deveria dormir mais durante a semana"
+          },
+          {
+            "en": "I should sleep more during the week, I'm always tired on Fridays.",
+            "pt": "Eu deveria dormir mais durante a semana, eu tô sempre cansado na sexta."
+          }
+        ],
+        [
+          {
+            "en": "I should call her",
+            "pt": "Eu deveria ligar pra ela"
+          },
+          {
+            "en": "I should call her today",
+            "pt": "Eu deveria ligar pra ela hoje"
+          },
+          {
+            "en": "I should call her today and say sorry",
+            "pt": "Eu deveria ligar pra ela hoje e pedir desculpa"
+          },
+          {
+            "en": "I should call her today and say sorry for what I said yesterday.",
+            "pt": "Eu deveria ligar pra ela hoje e pedir desculpa pelo que eu falei ontem."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "must",
+      "molde": {
+        "en": "I must {x}.",
+        "pt": "Eu devo {x}."
+      },
+      "usaVerbos": true,
+      "dica": {
+        "en": "\"Devo\" sounds a bit formal, like \"must\". In daily talk, Brazilians prefer \"Eu tenho que…\".",
+        "pt": "\"Must\" é forte e um pouco formal. No dia a dia, americanos preferem \"I have to\". Também não leva \"to\"."
+      },
+      "complementos": [
+        {
+          "pt": "terminar isso hoje",
+          "en": "finish this today"
+        },
+        {
+          "pt": "chegar na hora",
+          "en": "be on time"
+        },
+        {
+          "pt": "lembrar disso",
+          "en": "remember this"
+        },
+        {
+          "pt": "te contar uma coisa",
+          "en": "tell you something"
+        },
+        {
+          "pt": "experimentar isso",
+          "en": "try this"
+        }
+      ],
+      "crescer": [
+        [
+          {
+            "en": "I must finish this",
+            "pt": "Eu devo terminar isso"
+          },
+          {
+            "en": "I must finish this report",
+            "pt": "Eu devo terminar esse relatório"
+          },
+          {
+            "en": "I must finish this report by Friday",
+            "pt": "Eu devo terminar esse relatório até sexta"
+          },
+          {
+            "en": "I must finish this report by Friday, my boss is waiting for it.",
+            "pt": "Eu devo terminar esse relatório até sexta, meu chefe tá esperando."
+          }
+        ],
+        [
+          {
+            "en": "You must be",
+            "pt": "Você deve estar"
+          },
+          {
+            "en": "You must be tired",
+            "pt": "Você deve estar cansado"
+          },
+          {
+            "en": "You must be tired after that trip",
+            "pt": "Você deve estar cansado depois dessa viagem"
+          },
+          {
+            "en": "You must be tired after that trip, go rest a little.",
+            "pt": "Você deve estar cansado depois dessa viagem, vai descansar um pouco."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "can-i",
+      "molde": {
+        "en": "Can I {x}?",
+        "pt": "Posso {x}?"
+      },
+      "usaVerbos": true,
+      "dica": {
+        "en": "\"Posso…?\" asks permission for yourself. No \"eu\" needed.",
+        "pt": "\"Can I…?\" pede permissão para você. O verbo vem sem \"to\"."
+      },
+      "complementos": [
+        {
+          "pt": "ajudar",
+          "en": "help"
+        },
+        {
+          "pt": "sentar aqui",
+          "en": "sit here"
+        },
+        {
+          "pt": "fazer uma pergunta",
+          "en": "ask a question"
+        },
+        {
+          "pt": "entrar",
+          "en": "come in"
+        },
+        {
+          "pt": "pagar com cartão",
+          "en": "pay by card"
+        },
+        {
+          "pt": "te ligar mais tarde",
+          "en": "call you later"
+        },
+        {
+          "pt": "pegar seu número",
+          "en": "get your number"
+        }
+      ],
+      "crescer": [
+        [
+          {
+            "en": "Can I ask",
+            "pt": "Posso perguntar"
+          },
+          {
+            "en": "Can I ask you something",
+            "pt": "Posso te perguntar uma coisa"
+          },
+          {
+            "en": "Can I ask you something personal",
+            "pt": "Posso te perguntar uma coisa pessoal"
+          },
+          {
+            "en": "Can I ask you something personal? You don't have to answer.",
+            "pt": "Posso te perguntar uma coisa pessoal? Você não precisa responder."
+          }
+        ],
+        [
+          {
+            "en": "Can I pay",
+            "pt": "Posso pagar"
+          },
+          {
+            "en": "Can I pay by card",
+            "pt": "Posso pagar no cartão"
+          },
+          {
+            "en": "Can I pay by card here",
+            "pt": "Posso pagar no cartão aqui"
+          },
+          {
+            "en": "Can I pay by card here, or is it cash only?",
+            "pt": "Posso pagar no cartão aqui, ou é só dinheiro?"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "can-you",
+      "molde": {
+        "en": "Can you {x}?",
+        "pt": "Você pode {x}?"
+      },
+      "usaVerbos": true,
+      "dica": {
+        "en": "\"Você pode…?\" asks someone to do something. \"Me\" goes before the verb: \"me ajudar\".",
+        "pt": "\"Can you…?\" pede algo a alguém. Mais educado: \"Could you…?\"."
+      },
+      "complementos": [
+        {
+          "pt": "me ajudar",
+          "en": "help me"
+        },
+        {
+          "pt": "repetir",
+          "en": "repeat that"
+        },
+        {
+          "pt": "falar mais devagar",
+          "en": "speak slower"
+        },
+        {
+          "pt": "abrir a porta",
+          "en": "open the door"
+        },
+        {
+          "pt": "me ligar",
+          "en": "call me"
+        },
+        {
+          "pt": "tirar uma foto",
+          "en": "take a picture"
+        },
+        {
+          "pt": "me mandar o endereço",
+          "en": "send me the address"
+        }
+      ],
+      "crescer": [
+        [
+          {
+            "en": "Can you help me",
+            "pt": "Você pode me ajudar"
+          },
+          {
+            "en": "Can you help me with this",
+            "pt": "Você pode me ajudar com isso"
+          },
+          {
+            "en": "Can you help me with this when you have time",
+            "pt": "Você pode me ajudar com isso quando tiver tempo"
+          },
+          {
+            "en": "Can you help me with this when you have time? There's no rush.",
+            "pt": "Você pode me ajudar com isso quando tiver tempo? Não tem pressa."
+          }
+        ],
+        [
+          {
+            "en": "Can you speak",
+            "pt": "Você pode falar"
+          },
+          {
+            "en": "Can you speak slower",
+            "pt": "Você pode falar mais devagar"
+          },
+          {
+            "en": "Can you speak a little slower",
+            "pt": "Você pode falar um pouco mais devagar"
+          },
+          {
+            "en": "Can you speak a little slower, please? I'm still learning.",
+            "pt": "Você pode falar um pouco mais devagar, por favor? Eu ainda tô aprendendo."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "can-we",
+      "molde": {
+        "en": "Can we {x}?",
+        "pt": "A gente pode {x}?"
+      },
+      "usaVerbos": true,
+      "dica": {
+        "en": "\"A gente pode…?\" is the everyday \"Can we…?\". \"Podemos…?\" is more formal.",
+        "pt": "\"Can we…?\" sugere ou pede algo para vocês dois ou para o grupo."
+      },
+      "complementos": [
+        {
+          "pt": "sentar lá fora",
+          "en": "sit outside"
+        },
+        {
+          "pt": "pedir pizza",
+          "en": "order pizza"
+        },
+        {
+          "pt": "se ver amanhã",
+          "en": "meet tomorrow"
+        },
+        {
+          "pt": "ver um filme",
+          "en": "watch a movie"
+        },
+        {
+          "pt": "fazer uma pausa",
+          "en": "take a break"
+        },
+        {
+          "pt": "começar de novo",
+          "en": "start over"
+        }
+      ],
+      "crescer": [
+        [
+          {
+            "en": "Can we talk",
+            "pt": "A gente pode conversar"
+          },
+          {
+            "en": "Can we talk later",
+            "pt": "A gente pode conversar depois"
+          },
+          {
+            "en": "Can we talk later tonight",
+            "pt": "A gente pode conversar mais tarde hoje"
+          },
+          {
+            "en": "Can we talk later tonight? I'm in the middle of something.",
+            "pt": "A gente pode conversar mais tarde hoje? Tô no meio de uma coisa."
+          }
+        ],
+        [
+          {
+            "en": "Can we go",
+            "pt": "A gente pode ir"
+          },
+          {
+            "en": "Can we go to the beach",
+            "pt": "A gente pode ir pra praia"
+          },
+          {
+            "en": "Can we go to the beach on Sunday",
+            "pt": "A gente pode ir pra praia no domingo"
+          },
+          {
+            "en": "Can we go to the beach on Sunday if it doesn't rain?",
+            "pt": "A gente pode ir pra praia no domingo se não chover?"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "would-like",
+      "molde": {
+        "en": "I would like to {x}.",
+        "pt": "Eu gostaria de {x}."
+      },
+      "usaVerbos": true,
+      "dica": {
+        "en": "\"Gostaria de\" is polite and a little formal. In cafés, people usually say \"Eu queria…\".",
+        "pt": "\"I would like to\" + verbo é educado. Na fala vira \"I'd like to\"."
+      },
+      "complementos": [
+        {
+          "pt": "fazer uma reserva",
+          "en": "make a reservation"
+        },
+        {
+          "pt": "ver o cardápio",
+          "en": "see the menu"
+        },
+        {
+          "pt": "pagar",
+          "en": "pay"
+        },
+        {
+          "pt": "perguntar uma coisa",
+          "en": "ask something"
+        },
+        {
+          "pt": "falar com o gerente",
+          "en": "speak to the manager"
+        },
+        {
+          "pt": "mudar meu pedido",
+          "en": "change my order"
+        }
+      ],
+      "crescer": [
+        [
+          {
+            "en": "I would like to make",
+            "pt": "Eu gostaria de fazer"
+          },
+          {
+            "en": "I would like to make a reservation",
+            "pt": "Eu gostaria de fazer uma reserva"
+          },
+          {
+            "en": "I would like to make a reservation for two",
+            "pt": "Eu gostaria de fazer uma reserva pra duas pessoas"
+          },
+          {
+            "en": "I would like to make a reservation for two people on Saturday night.",
+            "pt": "Eu gostaria de fazer uma reserva pra duas pessoas no sábado à noite."
+          }
+        ],
+        [
+          {
+            "en": "I would like to",
+            "pt": "Eu gostaria de"
+          },
+          {
+            "en": "I would like to talk",
+            "pt": "Eu gostaria de conversar"
+          },
+          {
+            "en": "I would like to talk in English",
+            "pt": "Eu gostaria de conversar em inglês"
+          },
+          {
+            "en": "I would like to talk in English with my coworkers without feeling nervous.",
+            "pt": "Eu gostaria de conversar em inglês com meus colegas sem ficar nervoso."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "going-to",
+      "molde": {
+        "en": "I'm going to {x}.",
+        "pt": "Eu vou {x}."
+      },
+      "usaVerbos": true,
+      "dica": {
+        "en": "\"Eu vou\" + verb is how Brazilians talk about the future: \"Eu vou estudar\".",
+        "pt": "\"I'm going to\" + verbo = futuro. Na fala vira \"I'm gonna\"."
+      },
+      "complementos": [
+        {
+          "pt": "te ligar mais tarde",
+          "en": "call you later"
+        },
+        {
+          "pt": "tomar banho",
+          "en": "take a shower"
+        },
+        {
+          "pt": "viajar mês que vem",
+          "en": "travel next month"
+        },
+        {
+          "pt": "visitar minha família",
+          "en": "visit my family"
+        },
+        {
+          "pt": "me atrasar",
+          "en": "be late"
+        }
+      ],
+      "crescer": [
+        [
+          {
+            "en": "I'm going to cook",
+            "pt": "Eu vou cozinhar"
+          },
+          {
+            "en": "I'm going to cook dinner",
+            "pt": "Eu vou fazer o jantar"
+          },
+          {
+            "en": "I'm going to cook dinner for my family",
+            "pt": "Eu vou fazer o jantar pra minha família"
+          },
+          {
+            "en": "I'm going to cook dinner for my family tonight, they're coming at eight.",
+            "pt": "Eu vou fazer o jantar pra minha família hoje, eles chegam às oito."
+          }
+        ],
+        [
+          {
+            "en": "I'm going to visit",
+            "pt": "Eu vou visitar"
+          },
+          {
+            "en": "I'm going to visit my parents",
+            "pt": "Eu vou visitar meus pais"
+          },
+          {
+            "en": "I'm going to visit my parents in Brazil",
+            "pt": "Eu vou visitar meus pais no Brasil"
+          },
+          {
+            "en": "I'm going to visit my parents in Brazil in December, I can't wait.",
+            "pt": "Eu vou visitar meus pais no Brasil em dezembro, não vejo a hora."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "want-you",
+      "molde": {
+        "en": "Do you want to {x}?",
+        "pt": "Você quer {x}?"
+      },
+      "usaVerbos": true,
+      "dica": {
+        "en": "\"Você quer…?\" + verb is the easiest way to invite someone.",
+        "pt": "\"Do you want to…?\" convida alguém. Na fala vira \"Wanna…?\"."
+      },
+      "complementos": [
+        {
+          "pt": "tomar um café",
+          "en": "grab a coffee"
+        },
+        {
+          "pt": "comer alguma coisa",
+          "en": "eat something"
+        },
+        {
+          "pt": "vir comigo",
+          "en": "come with me"
+        },
+        {
+          "pt": "ver um filme",
+          "en": "watch a movie"
+        },
+        {
+          "pt": "dar uma volta",
+          "en": "go for a walk"
+        }
+      ],
+      "crescer": [
+        [
+          {
+            "en": "Do you want to",
+            "pt": "Você quer"
+          },
+          {
+            "en": "Do you want to grab dinner",
+            "pt": "Você quer jantar"
+          },
+          {
+            "en": "Do you want to grab dinner with me",
+            "pt": "Você quer jantar comigo"
+          },
+          {
+            "en": "Do you want to grab dinner with me on Friday after work?",
+            "pt": "Você quer jantar comigo na sexta depois do trabalho?"
+          }
+        ],
+        [
+          {
+            "en": "Do you want to watch",
+            "pt": "Você quer ver"
+          },
+          {
+            "en": "Do you want to watch a movie",
+            "pt": "Você quer ver um filme"
+          },
+          {
+            "en": "Do you want to watch a movie at my place",
+            "pt": "Você quer ver um filme lá em casa"
+          },
+          {
+            "en": "Do you want to watch a movie at my place tonight? I'll make popcorn.",
+            "pt": "Você quer ver um filme lá em casa hoje à noite? Eu faço pipoca."
+          }
+        ]
+      ]
+    }
+  ]
+}

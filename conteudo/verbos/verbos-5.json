@@ -1,0 +1,324 @@
+{
+  "verbos": [
+    {
+      "id": "can", "en": "can", "pt": "poder / conseguir",
+      "formas": { "en": "can · could · can't · couldn't", "pt": "posso · pode · pude · consigo" },
+      "nota": {
+        "en": "\"Poder\" is for permission or possibility (\"posso entrar?\"); \"conseguir\" is for ability (\"não consigo abrir\").",
+        "pt": "\"Can\" não muda com he/she e não leva \"to\": \"She can swim\". \"Could\" é o passado e também o jeito educado: \"Could you help me?\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I can speak | a little English, | but I understand much more.", "pt": "Eu consigo falar | um pouco de inglês, | mas entendo muito mais." },
+        { "t": "agora", "en": "I can't talk right now, | can I call you | in an hour?", "pt": "Não posso falar agora, | posso te ligar | daqui a uma hora?" },
+        { "t": "passado", "en": "I couldn't sleep | last night | because of the heat.", "pt": "Eu não consegui dormir | ontem à noite | por causa do calor." },
+        { "t": "futuro", "en": "Next year | I'm going to be able to | travel more.", "pt": "No ano que vem | eu vou poder | viajar mais." },
+        { "t": "nao", "en": "I can't open | this jar, | can you try?", "pt": "Não consigo abrir | esse pote, | você pode tentar?" },
+        { "t": "pergunta", "en": "Could you help me | with my bags? | They're really heavy.", "pt": "Você poderia me ajudar | com as malas? | Elas tão muito pesadas." }
+      ]
+    },
+    {
+      "id": "stand", "en": "stand", "pt": "ficar em pé / aguentar",
+      "formas": { "en": "stand · stands · stood · standing", "pt": "fico em pé · fica · fiquei · aguento" },
+      "nota": {
+        "en": "\"Ficar em pé\" = to stand. \"Não aguento mais!\" = \"I can't stand it anymore!\".",
+        "pt": "\"Stand\" = ficar em pé. \"I can't stand it\" = não aguento. Passado: \"stood\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I stand | all day at work, | so my feet hurt at night.", "pt": "Eu fico em pé | o dia todo no trabalho, | então meus pés doem à noite." },
+        { "t": "agora", "en": "I'm standing | right in front of the store, | do you see me?", "pt": "Tô parado | bem na frente da loja, | tá me vendo?" },
+        { "t": "passado", "en": "We stood | in line | for two hours to get tickets.", "pt": "A gente ficou | na fila | duas horas pra comprar ingresso." },
+        { "t": "futuro", "en": "If you stand there, | you're going to see | the whole city.", "pt": "Se você ficar ali, | você vai ver | a cidade inteira." },
+        { "t": "nao", "en": "I can't stand | this cold, | I miss the Brazilian sun.", "pt": "Eu não aguento | esse frio, | tô com saudade do sol do Brasil." },
+        { "t": "pergunta", "en": "Can you stand up | for a second? | I think I sat on my phone.", "pt": "Você pode levantar | um segundinho? | Acho que sentei no meu celular." }
+      ]
+    },
+    {
+      "id": "keep", "en": "keep", "pt": "guardar / continuar / manter",
+      "formas": { "en": "keep · keeps · kept · keeping", "pt": "guardo · continua · guardei · mantendo" },
+      "nota": {
+        "en": "\"Guardar\" = to keep or put away; \"continuar\" = to keep doing; \"manter\" = to maintain.",
+        "pt": "\"Keep\" + verbo com -ing = continuar: \"keep going\". \"Keep the change\" = fica com o troco."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I keep | all my important papers | in this box.", "pt": "Eu guardo | todos os meus papéis importantes | nessa caixa." },
+        { "t": "agora", "en": "My phone keeps | turning off, | I think the battery is dying.", "pt": "Meu celular fica | desligando sozinho, | acho que a bateria tá acabando." },
+        { "t": "passado", "en": "I kept | all the letters | you wrote me.", "pt": "Eu guardei | todas as cartas | que você me escreveu." },
+        { "t": "futuro", "en": "I'm going to keep | studying every day, | no matter what.", "pt": "Eu vou continuar | estudando todo dia, | aconteça o que acontecer." },
+        { "t": "nao", "en": "I can't keep | a secret, | so don't tell me anything!", "pt": "Eu não consigo guardar | segredo, | então não me conta nada!" },
+        { "t": "pergunta", "en": "Can you keep | an eye on the kids | for a minute?", "pt": "Você pode ficar | de olho nas crianças | um minutinho?" }
+      ]
+    },
+    {
+      "id": "let", "en": "let", "pt": "deixar",
+      "formas": { "en": "let · lets · let · letting", "pt": "deixo · deixa · deixei · deixando" },
+      "nota": {
+        "en": "\"Deixa eu…\" = \"Let me…\": \"Deixa eu ver\" (let me see). \"Deixa pra lá\" = \"Never mind\".",
+        "pt": "\"Let\" + pessoa + verbo sem \"to\": \"Let me help\". \"Let's\" = vamos: \"Let's go!\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My parents always let me | choose the restaurant | on my birthday.", "pt": "Meus pais sempre me deixam | escolher o restaurante | no meu aniversário." },
+        { "t": "agora", "en": "Let me see | the menu | before we order.", "pt": "Deixa eu ver | o cardápio | antes da gente pedir." },
+        { "t": "passado", "en": "My boss let me | leave early | because of the snow.", "pt": "Meu chefe me deixou | sair mais cedo | por causa da neve." },
+        { "t": "futuro", "en": "I'm going to let you know | tomorrow, | okay?", "pt": "Eu vou te avisar | amanhã, | tá bom?" },
+        { "t": "nao", "en": "Don't let | the dog | eat chocolate.", "pt": "Não deixa | o cachorro | comer chocolate." },
+        { "t": "pergunta", "en": "Should we go | to the beach | this weekend?", "pt": "Vamos | pra praia | nesse fim de semana?" }
+      ]
+    },
+    {
+      "id": "choose", "en": "choose", "pt": "escolher",
+      "formas": { "en": "choose · chooses · chose · choosing", "pt": "escolho · escolhe · escolhi · escolhendo" },
+      "nota": {
+        "en": "Regular -er verb. \"Escolha\" (noun) = choice.",
+        "pt": "\"Choose\" no passado: \"chose\". \"Choice\" = escolha."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My daughter always chooses | the same cartoon | before bed.", "pt": "Minha filha sempre escolhe | o mesmo desenho | antes de dormir." },
+        { "t": "agora", "en": "I'm choosing | a name | for my new puppy.", "pt": "Tô escolhendo | um nome | pro meu cachorrinho novo." },
+        { "t": "passado", "en": "I chose | this apartment | because of the big windows.", "pt": "Eu escolhi | esse apartamento | por causa das janelas grandes." },
+        { "t": "futuro", "en": "You're going to choose | the movie tonight, | I chose last time.", "pt": "Hoje você vai escolher | o filme, | eu escolhi da última vez." },
+        { "t": "nao", "en": "I can't choose, | everything on the menu | looks so good.", "pt": "Não consigo escolher, | tudo no cardápio | parece muito bom." },
+        { "t": "pergunta", "en": "Which one do you choose, | the blue one | or the black one?", "pt": "Qual você escolhe, | o azul | ou o preto?" }
+      ]
+    },
+    {
+      "id": "decide", "en": "decide", "pt": "decidir",
+      "formas": { "en": "decide · decides · decided · deciding", "pt": "decido · decide · decidi · decidindo" },
+      "nota": {
+        "en": "Regular -ir verb. \"Decidir\" + verb, no extra word: \"decidi ficar\".",
+        "pt": "\"Decide to\" + verbo: \"I decided to stay\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "In our house, | my wife decides | where we go on vacation.", "pt": "Lá em casa, | minha esposa decide | pra onde a gente vai nas férias." },
+        { "t": "agora", "en": "I'm still deciding | if I'm going | to the party or not.", "pt": "Eu ainda tô decidindo | se vou | na festa ou não." },
+        { "t": "passado", "en": "We decided | to stay home | and order pizza.", "pt": "A gente decidiu | ficar em casa | e pedir pizza." },
+        { "t": "futuro", "en": "I'm going to decide | after I talk | to my family.", "pt": "Eu vou decidir | depois de conversar | com a minha família." },
+        { "t": "nao", "en": "I haven't decided yet, | give me | one more day.", "pt": "Eu ainda não decidi, | me dá | mais um dia." },
+        { "t": "pergunta", "en": "Did you decide | what you want | for your birthday?", "pt": "Você já decidiu | o que você quer | de aniversário?" }
+      ]
+    },
+    {
+      "id": "plan", "en": "plan", "pt": "planejar",
+      "formas": { "en": "plan · plans · planned · planning", "pt": "planejo · planeja · planejei · planejando" },
+      "nota": {
+        "en": "Regular -ar verb. \"Plano\" (noun) = plan. \"Tem algum plano?\" = \"Any plans?\".",
+        "pt": "\"Plan to\" + verbo: \"I plan to travel\". \"Plans\" = planos."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I plan | my meals | for the whole week on Sundays.", "pt": "Eu planejo | minhas refeições | da semana toda no domingo." },
+        { "t": "agora", "en": "We're planning | a surprise party | for my dad's birthday.", "pt": "A gente tá planejando | uma festa surpresa | pro aniversário do meu pai." },
+        { "t": "passado", "en": "We planned everything, | but it rained | all weekend.", "pt": "A gente planejou tudo, | mas choveu | o fim de semana inteiro." },
+        { "t": "futuro", "en": "I'm going to plan | our trip | so we don't spend too much.", "pt": "Eu vou planejar | a nossa viagem | pra gente não gastar demais." },
+        { "t": "nao", "en": "I didn't plan | to stay this late, | but the conversation was so good.", "pt": "Eu não planejei | ficar até tão tarde, | mas a conversa tava muito boa." },
+        { "t": "pergunta", "en": "What are you planning | to do | on your day off?", "pt": "O que você tá planejando | fazer | na sua folga?" }
+      ]
+    },
+    {
+      "id": "cry", "en": "cry", "pt": "chorar",
+      "formas": { "en": "cry · cries · cried · crying", "pt": "choro · chora · chorei · chorando" },
+      "nota": {
+        "en": "Regular -ar verb. \"Chorar de rir\" = to laugh so hard you cry.",
+        "pt": "\"Cry\" com he/she: \"cries\". Passado: \"cried\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I always cry | at the end | of sad movies.", "pt": "Eu sempre choro | no final | de filme triste." },
+        { "t": "agora", "en": "The baby is crying, | I think | she's hungry.", "pt": "O bebê tá chorando, | acho | que ela tá com fome." },
+        { "t": "passado", "en": "My mom cried | when she saw me | at the airport.", "pt": "Minha mãe chorou | quando me viu | no aeroporto." },
+        { "t": "futuro", "en": "I know I'm going to cry | at my sister's wedding.", "pt": "Eu sei que vou chorar | no casamento da minha irmã." },
+        { "t": "nao", "en": "Don't cry, | everything is going to be | okay.", "pt": "Não chora, | vai ficar | tudo bem." },
+        { "t": "pergunta", "en": "Why are you crying? | Did something | happen?", "pt": "Por que você tá chorando? | Aconteceu | alguma coisa?" }
+      ]
+    },
+    {
+      "id": "laugh", "en": "laugh", "pt": "rir",
+      "formas": { "en": "laugh · laughs · laughed · laughing", "pt": "rio · ri · ri · rindo" },
+      "nota": {
+        "en": "Short irregular verb: eu rio, você ri, eu ri. \"Morrer de rir\" = to die laughing.",
+        "pt": "\"Laugh\" se pronuncia \"léf\". \"Laugh at\" = rir de."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My dad laughs | at his own jokes | before he even finishes them.", "pt": "Meu pai ri | das próprias piadas | antes de terminar de contar." },
+        { "t": "agora", "en": "Why are you laughing? | Is there something | on my face?", "pt": "Por que você tá rindo? | Tem alguma coisa | no meu rosto?" },
+        { "t": "passado", "en": "We laughed so much | at dinner | that my stomach hurt.", "pt": "A gente riu tanto | no jantar | que minha barriga doeu." },
+        { "t": "futuro", "en": "You're going to laugh | when I tell you | what happened.", "pt": "Você vai rir | quando eu te contar | o que aconteceu." },
+        { "t": "nao", "en": "Please don't laugh, | I'm still learning | how to say it.", "pt": "Por favor, não ri, | eu ainda tô aprendendo | a falar isso." },
+        { "t": "pergunta", "en": "What are you guys | laughing about? | I want to know too!", "pt": "Do que vocês | tão rindo? | Eu também quero saber!" }
+      ]
+    },
+    {
+      "id": "worry", "en": "worry", "pt": "preocupar",
+      "formas": { "en": "worry · worries · worried · worrying", "pt": "me preocupo · se preocupa · me preocupei · preocupando" },
+      "nota": {
+        "en": "Reflexive: \"se preocupar\". \"Não se preocupa!\" (spoken) = \"Don't worry!\". \"Preocupado\" = worried.",
+        "pt": "\"Don't worry!\" = não se preocupa! \"Worried about\" = preocupado com."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My mom worries | about everything, | even small things.", "pt": "Minha mãe se preocupa | com tudo, | até com coisa pequena." },
+        { "t": "agora", "en": "I'm a little worried | about the test | tomorrow.", "pt": "Tô meio preocupado | com a prova | de amanhã." },
+        { "t": "passado", "en": "I worried | all night | because you didn't answer the phone.", "pt": "Eu fiquei preocupado | a noite toda | porque você não atendeu o telefone." },
+        { "t": "futuro", "en": "Text me when you get there, | or I'm going to worry.", "pt": "Me manda mensagem quando chegar, | senão eu vou ficar preocupado." },
+        { "t": "nao", "en": "Don't worry | about the money, | we'll figure it out together.", "pt": "Não se preocupa | com o dinheiro, | a gente resolve junto." },
+        { "t": "pergunta", "en": "What are you worried about? | You can tell me.", "pt": "Com o que você tá preocupado? | Pode me contar." }
+      ]
+    },
+    {
+      "id": "miss", "en": "miss", "pt": "sentir falta / perder",
+      "formas": { "en": "miss · misses · missed · missing", "pt": "sinto falta · perde · perdi · tô com saudade" },
+      "nota": {
+        "en": "\"Tô com saudade de você\" = \"I miss you\". \"Perder\" = to miss a bus, flight or event.",
+        "pt": "\"Miss\" = sentir falta (\"I miss you\") ou perder (\"I missed the bus\")."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I miss | my family | every single day.", "pt": "Eu sinto falta | da minha família | todo santo dia." },
+        { "t": "agora", "en": "I'm missing you | so much, | when are you coming back?", "pt": "Tô morrendo de saudade | de você, | quando você volta?" },
+        { "t": "passado", "en": "I missed the bus | by one minute | and had to walk.", "pt": "Eu perdi o ônibus | por um minuto | e tive que ir a pé." },
+        { "t": "futuro", "en": "I'm going to miss | this place | when we move.", "pt": "Eu vou sentir falta | desse lugar | quando a gente se mudar." },
+        { "t": "nao", "en": "Don't miss | the last train, | it leaves at midnight.", "pt": "Não perde | o último trem, | ele sai à meia-noite." },
+        { "t": "pergunta", "en": "Do you miss | Brazilian food | when you're here?", "pt": "Você sente falta | da comida brasileira | quando tá aqui?" }
+      ]
+    },
+    {
+      "id": "spend", "en": "spend", "pt": "gastar / passar",
+      "formas": { "en": "spend · spends · spent · spending", "pt": "gasto · gasta · gastei · passei" },
+      "nota": {
+        "en": "\"Gastar\" is for money; \"passar\" is for time: \"passei o dia em casa\".",
+        "pt": "\"Spend\" serve para dinheiro e tempo: \"spend money\", \"spend time with family\". Passado: \"spent\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I spend | too much money | on coffee every month.", "pt": "Eu gasto | dinheiro demais | com café todo mês." },
+        { "t": "agora", "en": "I'm spending | more time with my daughter | since I changed jobs.", "pt": "Eu tô passando | mais tempo com a minha filha | desde que mudei de emprego." },
+        { "t": "passado", "en": "We spent | Christmas | at my grandmother's house.", "pt": "A gente passou | o Natal | na casa da minha avó." },
+        { "t": "futuro", "en": "I'm going to spend | the weekend | resting at home.", "pt": "Eu vou passar | o fim de semana | descansando em casa." },
+        { "t": "nao", "en": "Let's not spend | a lot this month, | we need to save.", "pt": "Vamos segurar | os gastos esse mês, | a gente precisa economizar." },
+        { "t": "pergunta", "en": "How much did you spend | on the trip? | Was it expensive?", "pt": "Quanto você gastou | na viagem? | Foi caro?" }
+      ]
+    },
+    {
+      "id": "save", "en": "save", "pt": "economizar / guardar / salvar",
+      "formas": { "en": "save · saves · saved · saving", "pt": "economizo · guarda · salvei · economizando" },
+      "nota": {
+        "en": "\"Economizar\" = to save money; \"guardar\" = to save something for later; \"salvar\" = to save a file or a life.",
+        "pt": "\"Save\" = economizar, guardar ou salvar: \"save money\", \"save a seat\", \"save the file\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I save | a little money | every week for emergencies.", "pt": "Eu guardo | um pouco de dinheiro | toda semana pra emergência." },
+        { "t": "agora", "en": "We're saving | for a trip | to Brazil next year.", "pt": "A gente tá economizando | pra uma viagem | pro Brasil no ano que vem." },
+        { "t": "passado", "en": "I forgot to save | the document | and lost everything.", "pt": "Eu esqueci de salvar | o documento | e perdi tudo." },
+        { "t": "futuro", "en": "If we cook at home, | we're going to save | a lot of money.", "pt": "Se a gente cozinhar em casa, | a gente vai economizar | muito dinheiro." },
+        { "t": "nao", "en": "I don't save | as much as I should, | I need to change that.", "pt": "Eu não economizo | tanto quanto devia, | preciso mudar isso." },
+        { "t": "pergunta", "en": "Can you save me | a seat? | I'll be there in five minutes.", "pt": "Você pode guardar | um lugar pra mim? | Chego em cinco minutos." }
+      ]
+    },
+    {
+      "id": "break", "en": "break", "pt": "quebrar",
+      "formas": { "en": "break · breaks · broke · breaking", "pt": "quebro · quebra · quebrei · quebrando" },
+      "nota": {
+        "en": "Regular -ar verb. \"Quebrado\" = broken, and also slang for \"broke\" (no money).",
+        "pt": "\"Break\" no passado: \"broke\". \"Take a break\" = fazer uma pausa."
+      },
+      "frases": [
+        { "t": "rotina", "en": "Cheap umbrellas | always break | on windy days.", "pt": "Guarda-chuva barato | sempre quebra | em dia de vento." },
+        { "t": "agora", "en": "Careful, | that chair is breaking, | don't sit on it.", "pt": "Cuidado, | essa cadeira tá quebrando, | não senta nela." },
+        { "t": "passado", "en": "I dropped my phone | and broke | the screen again.", "pt": "Eu deixei o celular cair | e quebrei | a tela de novo." },
+        { "t": "futuro", "en": "If you keep doing that, | you're going to break it.", "pt": "Se você continuar fazendo isso, | você vai quebrar." },
+        { "t": "nao", "en": "Don't break | your promise, | you said you would come.", "pt": "Não quebra | sua promessa, | você disse que vinha." },
+        { "t": "pergunta", "en": "Can we take a break? | I need | some coffee.", "pt": "A gente pode fazer uma pausa? | Eu preciso | de um café." }
+      ]
+    },
+    {
+      "id": "fix", "en": "fix", "pt": "consertar / resolver",
+      "formas": { "en": "fix · fixes · fixed · fixing", "pt": "conserto · conserta · consertei · consertando" },
+      "nota": {
+        "en": "\"Consertar\" = to repair; \"resolver\" = to fix a problem: \"vou resolver isso\".",
+        "pt": "\"Fix\" = consertar ou resolver. \"Fix a problem\" = resolver um problema."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My dad can fix | anything, | from cars to computers.", "pt": "Meu pai conserta | qualquer coisa, | de carro a computador." },
+        { "t": "agora", "en": "The technician is fixing | the internet, | it's going to take an hour.", "pt": "O técnico tá consertando | a internet, | vai levar uma hora." },
+        { "t": "passado", "en": "I fixed | the kitchen sink | all by myself!", "pt": "Eu consertei | a pia da cozinha | sozinho!" },
+        { "t": "futuro", "en": "Don't worry, | I'm going to fix | this problem today.", "pt": "Não se preocupa, | eu vou resolver | esse problema hoje." },
+        { "t": "nao", "en": "They didn't fix | the elevator, | so we have to take the stairs.", "pt": "Eles não consertaram | o elevador, | então a gente tem que ir de escada." },
+        { "t": "pergunta", "en": "Do you know anyone | who can fix | a washing machine?", "pt": "Você conhece alguém | que conserte | máquina de lavar?" }
+      ]
+    },
+    {
+      "id": "grow", "en": "grow", "pt": "crescer / plantar",
+      "formas": { "en": "grow · grows · grew · growing", "pt": "cresço · cresce · cresci · crescendo" },
+      "nota": {
+        "en": "\"Crescer\" = to grow up or get bigger. To grow plants, use \"plantar\" or \"cultivar\".",
+        "pt": "\"Grow up\" = crescer (pessoa). \"Grow\" plantas = plantar. Passado: \"grew\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My grandma grows | tomatoes and herbs | in her backyard.", "pt": "Minha avó planta | tomate e tempero | no quintal." },
+        { "t": "agora", "en": "My daughter is growing | so fast, | she's already in school.", "pt": "Minha filha tá crescendo | muito rápido, | ela já tá na escola." },
+        { "t": "passado", "en": "I grew up | in a small town | near the beach.", "pt": "Eu cresci | numa cidade pequena | perto da praia." },
+        { "t": "futuro", "en": "This little tree | is going to grow | a lot in a few years.", "pt": "Essa arvorezinha | vai crescer | muito em poucos anos." },
+        { "t": "nao", "en": "Nothing grows | in this apartment, | there's no sun.", "pt": "Nada cresce | nesse apartamento, | não bate sol." },
+        { "t": "pergunta", "en": "Where did you grow up? | In the city | or in the countryside?", "pt": "Onde você cresceu? | Na cidade | ou no interior?" }
+      ]
+    },
+    {
+      "id": "teach", "en": "teach", "pt": "ensinar",
+      "formas": { "en": "teach · teaches · taught · teaching", "pt": "ensino · ensina · ensinei · ensinando" },
+      "nota": {
+        "en": "\"Ensinar a\" + verb: \"me ensina a dançar\". \"Ensinar\" is to teach; \"aprender\" is to learn.",
+        "pt": "\"Teach\" no passado: \"taught\". \"Teach me how to\" + verbo = me ensina a…"
+      },
+      "frases": [
+        { "t": "rotina", "en": "My wife teaches | math | at a high school.", "pt": "Minha esposa dá aula | de matemática | num colégio." },
+        { "t": "agora", "en": "I'm teaching my daughter | how to ride | a bike.", "pt": "Tô ensinando minha filha | a andar | de bicicleta." },
+        { "t": "passado", "en": "My grandfather taught me | how to fish | when I was little.", "pt": "Meu avô me ensinou | a pescar | quando eu era pequeno." },
+        { "t": "futuro", "en": "I'm going to teach you | some Portuguese | before your trip.", "pt": "Eu vou te ensinar | um pouco de português | antes da sua viagem." },
+        { "t": "nao", "en": "They don't teach | this at school, | you learn it in life.", "pt": "Isso não se ensina | na escola, | se aprende na vida." },
+        { "t": "pergunta", "en": "Can you teach me | how to say this | in English?", "pt": "Você pode me ensinar | a falar isso | em inglês?" }
+      ]
+    },
+    {
+      "id": "win", "en": "win", "pt": "ganhar / vencer",
+      "formas": { "en": "win · wins · won · winning", "pt": "ganho · ganha · ganhei · ganhando" },
+      "nota": {
+        "en": "\"Ganhar\" means to win, but also to earn money and to get a gift: \"ganhei um presente\".",
+        "pt": "\"Win\" = ganhar um jogo ou prêmio. \"Earn\" = ganhar dinheiro. Passado: \"won\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My brother always wins | when we play cards, | I don't know how.", "pt": "Meu irmão sempre ganha | quando a gente joga baralho, | não sei como." },
+        { "t": "agora", "en": "Brazil is winning | two to zero, | come watch!", "pt": "O Brasil tá ganhando | de dois a zero, | vem assistir!" },
+        { "t": "passado", "en": "We won | a free dinner | at the restaurant's raffle.", "pt": "A gente ganhou | um jantar de graça | no sorteio do restaurante." },
+        { "t": "futuro", "en": "I think | our team is going to win | the championship this year.", "pt": "Eu acho | que nosso time vai ganhar | o campeonato esse ano." },
+        { "t": "nao", "en": "It's okay | if we don't win, | the important thing is to have fun.", "pt": "Tudo bem | se a gente não ganhar, | o importante é se divertir." },
+        { "t": "pergunta", "en": "Who won the game | last night? | I fell asleep.", "pt": "Quem ganhou o jogo | ontem à noite? | Eu peguei no sono." }
+      ]
+    },
+    {
+      "id": "enjoy", "en": "enjoy", "pt": "curtir / aproveitar",
+      "formas": { "en": "enjoy · enjoys · enjoyed · enjoying", "pt": "curto · aproveita · curti · aproveitando" },
+      "nota": {
+        "en": "\"Aproveita!\" = \"Enjoy!\". \"Curtir\" is the casual \"enjoy\" or \"like\": \"curti muito\".",
+        "pt": "\"Enjoy\" + verbo com -ing: \"I enjoy cooking\". \"Enjoy your meal!\" = bom apetite!"
+      },
+      "frases": [
+        { "t": "rotina", "en": "I really enjoy | cooking | for my friends on the weekend.", "pt": "Eu curto muito | cozinhar | pros meus amigos no fim de semana." },
+        { "t": "agora", "en": "Are you enjoying | the party? | Do you want another drink?", "pt": "Você tá curtindo | a festa? | Quer mais uma bebida?" },
+        { "t": "passado", "en": "We really enjoyed | our time in Rio, | everyone was so friendly.", "pt": "A gente aproveitou muito | nosso tempo no Rio, | todo mundo foi muito simpático." },
+        { "t": "futuro", "en": "I'm going to enjoy | my vacation | and turn off my phone.", "pt": "Eu vou aproveitar | minhas férias | e desligar o celular." },
+        { "t": "nao", "en": "I didn't enjoy | the movie, | it was too long.", "pt": "Eu não curti | o filme, | era longo demais." },
+        { "t": "pergunta", "en": "What do you enjoy | doing | in your free time?", "pt": "O que você curte | fazer | no seu tempo livre?" }
+      ]
+    },
+    {
+      "id": "happen", "en": "happen", "pt": "acontecer",
+      "formas": { "en": "happen · happens · happened · happening", "pt": "acontece · aconteceu · vai acontecer · acontecendo" },
+      "nota": {
+        "en": "\"O que aconteceu?\" = \"What happened?\". \"Acontece!\" = \"It happens!\".",
+        "pt": "\"What happened?\" = o que aconteceu? \"What's happening?\" = o que tá acontecendo?"
+      },
+      "frases": [
+        { "t": "rotina", "en": "It happens | to everyone, | don't feel bad about it.", "pt": "Isso acontece | com todo mundo, | não fica mal com isso." },
+        { "t": "agora", "en": "What's happening | outside? | Why is everyone running?", "pt": "O que tá acontecendo | lá fora? | Por que todo mundo tá correndo?" },
+        { "t": "passado", "en": "What happened | to your arm? | Are you okay?", "pt": "O que aconteceu | com o seu braço? | Você tá bem?" },
+        { "t": "futuro", "en": "Nobody knows | what's going to happen | tomorrow.", "pt": "Ninguém sabe | o que vai acontecer | amanhã." },
+        { "t": "nao", "en": "Don't worry, | it's not going to happen | again.", "pt": "Não se preocupa, | não vai acontecer | de novo." },
+        { "t": "pergunta", "en": "Did something happen? | You look | a little sad.", "pt": "Aconteceu alguma coisa? | Você parece | meio triste." }
+      ]
+    }
+  ]
+}

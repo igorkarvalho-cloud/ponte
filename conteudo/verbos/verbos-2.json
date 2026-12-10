@@ -1,0 +1,324 @@
+{
+  "verbos": [
+    {
+      "id": "work", "en": "work", "pt": "trabalhar",
+      "formas": { "en": "work · works · worked · working", "pt": "trabalho · trabalha · trabalhei · trabalhando" },
+      "nota": {
+        "en": "Regular -ar verb: trabalho, trabalha, trabalhei. \"Funcionar\" is \"work\" for machines: \"o celular não funciona\".",
+        "pt": "\"Work\" também é \"funcionar\": \"My phone doesn't work\". \"At work\" = no trabalho."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I work from Monday to Friday, | but sometimes | I work on Saturdays too.", "pt": "Eu trabalho de segunda a sexta, | mas às vezes | trabalho no sábado também." },
+        { "t": "agora", "en": "She's working from home | this week | because her son is sick.", "pt": "Ela tá trabalhando de casa | essa semana | porque o filho dela tá doente." },
+        { "t": "passado", "en": "I worked | in a restaurant | when I first moved here.", "pt": "Eu trabalhei | num restaurante | quando me mudei pra cá." },
+        { "t": "futuro", "en": "I'm going to work late | tonight, | so don't wait for me for dinner.", "pt": "Eu vou trabalhar até tarde | hoje, | então não me espera pro jantar." },
+        { "t": "nao", "en": "My phone isn't working, | can I use yours | for a second?", "pt": "Meu celular não tá funcionando, | posso usar o seu | um segundinho?" },
+        { "t": "pergunta", "en": "Where do you work? | Is it far | from your house?", "pt": "Onde você trabalha? | É longe | da sua casa?" }
+      ]
+    },
+    {
+      "id": "live", "en": "live", "pt": "morar / viver",
+      "formas": { "en": "live · lives · lived · living", "pt": "moro · mora · morei · morando" },
+      "nota": {
+        "en": "\"Morar\" is where you live (your home); \"viver\" is about life itself: \"viver bem\".",
+        "pt": "\"Live\" serve para \"morar\" e \"viver\": \"I live in Queens\", \"live a good life\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I live with my family | in a small apartment | near the park.", "pt": "Eu moro com a minha família | num apartamento pequeno | perto do parque." },
+        { "t": "agora", "en": "My brother is living | in Portugal | for a few months.", "pt": "Meu irmão tá morando | em Portugal | por uns meses." },
+        { "t": "passado", "en": "We lived in São Paulo | for ten years | before we came here.", "pt": "A gente morou em São Paulo | por dez anos | antes de vir pra cá." },
+        { "t": "futuro", "en": "One day | I'm going to live | near the beach.", "pt": "Um dia | eu vou morar | perto da praia." },
+        { "t": "nao", "en": "I don't live | in the city anymore, | I moved to New Jersey.", "pt": "Eu não moro mais | na cidade, | me mudei pra Nova Jersey." },
+        { "t": "pergunta", "en": "How long have you lived | here? | Do you like it?", "pt": "Faz quanto tempo que você mora | aqui? | Você gosta?" }
+      ]
+    },
+    {
+      "id": "love", "en": "love", "pt": "amar / adorar",
+      "formas": { "en": "love · loves · loved · loving", "pt": "amo · ama · amei · amando" },
+      "nota": {
+        "en": "\"Amar\" is strong, for people you love. For things you love, Brazilians say \"adorar\": \"adoro chocolate\".",
+        "pt": "\"Love\" serve para pessoas e coisas: \"I love you\", \"I love pizza\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I love you | more than anything | in this world.", "pt": "Eu te amo | mais do que tudo | nesse mundo." },
+        { "t": "agora", "en": "I'm loving | this weather, | it's perfect for a walk.", "pt": "Tô adorando | esse tempo, | tá perfeito pra uma caminhada." },
+        { "t": "passado", "en": "My parents loved | the gift you gave them, | thank you so much.", "pt": "Meus pais amaram | o presente que você deu, | muito obrigado." },
+        { "t": "futuro", "en": "You're going to love | this song, | listen to it.", "pt": "Você vai amar | essa música, | escuta só." },
+        { "t": "nao", "en": "I don't love | my job, | but I like the people there.", "pt": "Eu não amo | meu trabalho, | mas gosto das pessoas de lá." },
+        { "t": "pergunta", "en": "Do you love | spicy food | or is it too much for you?", "pt": "Você adora | comida apimentada | ou é demais pra você?" }
+      ]
+    },
+    {
+      "id": "feel", "en": "feel", "pt": "sentir",
+      "formas": { "en": "feel · feels · felt · feeling", "pt": "sinto · sente · senti · sentindo" },
+      "nota": {
+        "en": "For how you feel, Portuguese uses \"me sinto\" (reflexive): \"eu me sinto bem\". Or simply \"tô\": \"tô cansado\".",
+        "pt": "\"Feel\" + adjetivo: \"I feel tired\", \"I feel better\". No passado: \"felt\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I always feel better | after I go | for a run.", "pt": "Eu sempre me sinto melhor | depois que eu vou | correr." },
+        { "t": "agora", "en": "I'm not feeling well | today, | I think I'm getting a cold.", "pt": "Eu não tô me sentindo bem | hoje, | acho que tô ficando resfriado." },
+        { "t": "passado", "en": "I felt so nervous | before the interview, | but it went well.", "pt": "Eu fiquei muito nervoso | antes da entrevista, | mas deu tudo certo." },
+        { "t": "futuro", "en": "Drink some water, | you're going to feel | better soon.", "pt": "Bebe um pouco de água, | você vai se sentir | melhor logo." },
+        { "t": "nao", "en": "I don't feel like | going out tonight, | let's stay home.", "pt": "Eu não tô a fim | de sair hoje, | vamos ficar em casa." },
+        { "t": "pergunta", "en": "How are you feeling | today? | Better than yesterday?", "pt": "Como você tá se sentindo | hoje? | Melhor que ontem?" }
+      ]
+    },
+    {
+      "id": "try", "en": "try", "pt": "tentar / experimentar",
+      "formas": { "en": "try · tries · tried · trying", "pt": "tento · tenta · tentei · tentando" },
+      "nota": {
+        "en": "\"Tentar\" is to make an effort; \"experimentar\" is to try food or clothes.",
+        "pt": "\"Try\" serve para \"tentar\" e \"experimentar\": \"try again\", \"try this cake\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I try to speak English | every day, | even for a few minutes.", "pt": "Eu tento falar inglês | todo dia, | nem que seja por uns minutos." },
+        { "t": "agora", "en": "I'm trying to call him, | but his phone | is off.", "pt": "Tô tentando ligar pra ele, | mas o celular dele | tá desligado." },
+        { "t": "passado", "en": "I tried | açaí for the first time | and I loved it.", "pt": "Eu experimentei | açaí pela primeira vez | e amei." },
+        { "t": "futuro", "en": "I'm going to try | again tomorrow, | I'm not giving up.", "pt": "Eu vou tentar | de novo amanhã, | não vou desistir." },
+        { "t": "nao", "en": "Don't try | to do everything alone, | ask for help.", "pt": "Não tenta | fazer tudo sozinho, | pede ajuda." },
+        { "t": "pergunta", "en": "Can I try | this jacket on? | Where's the fitting room?", "pt": "Posso experimentar | essa jaqueta? | Onde fica o provador?" }
+      ]
+    },
+    {
+      "id": "ask", "en": "ask", "pt": "perguntar / pedir",
+      "formas": { "en": "ask · asks · asked · asking", "pt": "pergunto · pergunta · perguntei · pedi" },
+      "nota": {
+        "en": "\"Perguntar\" is to ask a question; \"pedir\" is to ask for something: \"pedir ajuda\", \"pedir uma pizza\".",
+        "pt": "\"Ask\" é \"perguntar\"; \"ask for\" é \"pedir\": \"ask for help\", \"ask for the check\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My daughter asks me | a hundred questions | every day.", "pt": "Minha filha me pergunta | cem coisas | todo dia." },
+        { "t": "agora", "en": "I'm not asking you | to do it today, | just when you can.", "pt": "Eu não tô te pedindo | pra fazer hoje, | só quando você puder." },
+        { "t": "passado", "en": "I asked the waiter | for the check | twenty minutes ago.", "pt": "Eu pedi | a conta pro garçom | faz vinte minutos." },
+        { "t": "futuro", "en": "I'm going to ask my boss | for a day off | next week.", "pt": "Eu vou pedir pro meu chefe | um dia de folga | na semana que vem." },
+        { "t": "nao", "en": "Don't be shy, | if you don't understand, | just ask.", "pt": "Não fica com vergonha, | se você não entender, | é só perguntar." },
+        { "t": "pergunta", "en": "Can I ask you | something personal? | You don't have to answer.", "pt": "Posso te perguntar | uma coisa pessoal? | Você não precisa responder." }
+      ]
+    },
+    {
+      "id": "help", "en": "help", "pt": "ajudar",
+      "formas": { "en": "help · helps · helped · helping", "pt": "ajudo · ajuda · ajudei · ajudando" },
+      "nota": {
+        "en": "Object pronouns go before the verb in Brazil: \"me ajuda\", \"te ajudo\".",
+        "pt": "\"Help\" + pessoa + verbo, sem \"to\" se quiser: \"Help me carry this\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My neighbor always helps me | with the groceries | when I come home.", "pt": "Minha vizinha sempre me ajuda | com as compras | quando eu chego em casa." },
+        { "t": "agora", "en": "I'm helping my sister | move to her new apartment | this weekend.", "pt": "Tô ajudando minha irmã | a se mudar pro apartamento novo | nesse fim de semana." },
+        { "t": "passado", "en": "Thank you so much, | you really helped me | today.", "pt": "Muito obrigado, | você me ajudou muito | hoje." },
+        { "t": "futuro", "en": "Don't worry, | I'm going to help you | with your homework later.", "pt": "Não se preocupa, | eu vou te ajudar | com a lição mais tarde." },
+        { "t": "nao", "en": "Sorry, | I can't help you | right now, I'm driving.", "pt": "Desculpa, | não consigo te ajudar | agora, tô dirigindo." },
+        { "t": "pergunta", "en": "Could you help me | carry these bags | to the car?", "pt": "Você poderia me ajudar | a levar essas sacolas | até o carro?" }
+      ]
+    },
+    {
+      "id": "call", "en": "call", "pt": "ligar / chamar",
+      "formas": { "en": "call · calls · called · calling", "pt": "ligo · liga · liguei · ligando" },
+      "nota": {
+        "en": "\"Ligar pra\" = to call someone on the phone. \"Chamar\" = to call someone over, or what something is called: \"Como se chama?\".",
+        "pt": "\"Call\" = ligar ou chamar. \"Call me back\" = me liga de volta. \"What's it called?\" = como se chama?"
+      },
+      "frases": [
+        { "t": "rotina", "en": "I call my mom | every Sunday | to see how she's doing.", "pt": "Eu ligo pra minha mãe | todo domingo | pra saber como ela tá." },
+        { "t": "agora", "en": "Someone is calling me, | hold on, | I'll be right back.", "pt": "Tem alguém me ligando, | espera aí, | já volto." },
+        { "t": "passado", "en": "I called you | three times this morning, | where were you?", "pt": "Eu te liguei | três vezes hoje de manhã, | onde você tava?" },
+        { "t": "futuro", "en": "I'm going to call | the restaurant | to make a reservation.", "pt": "Eu vou ligar | pro restaurante | pra fazer uma reserva." },
+        { "t": "nao", "en": "Don't call me | after ten, | I go to bed early.", "pt": "Não me liga | depois das dez, | eu durmo cedo." },
+        { "t": "pergunta", "en": "What do you call this | in English? | I forgot the word.", "pt": "Como se chama isso | em inglês? | Esqueci a palavra." }
+      ]
+    },
+    {
+      "id": "talk", "en": "talk", "pt": "conversar / falar",
+      "formas": { "en": "talk · talks · talked · talking", "pt": "converso · conversa · conversei · conversando" },
+      "nota": {
+        "en": "\"Conversar\" is to chat or talk with someone; \"falar\" works too: \"falar com você\".",
+        "pt": "\"Talk to\" ou \"talk with\" alguém. \"Talk about\" = falar sobre."
+      },
+      "frases": [
+        { "t": "rotina", "en": "We talk on the phone | almost every night | before we go to sleep.", "pt": "A gente conversa no telefone | quase toda noite | antes de dormir." },
+        { "t": "agora", "en": "What are you guys | talking about? | It sounds interesting.", "pt": "Sobre o que vocês | tão conversando? | Parece interessante." },
+        { "t": "passado", "en": "I talked to my boss | about my schedule | and he understood.", "pt": "Eu conversei com meu chefe | sobre meu horário | e ele entendeu." },
+        { "t": "futuro", "en": "We're going to talk | about it later, | okay?", "pt": "A gente vai conversar | sobre isso depois, | tá bom?" },
+        { "t": "nao", "en": "I don't want to talk | about work | on the weekend.", "pt": "Eu não quero falar | de trabalho | no fim de semana." },
+        { "t": "pergunta", "en": "Can we talk | for a minute? | It's important.", "pt": "A gente pode conversar | um minuto? | É importante." }
+      ]
+    },
+    {
+      "id": "speak", "en": "speak", "pt": "falar",
+      "formas": { "en": "speak · speaks · spoke · speaking", "pt": "falo · fala · falei · falando" },
+      "nota": {
+        "en": "\"Falar\" covers speak, talk and say. \"Você fala inglês?\" = \"Do you speak English?\".",
+        "pt": "\"Speak\" é usado com idiomas: \"I speak Portuguese\". No passado: \"spoke\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I speak Portuguese at home | and English | at work.", "pt": "Eu falo português em casa | e inglês | no trabalho." },
+        { "t": "agora", "en": "I'm speaking a lot more English | now | than last year.", "pt": "Eu tô falando muito mais inglês | agora | do que no ano passado." },
+        { "t": "passado", "en": "I spoke to the manager | and she gave us | a discount.", "pt": "Eu falei com a gerente | e ela deu | um desconto pra gente." },
+        { "t": "futuro", "en": "One day | I'm going to speak English | without thinking.", "pt": "Um dia | eu vou falar inglês | sem pensar." },
+        { "t": "nao", "en": "Sorry, | I don't speak Spanish, | only Portuguese and English.", "pt": "Desculpa, | eu não falo espanhol, | só português e inglês." },
+        { "t": "pergunta", "en": "Could you speak | a little slower, | please?", "pt": "Você poderia falar | um pouco mais devagar, | por favor?" }
+      ]
+    },
+    {
+      "id": "understand", "en": "understand", "pt": "entender",
+      "formas": { "en": "understand · understands · understood · understanding", "pt": "entendo · entende · entendi · entendendo" },
+      "nota": {
+        "en": "\"Entendi!\" (I got it!) and \"Não entendi\" (I didn't get it) are two of the most useful words you can learn.",
+        "pt": "\"Understand\" no passado: \"understood\". \"Got it!\" é o \"entendi!\" informal."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I understand | almost everything, | but I still can't speak fast.", "pt": "Eu entendo | quase tudo, | mas ainda não consigo falar rápido." },
+        { "t": "agora", "en": "I'm starting to understand | the movies | without subtitles.", "pt": "Eu tô começando a entender | os filmes | sem legenda." },
+        { "t": "passado", "en": "Sorry, | I didn't understand, | can you say that again?", "pt": "Desculpa, | não entendi, | pode repetir?" },
+        { "t": "futuro", "en": "Don't worry, | you're going to understand | with time.", "pt": "Não se preocupa, | você vai entender | com o tempo." },
+        { "t": "nao", "en": "I don't understand | why the train | is always late.", "pt": "Eu não entendo | por que o trem | sempre atrasa." },
+        { "t": "pergunta", "en": "Do you understand | what I mean, | or should I explain again?", "pt": "Você entende | o que eu quero dizer, | ou explico de novo?" }
+      ]
+    },
+    {
+      "id": "learn", "en": "learn", "pt": "aprender",
+      "formas": { "en": "learn · learns · learned · learning", "pt": "aprendo · aprende · aprendi · aprendendo" },
+      "nota": {
+        "en": "\"Aprender a\" + verb: \"aprender a dirigir\", \"aprender a cozinhar\".",
+        "pt": "\"Learn\" é aprender; \"teach\" é ensinar. \"Learn how to\" + verbo: \"learn how to drive\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "Kids learn languages | so fast, | it's impressive.", "pt": "Criança aprende idioma | muito rápido, | é impressionante." },
+        { "t": "agora", "en": "I'm learning English | because one day | I'd like to have real conversations.", "pt": "Eu tô aprendendo inglês | porque um dia | eu gostaria de ter conversas de verdade." },
+        { "t": "passado", "en": "I learned how to cook | with my grandma | when I was a kid.", "pt": "Eu aprendi a cozinhar | com a minha avó | quando eu era criança." },
+        { "t": "futuro", "en": "This year | I'm going to learn | how to drive.", "pt": "Esse ano | eu vou aprender | a dirigir." },
+        { "t": "nao", "en": "You don't learn a language | in one week, | you need patience.", "pt": "Ninguém aprende um idioma | em uma semana, | precisa de paciência." },
+        { "t": "pergunta", "en": "Where did you learn | to speak Portuguese | so well?", "pt": "Onde você aprendeu | a falar português | tão bem?" }
+      ]
+    },
+    {
+      "id": "study", "en": "study", "pt": "estudar",
+      "formas": { "en": "study · studies · studied · studying", "pt": "estudo · estuda · estudei · estudando" },
+      "nota": {
+        "en": "Regular -ar verb, easy to conjugate: estudo, estuda, estudei.",
+        "pt": "Com he/she: \"studies\". No passado: \"studied\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I study at night | after my daughter | goes to sleep.", "pt": "Eu estudo à noite | depois que minha filha | vai dormir." },
+        { "t": "agora", "en": "I'm studying | software engineering | and I really like it.", "pt": "Eu tô estudando | engenharia de software | e tô gostando muito." },
+        { "t": "passado", "en": "I studied all weekend | for the test, | I hope it was enough.", "pt": "Eu estudei o fim de semana todo | pra prova, | espero que tenha sido suficiente." },
+        { "t": "futuro", "en": "I'm going to study | for one more hour | and then rest.", "pt": "Eu vou estudar | mais uma hora | e depois descansar." },
+        { "t": "nao", "en": "I didn't study yesterday | because I was | too tired.", "pt": "Eu não estudei ontem | porque eu tava | cansado demais." },
+        { "t": "pergunta", "en": "What are you studying? | Is it hard?", "pt": "O que você tá estudando? | É difícil?" }
+      ]
+    },
+    {
+      "id": "read", "en": "read", "pt": "ler",
+      "formas": { "en": "read · reads · read · reading", "pt": "leio · lê · li · lendo" },
+      "nota": {
+        "en": "Short irregular verb: eu leio, você lê, eu li.",
+        "pt": "\"Read\" no passado se escreve igual, mas se pronuncia \"red\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I read a little | before bed, | it helps me relax.", "pt": "Eu leio um pouco | antes de dormir, | me ajuda a relaxar." },
+        { "t": "agora", "en": "I'm reading a book | about the history of Brazil, | it's so interesting.", "pt": "Tô lendo um livro | sobre a história do Brasil, | é muito interessante." },
+        { "t": "passado", "en": "I read your message, | but I forgot | to answer.", "pt": "Eu li sua mensagem, | mas esqueci | de responder." },
+        { "t": "futuro", "en": "I'm going to read | the contract carefully | before I sign it.", "pt": "Eu vou ler | o contrato com calma | antes de assinar." },
+        { "t": "nao", "en": "I can't read this, | the letters | are too small.", "pt": "Não consigo ler isso, | as letras | são muito pequenas." },
+        { "t": "pergunta", "en": "Can you read | this sign for me? | What does it say?", "pt": "Você pode ler | essa placa pra mim? | O que tá escrito?" }
+      ]
+    },
+    {
+      "id": "write", "en": "write", "pt": "escrever",
+      "formas": { "en": "write · writes · wrote · writing", "pt": "escrevo · escreve · escrevi · escrevendo" },
+      "nota": {
+        "en": "Regular -er verb: escrevo, escreve, escrevi.",
+        "pt": "\"Write\" no passado: \"wrote\". O \"w\" não se pronuncia."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I write | five new words | in my notebook every day.", "pt": "Eu escrevo | cinco palavras novas | no meu caderno todo dia." },
+        { "t": "agora", "en": "I'm writing an email | to my teacher | about the project.", "pt": "Tô escrevendo um e-mail | pro meu professor | sobre o projeto." },
+        { "t": "passado", "en": "My daughter wrote me | a little letter | for Father's Day.", "pt": "Minha filha me escreveu | uma cartinha | pro Dia dos Pais." },
+        { "t": "futuro", "en": "I'm going to write | everything down | so I don't forget.", "pt": "Eu vou anotar | tudo | pra não esquecer." },
+        { "t": "nao", "en": "Don't write | your password | on a piece of paper.", "pt": "Não escreve | sua senha | num pedaço de papel." },
+        { "t": "pergunta", "en": "How do you write | your last name? | Can you spell it?", "pt": "Como se escreve | seu sobrenome? | Pode soletrar?" }
+      ]
+    },
+    {
+      "id": "listen", "en": "listen", "pt": "ouvir / escutar",
+      "formas": { "en": "listen · listens · listened · listening", "pt": "escuto · escuta · escutei · escutando" },
+      "nota": {
+        "en": "\"Escuta!\" or \"Olha!\" are used to get someone's attention.",
+        "pt": "\"Listen to\" + coisa: \"listen to music\". O \"t\" não se pronuncia."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I listen to podcasts | on the train | every morning.", "pt": "Eu escuto podcast | no trem | toda manhã." },
+        { "t": "agora", "en": "Are you listening to me? | This is important.", "pt": "Você tá me escutando? | Isso é importante." },
+        { "t": "passado", "en": "We listened to | old Brazilian songs | all night long.", "pt": "A gente ouviu | músicas brasileiras antigas | a noite toda." },
+        { "t": "futuro", "en": "I'm going to listen to | this lesson again | until I understand everything.", "pt": "Eu vou ouvir | essa lição de novo | até entender tudo." },
+        { "t": "nao", "en": "He never listens to | anyone, | he always does what he wants.", "pt": "Ele nunca escuta | ninguém, | sempre faz o que quer." },
+        { "t": "pergunta", "en": "What kind of music | do you listen to | when you're sad?", "pt": "Que tipo de música | você escuta | quando tá triste?" }
+      ]
+    },
+    {
+      "id": "hear", "en": "hear", "pt": "ouvir",
+      "formas": { "en": "hear · hears · heard · hearing", "pt": "ouço · ouve · ouvi · ouvindo" },
+      "nota": {
+        "en": "\"Ouvir\" is both hear and listen. \"Ouvi dizer que…\" = \"I heard that…\".",
+        "pt": "\"Hear\" é ouvir sem querer; \"listen\" é prestar atenção. Passado: \"heard\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I can hear the neighbors | every night, | the walls are so thin.", "pt": "Eu consigo ouvir os vizinhos | toda noite, | as paredes são muito finas." },
+        { "t": "agora", "en": "Sorry, | I can't hear you, | the music is too loud.", "pt": "Desculpa, | não tô te ouvindo, | a música tá muito alta." },
+        { "t": "passado", "en": "I heard | that new café | is really good.", "pt": "Ouvi dizer | que aquele café novo | é muito bom." },
+        { "t": "futuro", "en": "You're going to hear | a lot of Portuguese | at the party.", "pt": "Você vai ouvir | muito português | na festa." },
+        { "t": "nao", "en": "I didn't hear | my alarm | this morning.", "pt": "Eu não ouvi | meu despertador | hoje de manhã." },
+        { "t": "pergunta", "en": "Did you hear | the news? | They're getting married!", "pt": "Você ficou sabendo | da novidade? | Eles vão se casar!" }
+      ]
+    },
+    {
+      "id": "watch", "en": "watch", "pt": "assistir / ver",
+      "formas": { "en": "watch · watches · watched · watching", "pt": "assisto · assiste · assisti · assistindo" },
+      "nota": {
+        "en": "Brazilians say \"assistir\" or just \"ver\": \"ver um filme\". \"Assistir\" usually takes \"a\": \"assistir ao jogo\", but in speech people drop it.",
+        "pt": "\"Watch\" é assistir com atenção (TV, filme, jogo). \"Watch out!\" = cuidado!"
+      },
+      "frases": [
+        { "t": "rotina", "en": "We watch a movie | together | every Friday night.", "pt": "A gente vê um filme | junto | toda sexta à noite." },
+        { "t": "agora", "en": "I'm watching a series | in English | to practice my listening.", "pt": "Tô assistindo uma série | em inglês | pra treinar o ouvido." },
+        { "t": "passado", "en": "Did you watch the game | last night? | It was crazy!", "pt": "Você viu o jogo | ontem à noite? | Foi uma loucura!" },
+        { "t": "futuro", "en": "We're going to watch | the fireworks | from the roof.", "pt": "A gente vai ver | os fogos | do terraço." },
+        { "t": "nao", "en": "I don't watch | a lot of TV, | I prefer YouTube.", "pt": "Eu não vejo | muita TV, | prefiro YouTube." },
+        { "t": "pergunta", "en": "Can you watch | my bag for a second? | I'll be right back.", "pt": "Você pode olhar | minha bolsa um segundo? | Já volto." }
+      ]
+    },
+    {
+      "id": "buy", "en": "buy", "pt": "comprar",
+      "formas": { "en": "buy · buys · bought · buying", "pt": "compro · compra · comprei · comprando" },
+      "nota": {
+        "en": "Regular -ar verb. \"Fazer compras\" = to go shopping or grocery shopping.",
+        "pt": "\"Buy\" no passado: \"bought\" (pronuncia \"bót\")."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I usually buy | fruit and vegetables | at the market on Saturdays.", "pt": "Eu normalmente compro | fruta e verdura | na feira aos sábados." },
+        { "t": "agora", "en": "I'm buying | a gift for my mom, | can you help me choose?", "pt": "Tô comprando | um presente pra minha mãe, | você me ajuda a escolher?" },
+        { "t": "passado", "en": "I bought | new shoes yesterday, | but they're a little tight.", "pt": "Eu comprei | um tênis novo ontem, | mas ele tá meio apertado." },
+        { "t": "futuro", "en": "We're going to buy | a car | next year.", "pt": "A gente vai comprar | um carro | no ano que vem." },
+        { "t": "nao", "en": "Don't buy | anything for me, | I don't need anything.", "pt": "Não compra | nada pra mim, | eu não preciso de nada." },
+        { "t": "pergunta", "en": "Where did you buy | that jacket? | It looks great on you.", "pt": "Onde você comprou | essa jaqueta? | Ficou ótima em você." }
+      ]
+    },
+    {
+      "id": "pay", "en": "pay", "pt": "pagar",
+      "formas": { "en": "pay · pays · paid · paying", "pt": "pago · paga · paguei · pagando" },
+      "nota": {
+        "en": "\"Pagar\" changes spelling in the past: \"eu paguei\". \"Fica por minha conta\" = \"It's on me\".",
+        "pt": "\"Pay for\" + coisa: \"pay for dinner\". Passado: \"paid\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I pay the rent | at the beginning | of every month.", "pt": "Eu pago o aluguel | no começo | de todo mês." },
+        { "t": "agora", "en": "Put your money away, | I'm paying today, | it's my turn.", "pt": "Guarda seu dinheiro, | hoje eu pago, | é a minha vez." },
+        { "t": "passado", "en": "I already paid | the bill online, | don't worry.", "pt": "Eu já paguei | a conta pela internet, | não se preocupa." },
+        { "t": "futuro", "en": "I'm going to pay you back | on Friday, | I promise.", "pt": "Eu vou te devolver o dinheiro | na sexta, | prometo." },
+        { "t": "nao", "en": "You don't have to pay | for the kids, | they eat for free.", "pt": "Você não precisa pagar | pelas crianças, | elas comem de graça." },
+        { "t": "pergunta", "en": "Can I pay | by card, | or is it cash only?", "pt": "Posso pagar | no cartão, | ou é só dinheiro?" }
+      ]
+    }
+  ]
+}

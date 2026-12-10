@@ -1,0 +1,318 @@
+{
+  "_comoUsar": "A Base aparece antes dos verbos. 'titulo', 'intro', 'tabela' e 'dicas' são escritos para o idioma NATIVO do aluno: a chave 'pt' é para quem fala português (aprende inglês) e 'en' é para quem fala inglês (aprende português). As frases são pares com blocos separados por |.",
+  "topicos": [
+    {
+      "id": "ser-estar",
+      "titulo": {
+        "pt": "O verbo to be",
+        "en": "Ser and estar"
+      },
+      "subtitulo": {
+        "pt": "Ser e estar num verbo só",
+        "en": "Two verbs for \"to be\""
+      },
+      "intro": {
+        "pt": "Em inglês, \"ser\" e \"estar\" são o mesmo verbo: to be. \"I'm Brazilian\" é \"eu sou brasileiro\", e \"I'm tired\" é \"eu tô cansado\". Muda só a pessoa.",
+        "en": "Portuguese has two verbs for \"to be\". Use SER for what something is (name, origin, job, personality) and ESTAR for how or where it is right now (feelings, location, temporary states). In speech, \"estou\" becomes \"tô\" and \"está\" becomes \"tá\"."
+      },
+      "tabela": {
+        "pt": [
+          [
+            "I am · I'm",
+            "eu sou / eu tô"
+          ],
+          [
+            "you are · you're",
+            "você é / você tá"
+          ],
+          [
+            "he is · he's",
+            "ele é / ele tá"
+          ],
+          [
+            "she is · she's",
+            "ela é / ela tá"
+          ],
+          [
+            "it is · it's",
+            "é / tá (para coisas, tempo e hora)"
+          ],
+          [
+            "we are · we're",
+            "a gente é / a gente tá"
+          ],
+          [
+            "they are · they're",
+            "eles são / eles tão"
+          ]
+        ],
+        "en": [
+          [
+            "eu sou · eu tô",
+            "I am"
+          ],
+          [
+            "você é · você tá",
+            "you are"
+          ],
+          [
+            "ele é · ele tá",
+            "he is"
+          ],
+          [
+            "ela é · ela tá",
+            "she is"
+          ],
+          [
+            "a gente é · a gente tá",
+            "we are (everyday)"
+          ],
+          [
+            "nós somos · nós estamos",
+            "we are (formal)"
+          ],
+          [
+            "eles são · eles tão",
+            "they are"
+          ]
+        ]
+      },
+      "dicas": {
+        "pt": [
+          "Na fala, use sempre a forma curta: I'm, you're, she's, we're.",
+          "Negativa: coloque \"not\" depois: I'm not, she's not, they're not.",
+          "Pergunta: inverta: You are → Are you…? She is → Is she…?",
+          "No passado: I was, he was, she was · you were, we were, they were."
+        ],
+        "en": [
+          "SER: Eu sou brasileiro. Ela é enfermeira. A gente é de Nova York.",
+          "ESTAR: Eu tô cansado. Ela tá no trabalho. A gente tá com fome.",
+          "\"A gente\" (literally \"the people\") is the everyday \"we\", and it takes the same verb as \"ele\": a gente é, a gente tá.",
+          "Past: SER → fui, foi · ESTAR → tava (spoken) / estava."
+        ]
+      },
+      "frases": [
+        {
+          "en": "I'm Brazilian, | but my wife | is from New York.",
+          "pt": "Eu sou brasileiro, | mas minha esposa | é de Nova York."
+        },
+        {
+          "en": "We're really tired | because we worked | all day.",
+          "pt": "A gente tá muito cansado | porque a gente trabalhou | o dia todo."
+        },
+        {
+          "en": "She's a nurse | and she's at the hospital | right now.",
+          "pt": "Ela é enfermeira | e ela tá no hospital | agora."
+        },
+        {
+          "en": "I'm not angry, | I'm just | a little hungry.",
+          "pt": "Eu não tô bravo, | só tô | com um pouco de fome."
+        },
+        {
+          "en": "Are you okay? | You look | a little nervous.",
+          "pt": "Você tá bem? | Você parece | meio nervoso."
+        },
+        {
+          "en": "It was cold yesterday, | but today | it's beautiful outside.",
+          "pt": "Ontem tava frio, | mas hoje | tá lindo lá fora."
+        }
+      ]
+    },
+    {
+      "id": "perguntas",
+      "titulo": {
+        "pt": "Perguntas e negativas",
+        "en": "Questions and \"no\""
+      },
+      "subtitulo": {
+        "pt": "O truque do do, does e did",
+        "en": "The easiest part of Portuguese"
+      },
+      "intro": {
+        "pt": "Com o verbo to be, é só inverter ou colocar \"not\". Com todos os outros verbos, o inglês usa um ajudante: DO (I, you, we, they), DOES (he, she, it) e DID (passado, para todo mundo).",
+        "en": "Good news: Portuguese questions are just statements with a rising voice. \"Você quer café.\" → \"Você quer café?\" To say no, put NÃO before the verb: \"Eu não quero.\" No helper words needed."
+      },
+      "tabela": {
+        "pt": [
+          [
+            "Do you like…?",
+            "Você gosta de…?"
+          ],
+          [
+            "Does she work…?",
+            "Ela trabalha…?"
+          ],
+          [
+            "Did you eat?",
+            "Você comeu?"
+          ],
+          [
+            "I don't know.",
+            "Eu não sei."
+          ],
+          [
+            "She doesn't drink coffee.",
+            "Ela não toma café."
+          ],
+          [
+            "I didn't sleep.",
+            "Eu não dormi."
+          ]
+        ],
+        "en": [
+          [
+            "Você quer?",
+            "Do you want (some)?"
+          ],
+          [
+            "Eu não quero.",
+            "I don't want (it)."
+          ],
+          [
+            "Você comeu?",
+            "Did you eat?"
+          ],
+          [
+            "Eu não comi.",
+            "I didn't eat."
+          ],
+          [
+            "…, né?",
+            "…, right? (tag at the end)"
+          ],
+          [
+            "Cadê…?",
+            "Where's…? (spoken)"
+          ]
+        ]
+      },
+      "dicas": {
+        "pt": [
+          "Com does e did, o verbo volta para a forma básica: Does she work? (não \"works\"). Did you eat? (não \"ate\").",
+          "Formas curtas da fala: don't, doesn't, didn't.",
+          "Palavras de pergunta vêm antes: What do you want? Where do you live? Why did you go?"
+        ],
+        "en": [
+          "Question words go first, then the sentence: O que você quer? Onde você mora? Por que você foi?",
+          "Brazilians love ending sentences with \"né?\" (isn't it? / right?): \"Tá frio, né?\".",
+          "Double negatives are normal: \"Eu não vi nada\" = \"I didn't see anything\"."
+        ]
+      },
+      "frases": [
+        {
+          "en": "Do you want to grab | a coffee | after work?",
+          "pt": "Você quer tomar | um café | depois do trabalho?"
+        },
+        {
+          "en": "My sister doesn't eat meat, | so let's order | a vegetarian pizza.",
+          "pt": "Minha irmã não come carne, | então vamos pedir | uma pizza vegetariana."
+        },
+        {
+          "en": "I didn't understand | what he said, | did you?",
+          "pt": "Eu não entendi | o que ele falou, | e você?"
+        },
+        {
+          "en": "Where do you work? | Is it far | from here?",
+          "pt": "Onde você trabalha? | É longe | daqui?"
+        },
+        {
+          "en": "It's really cold today, | isn't it?",
+          "pt": "Tá muito frio hoje, | né?"
+        },
+        {
+          "en": "I don't know | anyone at this party, | can I stay with you?",
+          "pt": "Eu não conheço | ninguém nessa festa, | posso ficar com você?"
+        }
+      ]
+    },
+    {
+      "id": "tempos",
+      "titulo": {
+        "pt": "Os tempos em 1 minuto",
+        "en": "Tenses in one minute"
+      },
+      "subtitulo": {
+        "pt": "Rotina, agora, passado e futuro",
+        "en": "Routine, now, past and future"
+      },
+      "intro": {
+        "pt": "Com só quatro formas você já fala de quase tudo: o que você faz sempre, o que está fazendo agora, o que fez e o que vai fazer. Cada verbo dos 100 mostra essas quatro formas.",
+        "en": "With just four forms you can talk about almost anything: what you usually do, what you're doing now, what you did and what you're going to do. Every one of the 100 verbs shows these four."
+      },
+      "tabela": {
+        "pt": [
+          [
+            "I work",
+            "Rotina · eu trabalho"
+          ],
+          [
+            "I'm working",
+            "Agora · eu tô trabalhando"
+          ],
+          [
+            "I worked",
+            "Passado · eu trabalhei"
+          ],
+          [
+            "I'm going to work",
+            "Futuro · eu vou trabalhar"
+          ]
+        ],
+        "en": [
+          [
+            "eu trabalho",
+            "Routine · I work"
+          ],
+          [
+            "eu tô trabalhando",
+            "Now · I'm working"
+          ],
+          [
+            "eu trabalhei",
+            "Past · I worked"
+          ],
+          [
+            "eu vou trabalhar",
+            "Future · I'm going to work"
+          ]
+        ]
+      },
+      "dicas": {
+        "pt": [
+          "Rotina com he/she/it ganha -s: I work → she works.",
+          "Agora = to be + -ing: I'm eating, she's sleeping, we're working.",
+          "Passado regular termina em -ed (worked, played). Os irregulares (ate, went, saw) você aprende verbo a verbo.",
+          "Futuro do dia a dia = going to + verbo. Na fala vira \"gonna\"."
+        ],
+        "en": [
+          "Now = tô / tá + verb ending in -ndo: tô comendo, tá chovendo, a gente tá trabalhando.",
+          "Future = vou / vai + infinitive: vou comer, ela vai viajar. Simple and very common.",
+          "Regular past for -ar verbs: eu -ei, ele/ela -ou: trabalhei, trabalhou.",
+          "Routine for -ar verbs: eu -o, ele/ela -a: eu trabalho, ela trabalha."
+        ]
+      },
+      "frases": [
+        {
+          "en": "I work every day, | but today | I'm working from home.",
+          "pt": "Eu trabalho todo dia, | mas hoje | tô trabalhando de casa."
+        },
+        {
+          "en": "Yesterday I worked | until ten, | so I'm really tired.",
+          "pt": "Ontem eu trabalhei | até as dez, | então tô muito cansado."
+        },
+        {
+          "en": "Tomorrow I'm going to work | in the morning | and rest in the afternoon.",
+          "pt": "Amanhã eu vou trabalhar | de manhã | e descansar à tarde."
+        },
+        {
+          "en": "She usually drinks tea, | but today | she's drinking coffee.",
+          "pt": "Ela normalmente toma chá, | mas hoje | ela tá tomando café."
+        },
+        {
+          "en": "We went to the beach | last week | and we're going back on Sunday.",
+          "pt": "A gente foi pra praia | semana passada | e vai voltar no domingo."
+        }
+      ]
+    }
+  ]
+}

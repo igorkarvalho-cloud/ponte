@@ -1,0 +1,324 @@
+{
+  "verbos": [
+    {
+      "id": "be", "en": "be", "pt": "ser / estar",
+      "formas": { "en": "I am · you are · he is · I was · being", "pt": "sou · é · tô · tá · fui · estava" },
+      "nota": {
+        "en": "Portuguese splits \"to be\" in two: \"ser\" for what something is (name, origin, job) and \"estar\" for how or where it is right now.",
+        "pt": "Em inglês, \"ser\" e \"estar\" são o mesmo verbo: \"I'm Brazilian\" (sou) e \"I'm tired\" (tô)."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I'm Brazilian, | but I've been living | in New York | for five years.", "pt": "Eu sou brasileiro, | mas eu moro | em Nova York | há cinco anos." },
+        { "t": "agora", "en": "I'm really tired today | because I worked | all night.", "pt": "Eu tô muito cansado hoje | porque eu trabalhei | a noite toda." },
+        { "t": "passado", "en": "The party was amazing, | everybody was dancing | until two in the morning.", "pt": "A festa foi incrível, | todo mundo tava dançando | até as duas da manhã." },
+        { "t": "futuro", "en": "Tomorrow is going to be | a long day, | so I'm going to sleep early.", "pt": "Amanhã vai ser | um dia longo, | então eu vou dormir cedo." },
+        { "t": "nao", "en": "She's not here right now, | she's at work | until six.", "pt": "Ela não tá aqui agora, | ela tá no trabalho | até as seis." },
+        { "t": "pergunta", "en": "Are you okay? | You look a little worried | today.", "pt": "Você tá bem? | Você parece meio preocupado | hoje." }
+      ]
+    },
+    {
+      "id": "have", "en": "have", "pt": "ter",
+      "formas": { "en": "have · has · had · having", "pt": "tenho · tem · tive · tendo" },
+      "nota": {
+        "en": "Brazilians use \"tem\" for \"there is\" too: \"Tem um café aqui perto\" = \"There's a café nearby\". Age also uses \"ter\": \"tenho 30 anos\".",
+        "pt": "\"Have\" vira \"has\" com he/she/it: \"She has two kids\". Idade usa \"to be\": \"I'm 30\", nunca \"I have 30\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I have two brothers | and they both live | in Brazil.", "pt": "Eu tenho dois irmãos | e os dois moram | no Brasil." },
+        { "t": "agora", "en": "We're having lunch | right now, | can I call you back?", "pt": "A gente tá almoçando | agora, | posso te ligar depois?" },
+        { "t": "passado", "en": "I had a really good time | at your house | last night.", "pt": "Eu me diverti muito | na sua casa | ontem à noite." },
+        { "t": "futuro", "en": "I'm going to have | more free time | next month.", "pt": "Eu vou ter | mais tempo livre | no mês que vem." },
+        { "t": "nao", "en": "I don't have | any cash on me, | can I pay by card?", "pt": "Eu não tô | com dinheiro aqui, | posso pagar com cartão?" },
+        { "t": "pergunta", "en": "Do you have | a minute? | I need to ask you something.", "pt": "Você tem | um minuto? | Preciso te perguntar uma coisa." }
+      ]
+    },
+    {
+      "id": "do", "en": "do", "pt": "fazer",
+      "formas": { "en": "do · does · did · doing", "pt": "faço · faz · fiz · fazendo" },
+      "nota": {
+        "en": "Portuguese has one verb, \"fazer\", for both \"do\" and \"make\".",
+        "pt": "\"Do\" também ajuda a fazer perguntas e negativas: \"Do you like…?\", \"I don't know\". E é usado para tarefas: \"do homework\", \"do the dishes\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I usually do | the dishes | after dinner.", "pt": "Eu normalmente lavo | a louça | depois do jantar." },
+        { "t": "agora", "en": "What are you doing? | I'm doing my homework | for tomorrow.", "pt": "O que você tá fazendo? | Tô fazendo minha lição | pra amanhã." },
+        { "t": "passado", "en": "I did everything | you asked me to, | don't worry.", "pt": "Eu fiz tudo | que você me pediu, | não se preocupa." },
+        { "t": "futuro", "en": "What are you going to do | this weekend? | Any plans?", "pt": "O que você vai fazer | nesse fim de semana? | Algum plano?" },
+        { "t": "nao", "en": "I don't know | what to do | about this problem.", "pt": "Eu não sei | o que fazer | com esse problema." },
+        { "t": "pergunta", "en": "Did you do | something different | with your hair?", "pt": "Você fez | alguma coisa diferente | no cabelo?" }
+      ]
+    },
+    {
+      "id": "go", "en": "go", "pt": "ir",
+      "formas": { "en": "go · goes · went · going", "pt": "vou · vai · fui · indo" },
+      "nota": {
+        "en": "\"Ir\" is very irregular: eu vou, você vai, eu fui. \"Vou\" + verb is also how you talk about the future: \"vou comer\".",
+        "pt": "\"Go\" no passado é \"went\". \"I'm going to\" + verbo é o futuro mais usado: \"I'm going to eat\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I go to the gym | three times a week, | usually in the morning.", "pt": "Eu vou pra academia | três vezes por semana, | normalmente de manhã." },
+        { "t": "agora", "en": "I'm going to the store, | do you need | anything?", "pt": "Tô indo no mercado, | você precisa | de alguma coisa?" },
+        { "t": "passado", "en": "We went to the beach | last Sunday | and the water was perfect.", "pt": "A gente foi pra praia | no domingo passado | e a água tava perfeita." },
+        { "t": "futuro", "en": "I'm going to go | to Brazil | in December.", "pt": "Eu vou | pro Brasil | em dezembro." },
+        { "t": "nao", "en": "I'm not going out tonight, | I just want to stay home | and rest.", "pt": "Eu não vou sair hoje, | só quero ficar em casa | e descansar." },
+        { "t": "pergunta", "en": "Where did you go | on vacation | last year?", "pt": "Pra onde você foi | de férias | no ano passado?" }
+      ]
+    },
+    {
+      "id": "get", "en": "get", "pt": "pegar / conseguir / chegar",
+      "formas": { "en": "get · gets · got · getting", "pt": "pego · consigo · chego · fico" },
+      "nota": {
+        "en": "There's no single Portuguese verb for \"get\": it becomes pegar, conseguir, chegar, receber or ficar depending on the sentence.",
+        "pt": "\"Get\" é o verbo coringa do inglês: \"get home\" (chegar), \"get a job\" (conseguir), \"get tired\" (ficar cansado), \"get a coffee\" (pegar)."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I usually get home | around seven | after work.", "pt": "Eu normalmente chego em casa | lá pelas sete | depois do trabalho." },
+        { "t": "agora", "en": "It's getting cold, | you should bring | a jacket.", "pt": "Tá ficando frio, | você devia levar | uma jaqueta." },
+        { "t": "passado", "en": "She got a new job | last month | and she loves it.", "pt": "Ela conseguiu um emprego novo | no mês passado | e tá adorando." },
+        { "t": "futuro", "en": "I'm going to get | a coffee, | do you want one?", "pt": "Eu vou pegar | um café, | você quer um?" },
+        { "t": "nao", "en": "I didn't get | your message, | can you send it again?", "pt": "Eu não recebi | sua mensagem, | pode mandar de novo?" },
+        { "t": "pergunta", "en": "How do I get | to the train station | from here?", "pt": "Como eu chego | na estação de trem | daqui?" }
+      ]
+    },
+    {
+      "id": "make", "en": "make", "pt": "fazer",
+      "formas": { "en": "make · makes · made · making", "pt": "faço · faz · fiz · fazendo" },
+      "nota": {
+        "en": "Same Portuguese verb as \"do\": \"fazer\". \"Make a reservation\" = \"fazer uma reserva\".",
+        "pt": "\"Make\" é para criar ou produzir algo: \"make dinner\", \"make a mistake\", \"make money\", \"make a reservation\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My mom makes | the best rice and beans | in the world.", "pt": "Minha mãe faz | o melhor arroz com feijão | do mundo." },
+        { "t": "agora", "en": "I'm making dinner, | it's going to be ready | in twenty minutes.", "pt": "Tô fazendo o jantar, | vai ficar pronto | em vinte minutos." },
+        { "t": "passado", "en": "I made a mistake | at work today, | but I fixed it.", "pt": "Eu cometi um erro | no trabalho hoje, | mas eu consertei." },
+        { "t": "futuro", "en": "I'm going to make | a reservation | for Saturday night.", "pt": "Eu vou fazer | uma reserva | pra sábado à noite." },
+        { "t": "nao", "en": "Don't worry, | it doesn't make | any difference to me.", "pt": "Não se preocupa, | não faz | diferença nenhuma pra mim." },
+        { "t": "pergunta", "en": "Can you make | a little more coffee | for us?", "pt": "Você pode fazer | um pouco mais de café | pra gente?" }
+      ]
+    },
+    {
+      "id": "want", "en": "want", "pt": "querer",
+      "formas": { "en": "want · wants · wanted · wanting", "pt": "quero · quer · quis · queria" },
+      "nota": {
+        "en": "To sound polite, Brazilians say \"eu queria\" (literally \"I wanted\") instead of \"eu quero\".",
+        "pt": "\"Want\" + verbo leva \"to\": \"I want to travel\". Na fala vira \"wanna\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I want to learn English | because I'd like to travel | more often.", "pt": "Eu quero aprender inglês | porque eu gostaria de viajar | com mais frequência." },
+        { "t": "agora", "en": "Right now | I just want | a hot shower and my bed.", "pt": "Agora | eu só quero | um banho quente e minha cama." },
+        { "t": "passado", "en": "I always wanted | to visit Rio, | and I finally did.", "pt": "Eu sempre quis | conhecer o Rio, | e finalmente conheci." },
+        { "t": "futuro", "en": "One day | I want to have | my own business.", "pt": "Um dia | eu quero ter | meu próprio negócio." },
+        { "t": "nao", "en": "I don't want to go out tonight, | I'd rather watch | a movie at home.", "pt": "Eu não quero sair hoje, | prefiro ver | um filme em casa." },
+        { "t": "pergunta", "en": "Do you want to grab | something to eat | after work?", "pt": "Você quer comer | alguma coisa | depois do trabalho?" }
+      ]
+    },
+    {
+      "id": "need", "en": "need", "pt": "precisar",
+      "formas": { "en": "need · needs · needed · needing", "pt": "preciso · precisa · precisei · precisando" },
+      "nota": {
+        "en": "\"Precisar de\" + thing (\"preciso de ajuda\"), but \"precisar\" + verb with no \"de\" (\"preciso sair\").",
+        "pt": "\"I need\" + coisa (\"I need help\"), \"I need to\" + verbo (\"I need to go\")."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I need to wake up | at five | every day for work.", "pt": "Eu preciso acordar | às cinco | todo dia pro trabalho." },
+        { "t": "agora", "en": "I need your help | with something, | do you have a minute?", "pt": "Eu preciso da sua ajuda | com uma coisa, | você tem um minuto?" },
+        { "t": "passado", "en": "I needed a break, | so I went for a walk | in the park.", "pt": "Eu precisava de uma pausa, | então fui dar uma volta | no parque." },
+        { "t": "futuro", "en": "We're going to need | a bigger table | for the party.", "pt": "A gente vai precisar | de uma mesa maior | pra festa." },
+        { "t": "nao", "en": "You don't need to bring | anything, | we have everything.", "pt": "Você não precisa trazer | nada, | a gente tem tudo." },
+        { "t": "pergunta", "en": "Do you need a ride | to the airport | tomorrow?", "pt": "Você precisa de carona | pro aeroporto | amanhã?" }
+      ]
+    },
+    {
+      "id": "like", "en": "like", "pt": "gostar",
+      "formas": { "en": "like · likes · liked · liking", "pt": "gosto · gosta · gostei · gostando" },
+      "nota": {
+        "en": "\"Gostar\" always takes \"de\": \"gosto de café\", \"gosto de você\". De + o = do, de + a = da.",
+        "pt": "\"Like\" não leva preposição: \"I like coffee\". \"I'd like\" (I would like) é \"eu gostaria\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I really like | Brazilian food, | especially feijoada.", "pt": "Eu gosto muito | de comida brasileira, | principalmente feijoada." },
+        { "t": "agora", "en": "I'm really liking | this new job, | everyone is so nice.", "pt": "Eu tô gostando muito | desse trabalho novo, | todo mundo é muito legal." },
+        { "t": "passado", "en": "Did you like the movie? | I liked it, | but the ending was weird.", "pt": "Você gostou do filme? | Eu gostei, | mas o final foi estranho." },
+        { "t": "futuro", "en": "I think you're going to like | my family, | they're very funny.", "pt": "Acho que você vai gostar | da minha família, | eles são muito engraçados." },
+        { "t": "nao", "en": "I don't like waking up early, | but I don't have | a choice.", "pt": "Eu não gosto de acordar cedo, | mas eu não tenho | escolha." },
+        { "t": "pergunta", "en": "What kind of music | do you like | to listen to?", "pt": "Que tipo de música | você gosta | de ouvir?" }
+      ]
+    },
+    {
+      "id": "know", "en": "know", "pt": "saber / conhecer",
+      "formas": { "en": "know · knows · knew · knowing", "pt": "sei · sabe · soube · conheço" },
+      "nota": {
+        "en": "\"Saber\" is for facts and skills (\"sei nadar\"); \"conhecer\" is for people and places (\"conheço o Rio\").",
+        "pt": "\"Know\" serve para \"saber\" e \"conhecer\": \"I know the answer\", \"I know her\". O \"k\" não se pronuncia."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I know a great place | for pizza | near my house.", "pt": "Eu conheço um lugar ótimo | de pizza | perto da minha casa." },
+        { "t": "agora", "en": "I know you're busy, | but can we talk | for five minutes?", "pt": "Eu sei que você tá ocupado, | mas a gente pode conversar | cinco minutinhos?" },
+        { "t": "passado", "en": "I knew you were going | to say that, | I know you too well.", "pt": "Eu sabia que você ia | falar isso, | eu te conheço bem demais." },
+        { "t": "futuro", "en": "I'm going to know | the results | by Friday.", "pt": "Eu vou saber | o resultado | até sexta." },
+        { "t": "nao", "en": "I don't know | how to cook | very well.", "pt": "Eu não sei | cozinhar | muito bem." },
+        { "t": "pergunta", "en": "Do you know | what time | the store closes?", "pt": "Você sabe | que horas | a loja fecha?" }
+      ]
+    },
+    {
+      "id": "think", "en": "think", "pt": "achar / pensar",
+      "formas": { "en": "think · thinks · thought · thinking", "pt": "acho · acha · pensei · pensando" },
+      "nota": {
+        "en": "For opinions, Brazilians say \"eu acho que\" much more than \"eu penso que\".",
+        "pt": "\"I think\" serve para \"eu acho\" e \"eu penso\". No passado vira \"thought\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I think | it's going to rain | this afternoon.", "pt": "Eu acho | que vai chover | hoje à tarde." },
+        { "t": "agora", "en": "I'm thinking about | changing jobs | next year.", "pt": "Eu tô pensando em | mudar de emprego | no ano que vem." },
+        { "t": "passado", "en": "I thought | you were coming | at eight.", "pt": "Eu achei | que você vinha | às oito." },
+        { "t": "futuro", "en": "I'm going to think | about it | and let you know tomorrow.", "pt": "Eu vou pensar | no assunto | e te aviso amanhã." },
+        { "t": "nao", "en": "I don't think | that's a good idea | right now.", "pt": "Eu não acho | que seja uma boa ideia | agora." },
+        { "t": "pergunta", "en": "What do you think | about this dress | for the wedding?", "pt": "O que você acha | desse vestido | pro casamento?" }
+      ]
+    },
+    {
+      "id": "say", "en": "say", "pt": "dizer / falar",
+      "formas": { "en": "say · says · said · saying", "pt": "digo · diz · disse · falei" },
+      "nota": {
+        "en": "In everyday speech, Brazilians use \"falar\" a lot where you'd say \"say\": \"Ele falou que…\".",
+        "pt": "\"Say\" é para o que alguém diz: \"She said she's tired\". Para contar algo a alguém, use \"tell\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My dad always says | that hard work | pays off.", "pt": "Meu pai sempre diz | que trabalho duro | vale a pena." },
+        { "t": "agora", "en": "Sorry, | I didn't hear you, | what are you saying?", "pt": "Desculpa, | não te ouvi, | o que você tá falando?" },
+        { "t": "passado", "en": "She said | she's going to be | a little late.", "pt": "Ela falou | que vai chegar | um pouco atrasada." },
+        { "t": "futuro", "en": "I'm going to say | goodbye to everyone | before I leave.", "pt": "Eu vou me despedir | de todo mundo | antes de ir embora." },
+        { "t": "nao", "en": "He didn't say | anything | about the meeting.", "pt": "Ele não falou | nada | sobre a reunião." },
+        { "t": "pergunta", "en": "How do you say | \"saudade\" | in English?", "pt": "Como se diz | \"saudade\" | em inglês?" }
+      ]
+    },
+    {
+      "id": "tell", "en": "tell", "pt": "contar / dizer",
+      "formas": { "en": "tell · tells · told · telling", "pt": "conto · conta · contei · contando" },
+      "nota": {
+        "en": "\"Contar\" is the go-to for telling news or stories: \"Vou te contar uma coisa\".",
+        "pt": "\"Tell\" sempre tem uma pessoa depois: \"tell me\", \"tell her\". \"Say\" não precisa."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My grandma always tells | the same story | at Christmas.", "pt": "Minha avó sempre conta | a mesma história | no Natal." },
+        { "t": "agora", "en": "I'm telling you, | this restaurant | is the best in town.", "pt": "Tô te falando, | esse restaurante | é o melhor da cidade." },
+        { "t": "passado", "en": "Why didn't you tell me | you were sick? | I could have helped.", "pt": "Por que você não me contou | que tava doente? | Eu podia ter ajudado." },
+        { "t": "futuro", "en": "I'm going to tell you | something, | but it's a secret.", "pt": "Eu vou te contar | uma coisa, | mas é segredo." },
+        { "t": "nao", "en": "Please don't tell anyone | about the party, | it's a surprise.", "pt": "Por favor, não conta pra ninguém | da festa, | é surpresa." },
+        { "t": "pergunta", "en": "Can you tell me | how to get | to the hospital?", "pt": "Você pode me dizer | como chegar | no hospital?" }
+      ]
+    },
+    {
+      "id": "see", "en": "see", "pt": "ver",
+      "formas": { "en": "see · sees · saw · seeing", "pt": "vejo · vê · vi · vendo" },
+      "nota": {
+        "en": "\"A gente se vê!\" is the natural \"See you!\". Past: \"eu vi\".",
+        "pt": "\"See\" no passado é \"saw\". \"See you later!\" = \"Até mais!\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I see my parents | every Sunday | for lunch.", "pt": "Eu vejo meus pais | todo domingo | no almoço." },
+        { "t": "agora", "en": "I'm seeing a lot of people | wearing jackets, | it must be cold outside.", "pt": "Tô vendo muita gente | de jaqueta, | deve tá frio lá fora." },
+        { "t": "passado", "en": "I saw your sister | at the supermarket | yesterday.", "pt": "Eu vi sua irmã | no mercado | ontem." },
+        { "t": "futuro", "en": "We're going to see each other | next weekend, | right?", "pt": "A gente vai se ver | no próximo fim de semana, | né?" },
+        { "t": "nao", "en": "I can't see anything | without my glasses.", "pt": "Eu não consigo ver nada | sem meus óculos." },
+        { "t": "pergunta", "en": "Have you seen | my keys? | I can't find them anywhere.", "pt": "Você viu | minhas chaves? | Não acho em lugar nenhum." }
+      ]
+    },
+    {
+      "id": "look", "en": "look", "pt": "olhar / parecer",
+      "formas": { "en": "look · looks · looked · looking", "pt": "olho · olha · olhei · olhando" },
+      "nota": {
+        "en": "\"Olha!\" is used all the time to get attention, like \"Look!\". For appearance, use \"parecer\" or \"estar\": \"Você tá linda\".",
+        "pt": "\"Look at\" = olhar para. \"Look\" + adjetivo = parecer: \"You look tired\". \"Look for\" = procurar."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I always look at | the weather | before I leave the house.", "pt": "Eu sempre olho | a previsão do tempo | antes de sair de casa." },
+        { "t": "agora", "en": "I'm looking for | a new apartment | closer to work.", "pt": "Tô procurando | um apartamento novo | mais perto do trabalho." },
+        { "t": "passado", "en": "You looked so happy | in the photos | from your trip.", "pt": "Você parecia tão feliz | nas fotos | da sua viagem." },
+        { "t": "futuro", "en": "I'm going to look at | the menu again, | I can't decide.", "pt": "Eu vou olhar | o cardápio de novo, | não consigo decidir." },
+        { "t": "nao", "en": "Don't look at me | like that, | I didn't do anything!", "pt": "Não me olha | assim, | eu não fiz nada!" },
+        { "t": "pergunta", "en": "How do I look? | Is this shirt okay | for the interview?", "pt": "Como eu tô? | Essa camisa tá boa | pra entrevista?" }
+      ]
+    },
+    {
+      "id": "come", "en": "come", "pt": "vir",
+      "formas": { "en": "come · comes · came · coming", "pt": "venho · vem · vim · vindo" },
+      "nota": {
+        "en": "\"Vem!\" = \"Come!\". \"Tô chegando\" is how you say \"I'm coming\" when you're on your way.",
+        "pt": "\"Come\" no passado é \"came\". \"I'm coming!\" = \"Tô indo!\" ou \"Tô chegando!\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My cousin comes | to visit us | every summer.", "pt": "Minha prima vem | visitar a gente | todo verão." },
+        { "t": "agora", "en": "I'm coming, | give me two minutes | to get ready!", "pt": "Tô indo, | me dá dois minutos | pra me arrumar!" },
+        { "t": "passado", "en": "They came to the party | even with the rain, | it was so nice.", "pt": "Eles vieram na festa | mesmo com a chuva, | foi muito legal." },
+        { "t": "futuro", "en": "Are you going to come | to dinner | on Friday?", "pt": "Você vai vir | no jantar | na sexta?" },
+        { "t": "nao", "en": "He didn't come to work | today, | I think he's sick.", "pt": "Ele não veio trabalhar | hoje, | acho que tá doente." },
+        { "t": "pergunta", "en": "Do you want to come | with me | to the store?", "pt": "Você quer vir | comigo | no mercado?" }
+      ]
+    },
+    {
+      "id": "take", "en": "take", "pt": "pegar / levar / tomar",
+      "formas": { "en": "take · takes · took · taking", "pt": "pego · leva · tomei · levando" },
+      "nota": {
+        "en": "\"Take\" splits into pegar (the train), levar (someone somewhere, or time) and tomar (a shower, medicine).",
+        "pt": "\"Take\" aparece em muitas expressões: \"take the train\", \"take a shower\", \"take a picture\", \"it takes 20 minutes\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I take the train to work, | it takes about | forty minutes.", "pt": "Eu pego o trem pro trabalho, | leva mais ou menos | quarenta minutos." },
+        { "t": "agora", "en": "She's taking a shower, | can she call you back | in ten minutes?", "pt": "Ela tá tomando banho, | ela pode te ligar | em dez minutos?" },
+        { "t": "passado", "en": "We took a lot of pictures | at the beach | last weekend.", "pt": "A gente tirou muitas fotos | na praia | no fim de semana passado." },
+        { "t": "futuro", "en": "I'm going to take | my daughter | to the park this afternoon.", "pt": "Eu vou levar | minha filha | no parque hoje à tarde." },
+        { "t": "nao", "en": "Don't forget to take | your umbrella, | it's going to rain.", "pt": "Não esquece de levar | seu guarda-chuva, | vai chover." },
+        { "t": "pergunta", "en": "How long does it take | to get to the airport | from here?", "pt": "Quanto tempo leva | pra chegar no aeroporto | daqui?" }
+      ]
+    },
+    {
+      "id": "give", "en": "give", "pt": "dar",
+      "formas": { "en": "give · gives · gave · giving", "pt": "dou · dá · dei · dando" },
+      "nota": {
+        "en": "\"Me dá…\" is a very common (informal) way to ask for something: \"Me dá uma água?\".",
+        "pt": "\"Give\" no passado é \"gave\". \"Give me a minute\" = \"me dá um minuto\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My grandma always gives me | money for my birthday, | it's so sweet.", "pt": "Minha avó sempre me dá | dinheiro de aniversário, | é muito fofo." },
+        { "t": "agora", "en": "I'm giving you | my number, | send me a message later.", "pt": "Tô te passando | meu número, | me manda uma mensagem depois." },
+        { "t": "passado", "en": "He gave me | a great idea | for the project.", "pt": "Ele me deu | uma ideia ótima | pro projeto." },
+        { "t": "futuro", "en": "I'm going to give | this book to my sister, | she loves stories like this.", "pt": "Eu vou dar | esse livro pra minha irmã, | ela adora histórias assim." },
+        { "t": "nao", "en": "Don't give up, | you're learning | so fast!", "pt": "Não desiste, | você tá aprendendo | muito rápido!" },
+        { "t": "pergunta", "en": "Can you give me | a hand | with these boxes?", "pt": "Você pode me dar | uma mão | com essas caixas?" }
+      ]
+    },
+    {
+      "id": "eat", "en": "eat", "pt": "comer",
+      "formas": { "en": "eat · eats · ate · eating", "pt": "como · come · comi · comendo" },
+      "nota": {
+        "en": "Meals have their own verbs too: almoçar (have lunch), jantar (have dinner), tomar café (have breakfast).",
+        "pt": "\"Eat\" no passado é \"ate\" (pronuncia \"eit\"). \"Have lunch\" e \"have dinner\" são mais comuns que \"eat lunch\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I eat rice and beans | almost every day, | I never get tired of it.", "pt": "Eu como arroz e feijão | quase todo dia, | nunca enjoo." },
+        { "t": "agora", "en": "I'm eating right now, | can I call you | in a few minutes?", "pt": "Tô comendo agora, | posso te ligar | daqui a pouco?" },
+        { "t": "passado", "en": "Yesterday I ate | way too much | at my mom's dinner.", "pt": "Ontem eu comi | demais | no jantar da minha mãe." },
+        { "t": "futuro", "en": "We're going to eat | at that new restaurant | on Saturday.", "pt": "A gente vai comer | naquele restaurante novo | no sábado." },
+        { "t": "nao", "en": "I don't eat meat anymore, | it's been | two years.", "pt": "Eu não como mais carne, | já faz | dois anos." },
+        { "t": "pergunta", "en": "Have you eaten yet? | I'm starving, | let's get something.", "pt": "Você já comeu? | Tô morrendo de fome, | vamos pegar alguma coisa." }
+      ]
+    },
+    {
+      "id": "drink", "en": "drink", "pt": "beber / tomar",
+      "formas": { "en": "drink · drinks · drank · drinking", "pt": "bebo · bebe · bebi · bebendo" },
+      "nota": {
+        "en": "Brazilians often say \"tomar\" for drinks: \"tomar um café\", \"tomar uma cerveja\".",
+        "pt": "\"Drink\" no passado é \"drank\". Sozinho, \"drink\" muitas vezes quer dizer bebida alcoólica: \"Let's get a drink\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I drink | at least two coffees | every morning.", "pt": "Eu tomo | pelo menos dois cafés | toda manhã." },
+        { "t": "agora", "en": "I'm drinking | a lot more water | since I started at the gym.", "pt": "Tô bebendo | muito mais água | desde que comecei na academia." },
+        { "t": "passado", "en": "We drank | fresh coconut water | on the beach in Bahia.", "pt": "A gente tomou | água de coco | na praia na Bahia." },
+        { "t": "futuro", "en": "I'm going to drink | some tea | and go to bed.", "pt": "Eu vou tomar | um chá | e ir dormir." },
+        { "t": "nao", "en": "I don't drink coffee | after six, | or I can't sleep.", "pt": "Eu não tomo café | depois das seis, | senão eu não durmo." },
+        { "t": "pergunta", "en": "Do you want something | to drink? | We have juice and soda.", "pt": "Você quer alguma coisa | pra beber? | Tem suco e refrigerante." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "verbos": [
+    {
+      "id": "sleep", "en": "sleep", "pt": "dormir",
+      "formas": { "en": "sleep · sleeps · slept · sleeping", "pt": "durmo · dorme · dormi · dormindo" },
+      "nota": {
+        "en": "Irregular in the first person: \"eu durmo\", but \"você dorme\". \"Dorme bem!\" = \"Sleep well!\".",
+        "pt": "\"Sleep\" no passado: \"slept\". \"Go to bed\" = ir deitar; \"fall asleep\" = pegar no sono."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I usually sleep | about six hours, | but I need more.", "pt": "Eu normalmente durmo | umas seis horas, | mas preciso de mais." },
+        { "t": "agora", "en": "Shh, | the baby is sleeping, | talk quietly.", "pt": "Psiu, | o bebê tá dormindo, | fala baixinho." },
+        { "t": "passado", "en": "I slept so well last night, | I feel | like a new person.", "pt": "Eu dormi tão bem ontem, | tô me sentindo | outra pessoa." },
+        { "t": "futuro", "en": "I'm going to sleep early | tonight | because I have to work tomorrow.", "pt": "Eu vou dormir cedo | hoje | porque tenho que trabalhar amanhã." },
+        { "t": "nao", "en": "I didn't sleep | at all | because of the noise outside.", "pt": "Eu não dormi | nada | por causa do barulho lá fora." },
+        { "t": "pergunta", "en": "Did you sleep well? | Do you want | some coffee?", "pt": "Dormiu bem? | Você quer | um café?" }
+      ]
+    },
+    {
+      "id": "wake-up", "en": "wake up", "pt": "acordar",
+      "formas": { "en": "wake up · wakes up · woke up · waking up", "pt": "acordo · acorda · acordei · acordando" },
+      "nota": {
+        "en": "\"Acordar\" works for yourself and for others: \"acordei cedo\", \"me acorda às sete\".",
+        "pt": "\"Wake up\" no passado: \"woke up\". \"Get up\" = levantar da cama."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I wake up at five | every day, | even on weekends.", "pt": "Eu acordo às cinco | todo dia, | até no fim de semana." },
+        { "t": "agora", "en": "I'm waking up | earlier now | to study before work.", "pt": "Agora eu tô acordando | mais cedo | pra estudar antes do trabalho." },
+        { "t": "passado", "en": "I woke up late | and missed | the first train.", "pt": "Eu acordei atrasado | e perdi | o primeiro trem." },
+        { "t": "futuro", "en": "I'm going to wake up | at six | to watch the sunrise.", "pt": "Eu vou acordar | às seis | pra ver o nascer do sol." },
+        { "t": "nao", "en": "Don't wake me up | before nine, | it's my day off.", "pt": "Não me acorda | antes das nove, | é minha folga." },
+        { "t": "pergunta", "en": "What time | do you wake up | during the week?", "pt": "Que horas | você acorda | durante a semana?" }
+      ]
+    },
+    {
+      "id": "cook", "en": "cook", "pt": "cozinhar",
+      "formas": { "en": "cook · cooks · cooked · cooking", "pt": "cozinho · cozinha · cozinhei · cozinhando" },
+      "nota": {
+        "en": "\"Cozinha\" is also the noun \"kitchen\". To cook a specific dish, Brazilians often say \"fazer\": \"fazer um bolo\".",
+        "pt": "\"Cook\" também é o substantivo \"cozinheiro\". \"Make dinner\" = fazer o jantar."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My husband cooks | on weekends, | and I do the dishes.", "pt": "Meu marido cozinha | no fim de semana, | e eu lavo a louça." },
+        { "t": "agora", "en": "Something smells amazing, | what are you cooking?", "pt": "Tá cheirando muito bem, | o que você tá cozinhando?" },
+        { "t": "passado", "en": "I cooked | Brazilian food | for my friends and they loved it.", "pt": "Eu fiz | comida brasileira | pros meus amigos e eles amaram." },
+        { "t": "futuro", "en": "Tonight | I'm going to cook | my grandma's chicken recipe.", "pt": "Hoje à noite | eu vou fazer | a receita de frango da minha avó." },
+        { "t": "nao", "en": "I don't cook | very often | because I get home late.", "pt": "Eu não cozinho | com muita frequência | porque chego tarde em casa." },
+        { "t": "pergunta", "en": "Can you teach me | how to cook | rice the Brazilian way?", "pt": "Você pode me ensinar | a fazer | arroz do jeito brasileiro?" }
+      ]
+    },
+    {
+      "id": "clean", "en": "clean", "pt": "limpar",
+      "formas": { "en": "clean · cleans · cleaned · cleaning", "pt": "limpo · limpa · limpei · limpando" },
+      "nota": {
+        "en": "\"Limpo\" is also the adjective \"clean\": \"a casa tá limpa\". \"Faxina\" = a big house cleaning.",
+        "pt": "\"Clean\" também é adjetivo: \"The kitchen is clean\". \"Clean up\" = arrumar a bagunça."
+      },
+      "frases": [
+        { "t": "rotina", "en": "We clean the house | together | every Saturday morning.", "pt": "A gente limpa a casa | junto | todo sábado de manhã." },
+        { "t": "agora", "en": "I'm cleaning | the kitchen, | can you take out the trash?", "pt": "Tô limpando | a cozinha, | você pode levar o lixo?" },
+        { "t": "passado", "en": "I cleaned | my whole room | and found so many old things.", "pt": "Eu limpei | meu quarto inteiro | e achei um monte de coisa velha." },
+        { "t": "futuro", "en": "I'm going to clean up | this mess | before my mom gets here.", "pt": "Eu vou arrumar | essa bagunça | antes da minha mãe chegar." },
+        { "t": "nao", "en": "Don't clean | anything, | I'll do it later.", "pt": "Não limpa | nada, | eu faço isso depois." },
+        { "t": "pergunta", "en": "Who's going to clean | the bathroom | this week?", "pt": "Quem vai limpar | o banheiro | essa semana?" }
+      ]
+    },
+    {
+      "id": "wash", "en": "wash", "pt": "lavar",
+      "formas": { "en": "wash · washes · washed · washing", "pt": "lavo · lava · lavei · lavando" },
+      "nota": {
+        "en": "\"Lavar a louça\" = to do the dishes. \"Lavar a roupa\" = to do laundry.",
+        "pt": "\"Wash\" = lavar. \"Do the laundry\" = lavar roupa; \"do the dishes\" = lavar louça."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I wash my clothes | at the laundromat | every Sunday.", "pt": "Eu lavo minha roupa | na lavanderia | todo domingo." },
+        { "t": "agora", "en": "I'm washing | the dishes, | I'll call you back.", "pt": "Tô lavando | a louça, | te ligo de volta." },
+        { "t": "passado", "en": "I washed | my favorite shirt | and it shrank.", "pt": "Eu lavei | minha camisa favorita | e ela encolheu." },
+        { "t": "futuro", "en": "I'm going to wash | the car | this afternoon.", "pt": "Eu vou lavar | o carro | hoje à tarde." },
+        { "t": "nao", "en": "Don't forget to wash | your hands | before dinner.", "pt": "Não esquece de lavar | as mãos | antes do jantar." },
+        { "t": "pergunta", "en": "Can you wash | the vegetables | while I cook the rice?", "pt": "Você pode lavar | a verdura | enquanto eu faço o arroz?" }
+      ]
+    },
+    {
+      "id": "wear", "en": "wear", "pt": "usar / vestir",
+      "formas": { "en": "wear · wears · wore · wearing", "pt": "uso · usa · usei · usando" },
+      "nota": {
+        "en": "Brazilians say \"usar\" for clothes and glasses: \"ela usa óculos\". \"Vestir\" = to put on.",
+        "pt": "\"Wear\" = estar usando roupa. \"Put on\" = vestir. Passado: \"wore\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I wear a uniform | at work, | so I don't think about clothes.", "pt": "Eu uso uniforme | no trabalho, | então nem penso em roupa." },
+        { "t": "agora", "en": "I love the dress | you're wearing, | where did you get it?", "pt": "Amei o vestido | que você tá usando, | onde você comprou?" },
+        { "t": "passado", "en": "I wore | my new shoes | and now my feet hurt.", "pt": "Eu usei | meu sapato novo | e agora meu pé tá doendo." },
+        { "t": "futuro", "en": "What are you going to wear | to the wedding | on Saturday?", "pt": "O que você vai usar | no casamento | no sábado?" },
+        { "t": "nao", "en": "I don't wear | a jacket | until it's really cold.", "pt": "Eu não uso | jaqueta | até ficar frio de verdade." },
+        { "t": "pergunta", "en": "Should I wear | a suit | or is it casual?", "pt": "Eu devo ir | de terno | ou é casual?" }
+      ]
+    },
+    {
+      "id": "play", "en": "play", "pt": "jogar / brincar / tocar",
+      "formas": { "en": "play · plays · played · playing", "pt": "jogo · brinca · toquei · jogando" },
+      "nota": {
+        "en": "One English verb, three in Portuguese: jogar (sports, games), brincar (kids playing), tocar (instruments, music).",
+        "pt": "\"Play\" serve para esporte, brincadeira e instrumento: \"play soccer\", \"play with toys\", \"play the guitar\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My son plays soccer | with his friends | every afternoon.", "pt": "Meu filho joga bola | com os amigos | toda tarde." },
+        { "t": "agora", "en": "The kids are playing | in the backyard, | it's so quiet in here.", "pt": "As crianças tão brincando | no quintal, | tá tão silencioso aqui." },
+        { "t": "passado", "en": "The band played | until midnight | and everybody danced.", "pt": "A banda tocou | até meia-noite | e todo mundo dançou." },
+        { "t": "futuro", "en": "We're going to play | cards | after dinner.", "pt": "A gente vai jogar | baralho | depois do jantar." },
+        { "t": "nao", "en": "I don't play | any instruments, | but I'd like to learn the guitar.", "pt": "Eu não toco | nenhum instrumento, | mas eu gostaria de aprender violão." },
+        { "t": "pergunta", "en": "Can you play | that song again? | I love it.", "pt": "Você pode tocar | aquela música de novo? | Eu amo ela." }
+      ]
+    },
+    {
+      "id": "sing", "en": "sing", "pt": "cantar",
+      "formas": { "en": "sing · sings · sang · singing", "pt": "canto · canta · cantei · cantando" },
+      "nota": {
+        "en": "Regular -ar verb. \"Cantor\" / \"cantora\" = singer.",
+        "pt": "\"Sing\" no passado: \"sang\". \"Singer\" = cantor."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I always sing | in the shower, | but only when I'm alone.", "pt": "Eu sempre canto | no banho, | mas só quando tô sozinho." },
+        { "t": "agora", "en": "Listen, | the birds are singing, | spring is here.", "pt": "Escuta, | os passarinhos tão cantando, | a primavera chegou." },
+        { "t": "passado", "en": "We sang \"Happy Birthday\" | in Portuguese and English | for my mom.", "pt": "A gente cantou parabéns | em português e em inglês | pra minha mãe." },
+        { "t": "futuro", "en": "She's going to sing | at the wedding, | she has a beautiful voice.", "pt": "Ela vai cantar | no casamento, | ela tem uma voz linda." },
+        { "t": "nao", "en": "I don't sing | very well, | but I love karaoke.", "pt": "Eu não canto | muito bem, | mas amo karaokê." },
+        { "t": "pergunta", "en": "Do you know | who sings | this song?", "pt": "Você sabe | quem canta | essa música?" }
+      ]
+    },
+    {
+      "id": "dance", "en": "dance", "pt": "dançar",
+      "formas": { "en": "dance · dances · danced · dancing", "pt": "danço · dança · dancei · dançando" },
+      "nota": {
+        "en": "Regular -ar verb, with a spelling change in the past: \"eu dancei\".",
+        "pt": "\"Dance\" é verbo e substantivo: \"Let's dance!\", \"a dance class\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "We dance samba | every time | there's a family party.", "pt": "A gente dança samba | toda vez | que tem festa de família." },
+        { "t": "agora", "en": "Look at grandpa, | he's dancing | with everyone!", "pt": "Olha o vô, | ele tá dançando | com todo mundo!" },
+        { "t": "passado", "en": "We danced | all night | and my feet are killing me.", "pt": "A gente dançou | a noite toda | e meu pé tá me matando." },
+        { "t": "futuro", "en": "I'm going to take | dance classes | next month.", "pt": "Eu vou fazer | aula de dança | no mês que vem." },
+        { "t": "nao", "en": "I don't dance | very well, | but I always try.", "pt": "Eu não danço | muito bem, | mas sempre tento." },
+        { "t": "pergunta", "en": "Do you want to dance | with me?", "pt": "Você quer dançar | comigo?" }
+      ]
+    },
+    {
+      "id": "remember", "en": "remember", "pt": "lembrar",
+      "formas": { "en": "remember · remembers · remembered · remembering", "pt": "lembro · lembra · lembrei · lembrando" },
+      "nota": {
+        "en": "Brazilians say \"lembrar\" or \"lembrar de\": \"Lembra de mim?\" = \"Do you remember me?\".",
+        "pt": "\"Remember\" = lembrar. \"Remind\" = lembrar alguém de algo: \"Remind me tomorrow\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I always remember | your birthday, | it's the same day as my dad's.", "pt": "Eu sempre lembro | do seu aniversário, | é no mesmo dia que o do meu pai." },
+        { "t": "agora", "en": "I'm trying to remember | the name | of that restaurant.", "pt": "Tô tentando lembrar | o nome | daquele restaurante." },
+        { "t": "passado", "en": "I just remembered | that I left the stove on!", "pt": "Acabei de lembrar | que deixei o fogão ligado!" },
+        { "t": "futuro", "en": "I'm going to remember | this trip | forever.", "pt": "Eu vou lembrar | dessa viagem | pra sempre." },
+        { "t": "nao", "en": "I don't remember | where I parked | the car.", "pt": "Eu não lembro | onde eu estacionei | o carro." },
+        { "t": "pergunta", "en": "Do you remember me? | We met | at Ana's party.", "pt": "Você lembra de mim? | A gente se conheceu | na festa da Ana." }
+      ]
+    },
+    {
+      "id": "forget", "en": "forget", "pt": "esquecer",
+      "formas": { "en": "forget · forgets · forgot · forgetting", "pt": "esqueço · esquece · esqueci · esquecendo" },
+      "nota": {
+        "en": "\"Esquecer de\" + verb: \"esqueci de ligar\". \"Esquece!\" = \"Forget it!\".",
+        "pt": "\"Forget\" no passado: \"forgot\". \"Forget it!\" = esquece!"
+      },
+      "frases": [
+        { "t": "rotina", "en": "I always forget | people's names, | it's so embarrassing.", "pt": "Eu sempre esqueço | o nome das pessoas, | é muito constrangedor." },
+        { "t": "agora", "en": "I'm forgetting | a lot of my Portuguese | because I don't practice.", "pt": "Tô esquecendo | muito do meu português | porque não pratico." },
+        { "t": "passado", "en": "I forgot | my lunch at home | again.", "pt": "Eu esqueci | meu almoço em casa | de novo." },
+        { "t": "futuro", "en": "Write it down | or you're going to forget | by tomorrow.", "pt": "Anota | senão você vai esquecer | até amanhã." },
+        { "t": "nao", "en": "Don't forget | to call your mom, | it's her birthday.", "pt": "Não esquece | de ligar pra sua mãe, | é aniversário dela." },
+        { "t": "pergunta", "en": "Did you forget | your keys | again?", "pt": "Você esqueceu | as chaves | de novo?" }
+      ]
+    },
+    {
+      "id": "believe", "en": "believe", "pt": "acreditar",
+      "formas": { "en": "believe · believes · believed · believing", "pt": "acredito · acredita · acreditei · acreditando" },
+      "nota": {
+        "en": "\"Acreditar em\" = to believe in. \"Não acredito!\" = \"I can't believe it!\".",
+        "pt": "\"Believe in\" = acreditar em. \"I can't believe it!\" = não acredito!"
+      },
+      "frases": [
+        { "t": "rotina", "en": "I believe | everything happens | for a reason.", "pt": "Eu acredito | que tudo acontece | por um motivo." },
+        { "t": "agora", "en": "I'm starting to believe | that I can really | do this.", "pt": "Tô começando a acreditar | que eu consigo mesmo | fazer isso." },
+        { "t": "passado", "en": "Nobody believed me | when I said | I saw a famous actor.", "pt": "Ninguém acreditou em mim | quando eu falei | que vi um ator famoso." },
+        { "t": "futuro", "en": "You're not going to believe | what happened | at work today.", "pt": "Você não vai acreditar | no que aconteceu | no trabalho hoje." },
+        { "t": "nao", "en": "I can't believe | it's already December, | this year went so fast.", "pt": "Não acredito | que já é dezembro, | esse ano passou muito rápido." },
+        { "t": "pergunta", "en": "Do you believe | in love | at first sight?", "pt": "Você acredita | em amor | à primeira vista?" }
+      ]
+    },
+    {
+      "id": "hope", "en": "hope", "pt": "esperar / torcer",
+      "formas": { "en": "hope · hopes · hoped · hoping", "pt": "espero · espera · esperei · torcendo" },
+      "nota": {
+        "en": "\"Espero que\" + subjunctive: \"espero que você goste\". \"Tô torcendo por você\" = \"I'm rooting for you\".",
+        "pt": "\"I hope\" = eu espero (desejo). \"Wait\" é esperar alguém ou algo."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I hope | you have a great day | at work.", "pt": "Espero | que você tenha um ótimo dia | no trabalho." },
+        { "t": "agora", "en": "I'm hoping | to get the job, | I'll know on Friday.", "pt": "Tô torcendo | pra conseguir a vaga, | vou saber na sexta." },
+        { "t": "passado", "en": "We hoped | it wasn't going to rain, | but it did.", "pt": "A gente esperava | que não fosse chover, | mas choveu." },
+        { "t": "futuro", "en": "I hope | we see each other | again soon.", "pt": "Espero | que a gente se veja | de novo logo." },
+        { "t": "nao", "en": "I hope | it's not too late | to say sorry.", "pt": "Espero | que não seja tarde demais | pra pedir desculpa." },
+        { "t": "pergunta", "en": "Are you hoping | for a boy | or a girl?", "pt": "Vocês tão torcendo | pra ser menino | ou menina?" }
+      ]
+    },
+    {
+      "id": "mean", "en": "mean", "pt": "significar / querer dizer",
+      "formas": { "en": "mean · means · meant · meaning", "pt": "significa · quer dizer · quis dizer · significando" },
+      "nota": {
+        "en": "\"O que significa…?\" or \"O que quer dizer…?\" = \"What does … mean?\". Both are super common.",
+        "pt": "\"What does it mean?\" = o que significa? \"I mean…\" = quer dizer… (muito usado na fala)."
+      },
+      "frases": [
+        { "t": "rotina", "en": "\"Saudade\" means | missing someone | you love.", "pt": "\"Saudade\" significa | sentir falta de alguém | que você ama." },
+        { "t": "agora", "en": "I know what you mean, | I feel | the same way.", "pt": "Eu sei o que você quer dizer, | eu me sinto | do mesmo jeito." },
+        { "t": "passado", "en": "Sorry, | I didn't mean | to hurt you.", "pt": "Desculpa, | eu não quis | te magoar." },
+        { "t": "futuro", "en": "A new job | is going to mean | a lot more time with my family.", "pt": "Um emprego novo | vai significar | muito mais tempo com a minha família." },
+        { "t": "nao", "en": "That's not | what I meant, | let me explain.", "pt": "Não foi | isso que eu quis dizer, | deixa eu explicar." },
+        { "t": "pergunta", "en": "What does this word | mean? | I've never seen it before.", "pt": "O que essa palavra | significa? | Nunca vi antes." }
+      ]
+    },
+    {
+      "id": "show", "en": "show", "pt": "mostrar",
+      "formas": { "en": "show · shows · showed · showing", "pt": "mostro · mostra · mostrei · mostrando" },
+      "nota": {
+        "en": "\"Me mostra!\" = \"Show me!\". \"Show\" (a concert) is also used in Portuguese: \"um show\".",
+        "pt": "\"Show me\" = me mostra. \"Show\" também é programa de TV ou espetáculo."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My grandma always shows | everyone | her old photo albums.", "pt": "Minha avó sempre mostra | pra todo mundo | os álbuns de foto antigos." },
+        { "t": "agora", "en": "I'm showing my cousin | around the city | this week.", "pt": "Tô mostrando a cidade | pro meu primo | essa semana." },
+        { "t": "passado", "en": "She showed me | the pictures | from her trip to Italy.", "pt": "Ela me mostrou | as fotos | da viagem pra Itália." },
+        { "t": "futuro", "en": "I'm going to show you | the best pizza place | in Brooklyn.", "pt": "Eu vou te mostrar | a melhor pizzaria | do Brooklyn." },
+        { "t": "nao", "en": "Don't show | anyone | this video, okay?", "pt": "Não mostra | pra ninguém | esse vídeo, tá?" },
+        { "t": "pergunta", "en": "Can you show me | how to use | this machine?", "pt": "Você pode me mostrar | como usa | essa máquina?" }
+      ]
+    },
+    {
+      "id": "bring", "en": "bring", "pt": "trazer",
+      "formas": { "en": "bring · brings · brought · bringing", "pt": "trago · traz · trouxe · trazendo" },
+      "nota": {
+        "en": "Very irregular: eu trago, você traz, eu trouxe. \"Levar\" is to take something away; \"trazer\" is to bring it here.",
+        "pt": "\"Bring\" = trazer (pra cá); \"take\" = levar (pra lá). Passado: \"brought\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My mom always brings | food | when she visits us.", "pt": "Minha mãe sempre traz | comida | quando visita a gente." },
+        { "t": "agora", "en": "I'm bringing | the drinks, | you bring the dessert.", "pt": "Eu levo | as bebidas, | você traz a sobremesa." },
+        { "t": "passado", "en": "I brought you | a little something | from Brazil.", "pt": "Eu te trouxe | uma lembrancinha | do Brasil." },
+        { "t": "futuro", "en": "I'm going to bring | my girlfriend | to the party, is that okay?", "pt": "Eu vou levar | minha namorada | na festa, tudo bem?" },
+        { "t": "nao", "en": "Don't bring | anything, | we have more than enough.", "pt": "Não traz | nada, | a gente tem mais do que o suficiente." },
+        { "t": "pergunta", "en": "Can you bring | the check, | please?", "pt": "Você pode trazer | a conta, | por favor?" }
+      ]
+    },
+    {
+      "id": "send", "en": "send", "pt": "mandar / enviar",
+      "formas": { "en": "send · sends · sent · sending", "pt": "mando · manda · mandei · mandando" },
+      "nota": {
+        "en": "\"Mandar\" is the everyday word; \"enviar\" is more formal. \"Me manda uma mensagem\" = \"Text me\".",
+        "pt": "\"Send\" no passado: \"sent\". \"Text me\" = me manda mensagem."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My mom sends me | a good morning message | every single day.", "pt": "Minha mãe me manda | uma mensagem de bom dia | todo santo dia." },
+        { "t": "agora", "en": "I'm sending you | the address | right now.", "pt": "Tô te mandando | o endereço | agora." },
+        { "t": "passado", "en": "I sent the documents | yesterday, | did you get them?", "pt": "Eu mandei os documentos | ontem, | você recebeu?" },
+        { "t": "futuro", "en": "I'm going to send you | the pictures | tonight.", "pt": "Eu vou te mandar | as fotos | hoje à noite." },
+        { "t": "nao", "en": "Don't send | that message, | you're angry right now.", "pt": "Não manda | essa mensagem, | você tá com raiva agora." },
+        { "t": "pergunta", "en": "Can you send me | your location? | I can't find the building.", "pt": "Você pode me mandar | sua localização? | Não tô achando o prédio." }
+      ]
+    },
+    {
+      "id": "move", "en": "move", "pt": "mudar / mexer",
+      "formas": { "en": "move · moves · moved · moving", "pt": "mudo · muda · me mudei · mudando" },
+      "nota": {
+        "en": "To move to a new home is \"se mudar\": \"me mudei pra cá\". To move an object is \"mexer\" or \"tirar do lugar\".",
+        "pt": "\"Move\" = mudar de casa, mexer ou se mexer. \"Move in\" = ir morar."
+      },
+      "frases": [
+        { "t": "rotina", "en": "My cat never moves | from the sofa | during the day.", "pt": "Meu gato não sai | do sofá | durante o dia." },
+        { "t": "agora", "en": "We're moving | to a bigger apartment | next month.", "pt": "A gente vai se mudar | pra um apartamento maior | no mês que vem." },
+        { "t": "passado", "en": "I moved to the United States | when I was | twenty-five.", "pt": "Eu me mudei pros Estados Unidos | quando eu tinha | vinte e cinco anos." },
+        { "t": "futuro", "en": "I'm going to move | the table | closer to the window.", "pt": "Eu vou colocar | a mesa | mais perto da janela." },
+        { "t": "nao", "en": "Don't move, | there's a bee | on your shoulder!", "pt": "Não se mexe, | tem uma abelha | no seu ombro!" },
+        { "t": "pergunta", "en": "Can you move | your car? | It's blocking my garage.", "pt": "Você pode tirar | seu carro? | Tá bloqueando minha garagem." }
+      ]
+    },
+    {
+      "id": "change", "en": "change", "pt": "mudar / trocar",
+      "formas": { "en": "change · changes · changed · changing", "pt": "mudo · muda · mudei · trocando" },
+      "nota": {
+        "en": "\"Mudar\" = to change (opinion, plans); \"trocar\" = to swap or exchange (clothes, money, a product).",
+        "pt": "\"Change\" também é \"troco\": \"Keep the change\". \"Change clothes\" = trocar de roupa."
+      },
+      "frases": [
+        { "t": "rotina", "en": "The weather here | changes | so fast.", "pt": "O tempo aqui | muda | muito rápido." },
+        { "t": "agora", "en": "I'm changing my clothes, | I'll be ready | in two minutes.", "pt": "Tô trocando de roupa, | fico pronto | em dois minutos." },
+        { "t": "passado", "en": "I changed my mind, | I'm going to stay home | tonight.", "pt": "Eu mudei de ideia, | vou ficar em casa | hoje." },
+        { "t": "futuro", "en": "This job | is going to change | my life.", "pt": "Esse emprego | vai mudar | minha vida." },
+        { "t": "nao", "en": "Please don't change, | I like you | just the way you are.", "pt": "Por favor, não muda, | eu gosto de você | do jeitinho que você é." },
+        { "t": "pergunta", "en": "Can I change | this shirt | for a bigger size?", "pt": "Posso trocar | essa camisa | por um tamanho maior?" }
+      ]
+    },
+    {
+      "id": "sit", "en": "sit", "pt": "sentar",
+      "formas": { "en": "sit · sits · sat · sitting", "pt": "sento · senta · sentei · sentando" },
+      "nota": {
+        "en": "Often reflexive: \"se sentar\", but in speech just \"sentar\". \"Senta aí!\" = \"Have a seat!\".",
+        "pt": "\"Sit down\" = sentar. \"Have a seat\" é o jeito educado de dizer \"senta\"."
+      },
+      "frases": [
+        { "t": "rotina", "en": "I always sit | by the window | on the train.", "pt": "Eu sempre sento | na janela | no trem." },
+        { "t": "agora", "en": "I'm sitting | in the back, | can you see me?", "pt": "Tô sentado | lá no fundo, | você tá me vendo?" },
+        { "t": "passado", "en": "We sat | on the beach | and watched the sunset.", "pt": "A gente sentou | na praia | e viu o pôr do sol." },
+        { "t": "futuro", "en": "I'm going to sit down | for a minute, | my legs are tired.", "pt": "Vou sentar | um minutinho, | minhas pernas tão cansadas." },
+        { "t": "nao", "en": "Don't sit there, | the paint | is still wet.", "pt": "Não senta aí, | a tinta | ainda tá molhada." },
+        { "t": "pergunta", "en": "Can I sit here, | or is someone | sitting here?", "pt": "Posso sentar aqui, | ou tem alguém | sentado?" }
+      ]
+    }
+  ]
+}
