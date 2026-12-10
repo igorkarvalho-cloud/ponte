@@ -123,7 +123,8 @@ function telaBoasVindas() {
   app.innerHTML = `
     <div class="pagina boas-vindas entrada">
       ${voltar ? '<a class="voltar" href="#/perfis">←</a>' : ''}
-      <span class="passos" aria-label="Passo 1 de 2 · Step 1 of 2"><i class="ativo"></i><i></i></span>
+      <span class="passos" aria-hidden="true"><i class="ativo"></i><i></i></span>
+      <small class="passo-texto">Passo 1 de 2 · Step 1 of 2</small>
       <img class="marca grande" src="icons/icon.svg" alt="" aria-hidden="true">
       <h1>Ponte</h1>
       <p class="slogan" lang="pt-BR">Bem-vindo à ponte que vai levar você até a fluência.</p>
@@ -188,7 +189,7 @@ function telaApresentacao(sentido) {
     <div class="pagina boas-vindas entrada">
       <div class="topo-entrada">
         <a class="voltar" href="#" data-voltar>${esc(t.voltar)}</a>
-        <span class="passos" aria-label="${esc(t.passo)}"><i></i><i class="ativo"></i></span>
+        <span class="passo-wrap"><span class="passos" aria-hidden="true"><i></i><i class="ativo"></i></span><small class="passo-texto">${esc(t.passo)}</small></span>
       </div>
       <section class="cartao carta">
         <div class="autor">

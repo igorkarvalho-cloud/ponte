@@ -438,7 +438,7 @@ textarea.campo { resize: vertical; min-height: 96px; line-height: 1.4; }
 .idioma-btn:active { transform: scale(.98); }
 .idioma-btn .idioma-pt { font-size: 1.15rem; font-weight: 800; }
 .idioma-btn .idioma-en { font-size: .95rem; font-weight: 600; opacity: .9; }
-.idioma-br { background: #009c3b; color: #ffdf00; border-bottom: 6px solid #ffdf00; }
+.idioma-br { background: #00692f; color: #ffdf00; border-bottom: 6px solid #ffdf00; }
 .idioma-br .idioma-en { color: #ffffff; }
 .idioma-us {
   background: #3c3b6e; color: #ffffff;
@@ -503,7 +503,7 @@ h1, h2, .slogan { font-family: "Baloo 2", "Nunito", system-ui, sans-serif; }
 }
 .carta h2 { font-size: 1.5rem; margin: .2rem 0 .5rem; color: #2b59c3; }
 .carta p { font-size: 1.05rem; line-height: 1.65; margin: 0 0 .8rem; }
-.carta strong { color: #009c3b; }
+.carta strong { color: #007a2e; }
 .carta .assinatura { font: 800 1.3rem "Baloo 2", sans-serif; text-align: right; color: #1d2340; margin: 0; }
 
 /* cartão do nome */
@@ -515,9 +515,9 @@ h1, h2, .slogan { font-family: "Baloo 2", "Nunito", system-ui, sans-serif; }
   width: 100%; font: 800 1.35rem "Nunito", sans-serif; padding: .85rem 1rem; border-radius: 14px;
   border: 2px solid #d9d4c4; background: #fff; color: #1d2340; transition: border-color .15s, box-shadow .15s;
 }
-.campo-grande::placeholder { color: #b4b0a3; font-weight: 700; }
+.campo-grande::placeholder { color: #8a8678; font-weight: 700; }
 .campo-grande:focus { outline: none; border-color: #2b59c3; box-shadow: 0 0 0 4px rgba(43, 89, 195, .18); }
-.prazer { min-height: 1.6em; margin: .6rem 0 0; font-weight: 800; color: #009c3b; opacity: 0; transform: translateY(4px); transition: opacity .25s, transform .25s; }
+.prazer { min-height: 1.6em; margin: .6rem 0 0; font-weight: 800; color: #007a2e; opacity: 0; transform: translateY(4px); transition: opacity .25s, transform .25s; }
 .prazer.visivel { opacity: 1; transform: none; }
 .btn-jornada {
   display: block; width: 100%; margin-top: .6rem; padding: 1rem; border: 0; border-radius: 16px; cursor: pointer;
@@ -530,3 +530,15 @@ h1, h2, .slogan { font-family: "Baloo 2", "Nunito", system-ui, sans-serif; }
 @media (prefers-reduced-motion: reduce) { .marca.grande { animation: none; } .prazer { transition: none; } }
 body:has(.entrada) { background: #fffaf0; }
 .carta .autor strong { color: #1d2340; }
+
+/* Ajustes pelas aulas de Design de Interação (heurísticas de Nielsen, Material Design, Colmeia de Morville) */
+/* alvos de toque de pelo menos 48px (Material) */
+.boas-vindas .topo-entrada .voltar { min-height: 48px; display: inline-flex; align-items: center; padding: 0 .4rem 0 0; font-weight: 800; }
+/* visibilidade de onde o usuário está: bolinhas + texto do passo */
+.passo-texto { display: block; font-size: .8rem; font-weight: 700; color: var(--suave); margin-top: .25rem; }
+.topo-entrada .passo-wrap { text-align: right; }
+/* foco visível para teclado (acessibilidade) */
+.idioma-btn:focus-visible, .btn-jornada:focus-visible, .voltar:focus-visible { outline: 3px solid #2b59c3; outline-offset: 3px; }
+/* carta mais compacta para o campo do nome aparecer mais cedo no celular */
+.carta p { font-size: 1rem; line-height: 1.55; margin-bottom: .65rem; }
+.carta { padding-bottom: .9rem; }
