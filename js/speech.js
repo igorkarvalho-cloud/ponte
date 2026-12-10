@@ -63,64 +63,71 @@ export function tocar(frase, idioma, opcoes = {}) {
       player = player || new Audio();
       const url = `audio/${idioma}/${pacote}.mp3`;
       let acabou = false;
-      let quadro = 0;
       let relogio = 0;
       let limite = 0;
-      let soando = false;
       const terminar = () => {
         if (acabou) return;
         acabou = true;
-        cancelAnimationFrame(quadro);
         clearInterval(relogio);
         clearTimeout(limite);
         player.pause();
-        player.muted = true;
         aoProgresso(1);
         resolve(true);
       };
-      // Vigia a posição do áudio: só deixa soar o trecho da frase clicada e para no fim dele.
-      // Usa requestAnimationFrame E um setInterval (o Safari pausa o rAF em algumas situações),
-      // e ainda um tempo-limite de segurança, para nunca continuar tocando as frases seguintes.
+      const usarVozDoAparelho = () => {
+        if (acabou) return;
+        acabou = true;
+        clearInterval(relogio);
+        clearTimeout(limite);
+        player.pause();
+        falarComAparelho(texto, idioma, taxa, aoProgresso).then(resolve);
+      };
+      // Vigia: para exatamente no fim da frase clicada. setInterval (não pausa no Safari)
+      // + tempo-limite de segurança, para nunca seguir tocando as frases seguintes.
       const vigiar = () => {
         if (acabou || player.seeking) return;
         const t = player.currentTime;
         if (player.ended || t >= final) return terminar();
-        if (t >= comeco - 0.05) {
-          if (!soando) {
-            soando = true;
-            player.muted = false;
-            limite = setTimeout(terminar, ((final - t) / Math.max(taxa, 0.3)) * 1000 + 400);
-          }
-          aoProgresso(Math.min(1, Math.max(0, (t - ini) / Math.max(fim - ini, 0.1))));
-        }
+        if (t >= comeco - 0.05) aoProgresso(Math.min(1, Math.max(0, (t - ini) / Math.max(fim - ini, 0.1))));
       };
-      const loop = () => { vigiar(); if (!acabou) quadro = requestAnimationFrame(loop); };
-      const comecar = () => {
+      const tocarDaqui = () => {
         if (acabou) return;
-        player.muted = true;
-        player.currentTime = comeco;
-        relogio = setInterval(vigiar, 30);
-        quadro = requestAnimationFrame(loop);
+        player.muted = false;
+        player.playbackRate = taxa;
+        clearInterval(relogio);
+        relogio = setInterval(vigiar, 25);
+        clearTimeout(limite);
+        limite = setTimeout(terminar, ((final - comeco) / Math.max(taxa, 0.3)) * 1000 + 1200);
+        const p = player.play();
+        if (p) p.then(() => { player.playbackRate = taxa; }).catch(usarVozDoAparelho);
       };
       atual = { parar: terminar };
-      player.playbackRate = taxa;
       player.preservesPitch = true;
-      player.muted = true;
-      if (!player.src.endsWith(url)) {
-        // pacote novo: toca mudo até chegar no ponto certo (o iPhone exige o play() logo no toque)
-        player.src = url;
-        player.preload = 'auto';
-        player.addEventListener('loadedmetadata', comecar, { once: true });
-      } else {
-        comecar();
+
+      if (player.src.endsWith(url) && player.readyState >= 1) {
+        // pacote já carregado: posiciona no começo da frase e toca com som, sem truque de mudo
+        player.pause();
+        player.currentTime = comeco;
+        tocarDaqui();
+        return;
       }
-      player.play().then(() => { player.playbackRate = taxa; }).catch(() => {
+      // pacote novo: o iPhone só deixa tocar se o play() acontecer no próprio toque,
+      // então começa mudo, espera carregar, posiciona na frase e aí liga o som.
+      player.src = url;
+      player.preload = 'auto';
+      player.muted = true;
+      const posicionar = () => {
         if (acabou) return;
-        acabou = true;
-        clearInterval(relogio);
-        clearTimeout(limite);
-        falarComAparelho(texto, idioma, taxa, aoProgresso).then(resolve);
-      });
+        player.pause();
+        player.addEventListener('seeked', tocarDaqui, { once: true });
+        player.currentTime = comeco;
+        if (Math.abs(player.currentTime - comeco) < 0.01 && !player.seeking) tocarDaqui();
+      };
+      player.addEventListener('loadedmetadata', posicionar, { once: true });
+      const p = player.play();
+      if (p) p.catch(() => { if (player.readyState < 1) usarVozDoAparelho(); });
+      // segurança: se o áudio não carregar em 6 s, fala com a voz do aparelho
+      limite = setTimeout(() => { if (player.readyState < 1) usarVozDoAparelho(); }, 6000);
     });
   }
   return falarComAparelho(texto, idioma, taxa, aoProgresso);
