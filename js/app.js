@@ -123,59 +123,87 @@ function telaBoasVindas() {
   app.innerHTML = `
     <div class="pagina boas-vindas">
       ${voltar ? '<a class="voltar" href="#/perfis">←</a>' : ''}
-      <img class="marca" src="icons/icon.svg" alt="" aria-hidden="true">
+      <img class="marca grande" src="icons/icon.svg" alt="" aria-hidden="true">
       <h1>Ponte</h1>
-      <p class="promessa-entrada"><strong>100 verbos para conversar</strong><br><span>100 verbs to start talking</span></p>
-      <form class="cartao" novalidate>
-        <label for="nome"><strong>Qual é o seu primeiro nome?</strong><br><span class="sub">What's your first name?</span></label>
-        <input id="nome" class="campo" maxlength="20" autocomplete="given-name" autocapitalize="words" required>
-        <p class="instrucao"><strong>Eu quero aprender…</strong> <span class="sub">/ I want to learn…</span></p>
-        <div class="escolha-sentido">
-          <button type="button" class="sentido" data-sentido="pt-en" aria-pressed="false">
-            <span class="bandeira">🇺🇸</span><strong>Inglês</strong><small>Eu falo português</small></button>
-          <button type="button" class="sentido" data-sentido="en-pt" aria-pressed="false">
-            <span class="bandeira">🇧🇷</span><strong>Portuguese</strong><small>I speak English</small></button>
-        </div>
-        <button class="btn btn-principal" type="submit" disabled>Começar · Start</button>
-      </form>
-      <section class="cartao apresentacao" aria-labelledby="titulo-apresentacao">
-        <h2 id="titulo-apresentacao">Uma palavra do criador</h2>
-        <p>Olá! Eu sou o Igor e desenvolvi este app para ajudar quem quer aprender inglês ou português.</p>
-        <p>Criei esta metodologia a partir da minha própria experiência. Quando comecei a aprender minha segunda língua, tive muita dificuldade, porque os apps e sites de idiomas que eu usava não eram didáticos o suficiente para eu ter o progresso que desejava.</p>
-        <p>Garanto a você que, com a metodologia dos 100 verbos, você vai conseguir manter uma conversa em nível básico a intermediário. E, depois que a base do idioma estiver estruturada, vamos começar a construir os pilares que vão levar você à fluência.</p>
-        <p class="assinatura">— Igor</p>
-        <details lang="en">
-          <summary>A word from the creator (English)</summary>
-          <p>Hi! I'm Igor, and I built this app to help anyone who wants to learn English or Portuguese.</p>
-          <p>I created this method from my own experience. When I started learning my second language, I struggled a lot, because the language apps and websites I used weren't teaching in a way that helped me make the progress I wanted.</p>
-          <p>I promise that with the 100-verb method, you'll be able to hold a conversation at a basic to intermediate level. And once the foundation of the language is in place, we'll start building the pillars that will take you to fluency.</p>
-          <p class="assinatura">— Igor</p>
-        </details>
-      </section>
+      <p class="slogan" lang="pt-BR">Bem-vindo à ponte que vai levar você até a fluência.</p>
+      <p class="slogan sub" lang="en">Welcome to the bridge that will take you to fluency.</p>
+      <div class="escolha-idioma">
+        <button type="button" class="idioma-btn idioma-br" data-sentido="en-pt">
+          <span class="idioma-pt" lang="pt-BR">Quero aprender português</span>
+          <span class="idioma-en" lang="en">I want to learn Portuguese</span>
+        </button>
+        <button type="button" class="idioma-btn idioma-us" data-sentido="pt-en">
+          <span class="idioma-pt" lang="pt-BR">Quero aprender inglês</span>
+          <span class="idioma-en" lang="en">I want to learn English</span>
+        </button>
+      </div>
       <p class="sub centro">🔒 O progresso fica salvo só neste aparelho. · Progress stays on this device.</p>
     </div>`;
+  app.querySelectorAll('.idioma-btn').forEach((b) =>
+    b.addEventListener('click', () => telaApresentacao(b.dataset.sentido)));
+}
 
+const APRESENTACAO = {
+  // quem aprende inglês fala português, e vice-versa
+  'pt-en': {
+    lang: 'pt-BR',
+    titulo: 'Uma palavra do criador',
+    paragrafos: [
+      'Olá! Eu sou o Igor e desenvolvi este app para ajudar quem quer aprender inglês ou português.',
+      'Criei esta metodologia a partir da minha própria experiência. Quando comecei a aprender minha segunda língua, tive muita dificuldade, porque os apps e sites de idiomas que eu usava não eram didáticos o suficiente para eu ter o progresso que desejava.',
+      'Garanto a você que, com a metodologia dos 100 verbos, você vai conseguir manter uma conversa em nível básico a intermediário. E, depois que a base do idioma estiver estruturada, vamos começar a construir os pilares que vão levar você à fluência.',
+    ],
+    nome: 'Qual é o seu primeiro nome?',
+    comecar: 'Começar',
+    voltar: '← Voltar',
+  },
+  'en-pt': {
+    lang: 'en',
+    titulo: 'A word from the creator',
+    paragrafos: [
+      "Hi! I'm Igor, and I built this app to help anyone who wants to learn English or Portuguese.",
+      "I created this method from my own experience. When I started learning my second language, I struggled a lot, because the language apps and websites I used weren't teaching in a way that helped me make the progress I wanted.",
+      "I promise that with the 100-verb method, you'll be able to hold a conversation at a basic to intermediate level. And once the foundation of the language is in place, we'll start building the pillars that will take you to fluency.",
+    ],
+    nome: "What's your first name?",
+    comecar: 'Start',
+    voltar: '← Back',
+  },
+};
+
+function telaApresentacao(sentido) {
+  const t = APRESENTACAO[sentido];
+  document.documentElement.lang = t.lang;
+  app.innerHTML = `
+    <div class="pagina boas-vindas">
+      <a class="voltar" href="#" data-voltar>${esc(t.voltar)}</a>
+      <img class="marca pequena" src="icons/icon.svg" alt="" aria-hidden="true">
+      <section class="cartao apresentacao">
+        <h2>${esc(t.titulo)}</h2>
+        ${t.paragrafos.map((p) => `<p>${esc(p)}</p>`).join('')}
+        <p class="assinatura">— Igor</p>
+      </section>
+      <form class="cartao" novalidate>
+        <label for="nome"><strong>${esc(t.nome)}</strong></label>
+        <input id="nome" class="campo" maxlength="20" autocomplete="given-name" autocapitalize="words" required>
+        <button class="btn btn-principal" type="submit" disabled>${esc(t.comecar)}</button>
+      </form>
+    </div>`;
+  window.scrollTo(0, 0);
+  app.querySelector('[data-voltar]').addEventListener('click', (e) => { e.preventDefault(); telaBoasVindas(); });
   const form = app.querySelector('form');
   const campo = app.querySelector('#nome');
   const botao = form.querySelector('[type=submit]');
-  let sentido = '';
-  const atualizar = () => { botao.disabled = !(db.limparNome(campo.value) && sentido); };
-  campo.addEventListener('input', atualizar);
-  form.querySelectorAll('.sentido').forEach((b) => b.addEventListener('click', () => {
-    sentido = b.dataset.sentido;
-    form.querySelectorAll('.sentido').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-    atualizar();
-  }));
+  campo.addEventListener('input', () => { botao.disabled = !db.limparNome(campo.value); });
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const nome = db.limparNome(campo.value);
-    if (!nome || !sentido) return;
+    if (!nome) return;
     db.criarPerfil(nome, sentido);
     await carregarIndice(idiomas(sentido).alvo);
     ir('#/inicio');
     rota();
   });
-  campo.focus();
 }
 
 function telaPerfis() {

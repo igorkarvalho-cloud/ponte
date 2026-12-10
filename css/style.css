@@ -415,3 +415,25 @@ textarea.campo { resize: vertical; min-height: 96px; line-height: 1.4; }
 .apresentacao .assinatura { font-weight: 700; text-align: right; margin-bottom: .2rem; }
 .apresentacao details { margin-top: .6rem; border-top: 1px solid var(--borda); padding-top: .6rem; }
 .apresentacao summary { cursor: pointer; font-weight: 600; color: var(--destaque); margin-bottom: .5rem; }
+
+/* tela inicial: slogan e escolha do idioma com as cores das bandeiras */
+.marca.grande { width: 120px; height: 120px; border-radius: 27px; margin-top: 2rem; }
+.slogan { font-size: 1.15rem; font-weight: 600; margin: .2rem 0 0; line-height: 1.4; }
+.slogan.sub { font-size: 1rem; font-weight: 400; margin: .2rem 0 1.4rem; }
+.escolha-idioma { display: grid; gap: .8rem; margin: 0 0 1.2rem; }
+.idioma-btn {
+  display: flex; flex-direction: column; align-items: center; gap: .15rem;
+  padding: 1.1rem 1rem; border-radius: var(--raio); border: 0; cursor: pointer;
+  font: inherit; box-shadow: 0 3px 10px rgba(0, 0, 0, .15); transition: transform .1s;
+}
+.idioma-btn:active { transform: scale(.98); }
+.idioma-btn .idioma-pt { font-size: 1.15rem; font-weight: 800; }
+.idioma-btn .idioma-en { font-size: .95rem; font-weight: 600; opacity: .9; }
+.idioma-br { background: #009c3b; color: #ffdf00; border-bottom: 6px solid #ffdf00; }
+.idioma-br .idioma-en { color: #ffffff; }
+.idioma-us {
+  background: #3c3b6e; color: #ffffff;
+  border-bottom: 6px solid #b22234; box-shadow: inset 0 -12px 0 -6px #ffffff, 0 3px 10px rgba(0, 0, 0, .15);
+}
+.boas-vindas form .btn { margin-top: .8rem; width: 100%; }
+.boas-vindas .voltar { display: block; text-align: left; }
