@@ -10,6 +10,7 @@ import { montarConstrutor, montarCrescer, complementosDe, rotuloEstrutura, total
 import { registrar, devidos, aprendidas } from './srs.js';
 import { tocar, parar, carregarIndice, limparFrase } from './speech.js';
 import { talvezEnviar } from './relatorio.js';
+import { bannerInstalar, ligarBanner } from './instalar.js';
 
 const app = document.getElementById('app');
 const LANG = { pt: 'pt-BR', en: 'en-US' };
@@ -143,8 +144,10 @@ function telaBoasVindas() {
           <span class="idioma-en" lang="en">I want to learn English</span>
         </button>
       </div>
+      ${bannerInstalar('ambos')}
       <p class="sub centro">🔒 O progresso fica salvo só neste aparelho. · Progress stays on this device.</p>
     </div>`;
+  ligarBanner(app);
   app.querySelectorAll('.idioma-btn').forEach((b) =>
     b.addEventListener('click', () => telaApresentacao(b.dataset.sentido)));
 }
@@ -286,6 +289,7 @@ function telaInicio() {
       </div>
       <a class="btn-icone" href="#/ajustes" aria-label="${esc(t('ajustes'))}">⚙︎</a>
     </header>
+    ${bannerInstalar(p.sentido === 'pt-en' ? 'pt' : 'en')}
 
     <a class="cartao destaque" href="${destino}">
       <strong class="promessa-titulo">${esc(t('promessaTitulo'))}</strong>
@@ -342,6 +346,7 @@ function telaInicio() {
       <span>💛 <strong>${esc(t('especiais'))}</strong></span><span aria-hidden="true">→</span>
     </a>
   `);
+  ligarBanner(app);
 
   app.querySelector('[data-missao]')?.addEventListener('click', () => falar(missao[alvo], ctx));
   app.querySelector('[data-fiz]')?.addEventListener('click', () => {

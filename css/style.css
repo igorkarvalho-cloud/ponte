@@ -668,3 +668,27 @@ mark.troca { background: #ffdf00; color: #1d2340; border-radius: 6px; }
 .segmentos button { font-weight: 700; }
 .segmentos button.ativo { background: var(--degrade); color: #fff; box-shadow: 0 4px 12px rgba(43, 89, 195, .3); }
 .voltar { font-weight: 800; min-height: 44px; display: inline-flex; align-items: center; }
+
+/* ---------------------------------------------- convite para instalar na tela de início */
+.banner-instalar { display: flex; gap: .8rem; align-items: flex-start; text-align: left; margin: 1rem 0; padding: .9rem; border: 2px solid transparent;
+  background: linear-gradient(var(--cartao), var(--cartao)) padding-box, var(--bandeiras) border-box; }
+.banner-instalar[hidden] { display: none; }
+.banner-instalar > img { width: 52px; height: 52px; border-radius: 13px; flex: none; box-shadow: var(--sombra); }
+.banner-texto { flex: 1; }
+.banner-texto strong { display: block; font: 800 1.1rem/1.2 "Baloo 2", sans-serif; }
+.banner-texto small { display: block; color: var(--suave); margin: .15rem 0 .5rem; }
+.banner-botoes { display: flex; gap: .5rem; align-items: center; }
+.btn-instalar { flex: 1; min-height: 44px; border: 0; border-radius: 12px; cursor: pointer; padding: .4rem .8rem;
+  font: 800 1rem "Nunito", sans-serif; color: #fff; background: var(--degrade); }
+.btn-fechar-banner { width: 44px; height: 44px; border: 0; border-radius: 12px; cursor: pointer; background: rgba(29, 35, 64, .07); color: var(--suave); font-size: 1rem; }
+.folha-fundo { position: fixed; inset: 0; z-index: 50; background: rgba(20, 23, 38, .45); display: flex; align-items: flex-end; justify-content: center; }
+.folha { width: 100%; max-width: 560px; background: var(--fundo); color: var(--texto); border-radius: 26px 26px 0 0;
+  padding: 1.2rem 1.2rem max(1.2rem, env(safe-area-inset-bottom)); text-align: center; box-shadow: 0 -10px 40px rgba(0, 0, 0, .25);
+  animation: subir .25s ease-out; }
+@keyframes subir { from { transform: translateY(40px); opacity: 0; } }
+.folha h2 { font-size: 1.5rem; margin: .3rem 0 .6rem; }
+.passos-instalar { text-align: left; margin: 0 0 1rem; padding-left: 1.4rem; line-height: 1.55; }
+.passos-instalar li { margin: .45rem 0; }
+.icone-compartilhar { display: inline-block; width: 1.1em; height: 1.1em; vertical-align: -.15em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232b59c3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12M7 8l5-5 5 5'/%3E%3Cpath d='M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7'/%3E%3C/svg%3E") center / contain no-repeat; }
+@media (prefers-reduced-motion: reduce) { .folha { animation: none; } }
