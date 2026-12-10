@@ -590,11 +590,19 @@ function telaDesafio(id) {
 function telaFrases() {
   const ctx = contexto();
   const { t, alvo, nativo } = ctx;
-  const especiais = conteudo.pessoal.frasesEspeciais || [];
-  const frases = Object.fromEntries(especiais.map((f, k) => [`esp-${k}`, f]));
+  const todas = conteudo.pessoal.frasesEspeciais || [];
+  // Frases da semana: mostra N por semana e troca algumas a cada semana, girando pela lista toda.
+  const porSemana = Math.min(conteudo.pessoal.porSemana || 30, todas.length);
+  const troca = conteudo.pessoal.trocaPorSemana || 10;
+  const semana = Math.floor((Date.now() / 864e5 + 4) / 7); // muda toda segunda-feira
+  const inicio = (semana * troca) % Math.max(todas.length, 1);
+  const escolhidas = Array.from({ length: porSemana }, (_, i) => (inicio + i) % todas.length);
+  const frases = Object.fromEntries(escolhidas.map((k) => [`esp-${k}`, todas[k]]));
+  const ehPt = alvo === 'en'; // quem aprende inglês lê a interface em português
   pagina('inicio', t, `
     <a class="voltar" href="#/inicio">← ${esc(t('voltarInicio'))}</a>
     <h1>💛 ${esc(t('especiais'))}</h1>
+    <p class="sub">${ehPt ? `${porSemana} frases do dia a dia · algumas trocam toda segunda-feira` : `${porSemana} everyday phrases · some change every Monday`}</p>
     <p class="sub">${esc(t('toqueBloco'))}</p>
     <div class="leitor">${Object.entries(frases).map(([id, f]) => cartaoFrase(f, { alvo, nativo, t, id })).join('')}</div>
   `);

@@ -1,23 +1,373 @@
 {
-  "_comoUsar": "Edite este arquivo para trocar as frases especiais e as missões do dia. Cada frase precisa ter 'pt' e 'en'. Faça o commit no GitHub e o app atualiza sozinho.",
-  "frasesEspeciais": [
-    { "pt": "Bom dia, amor!", "en": "Good morning, love!" },
-    { "pt": "Te amo.", "en": "I love you." },
-    { "pt": "Você tá linda hoje.", "en": "You look beautiful today." },
-    { "pt": "Que saudade!", "en": "I missed you so much!" },
-    { "pt": "Tô com fome, bora comer?", "en": "I'm hungry, wanna eat?" },
-    { "pt": "Como foi o seu dia?", "en": "How was your day?" },
-    { "pt": "Dorme bem.", "en": "Sleep well." },
-    { "pt": "Tô orgulhoso de você.", "en": "I'm proud of you." }
-  ],
-  "missoes": [
-    { "pt": "Bom dia! Tudo bem?", "en": "Good morning! How are you?", "contexto": { "pt": "Diga para alguém de manhã.", "en": "Say it to someone in the morning." } },
-    { "pt": "Eu queria um café, por favor.", "en": "I'd like a coffee, please.", "contexto": { "pt": "Use ao pedir algo hoje.", "en": "Use it when you order something today." } },
-    { "pt": "Tô com fome, bora comer?", "en": "I'm hungry, wanna eat?", "contexto": { "pt": "Convide alguém para comer.", "en": "Invite someone to eat." } },
-    { "pt": "Como foi o seu dia?", "en": "How was your day?", "contexto": { "pt": "Pergunte para alguém à noite.", "en": "Ask someone in the evening." } },
-    { "pt": "Eu gosto de…", "en": "I like…", "contexto": { "pt": "Conte três coisas de que você gosta.", "en": "Say three things you like." } },
-    { "pt": "Tô chegando!", "en": "I'm on my way!", "contexto": { "pt": "Mande por mensagem quando estiver a caminho.", "en": "Text it when you're on your way." } },
-    { "pt": "Você quer dar uma volta?", "en": "Do you want to go for a walk?", "contexto": { "pt": "Faça um convite hoje.", "en": "Invite someone today." } },
-    { "pt": "Que saudade!", "en": "I missed you so much!", "contexto": { "pt": "Diga para alguém que você não vê há um tempo.", "en": "Say it to someone you haven't seen in a while." } }
-  ]
+ "_comoUsar": "Edite este arquivo para trocar as frases especiais e as missões do dia. Cada frase precisa ter 'pt' e 'en' (o '|' separa os pedaços que o aluno toca para ver a tradução). O app mostra 30 frases por semana e troca 10 a cada semana, girando por todas da lista. Faça o commit no GitHub e o app atualiza sozinho.",
+ "porSemana": 30,
+ "trocaPorSemana": 10,
+ "frasesEspeciais": [
+  {
+   "tema": "cumprimentos",
+   "pt": "E aí, beleza?",
+   "en": "Hey, what's up?"
+  },
+  {
+   "tema": "cumprimentos",
+   "pt": "Tudo certo por aí?",
+   "en": "Everything good over there?"
+  },
+  {
+   "tema": "cumprimentos",
+   "pt": "Quanto tempo! | Sumiu, hein?",
+   "en": "Long time no see! | Where have you been?"
+  },
+  {
+   "tema": "cumprimentos",
+   "pt": "Bom dia! | Dormiu bem?",
+   "en": "Good morning! | Did you sleep well?"
+  },
+  {
+   "tema": "cumprimentos",
+   "pt": "Valeu, | até mais!",
+   "en": "Thanks, | see you later!"
+  },
+  {
+   "tema": "cumprimentos",
+   "pt": "Falou, | a gente se vê!",
+   "en": "Alright, | catch you later!"
+  },
+  {
+   "tema": "conversa",
+   "pt": "Sério? | Não acredito!",
+   "en": "Really? | No way!"
+  },
+  {
+   "tema": "conversa",
+   "pt": "Pode crer.",
+   "en": "For sure."
+  },
+  {
+   "tema": "conversa",
+   "pt": "Tanto faz | pra mim.",
+   "en": "I don't mind | either way."
+  },
+  {
+   "tema": "conversa",
+   "pt": "Foi mal, | não foi por querer.",
+   "en": "My bad, | I didn't mean to."
+  },
+  {
+   "tema": "conversa",
+   "pt": "Relaxa, | tá tudo bem.",
+   "en": "Relax, | it's all good."
+  },
+  {
+   "tema": "conversa",
+   "pt": "Imagina, | não foi nada!",
+   "en": "Don't mention it, | it was nothing!"
+  },
+  {
+   "tema": "conversa",
+   "pt": "Peraí, | deixa eu ver.",
+   "en": "Hang on, | let me see."
+  },
+  {
+   "tema": "conversa",
+   "pt": "Não entendi nada. | Fala de novo?",
+   "en": "I didn't get that. | Can you say it again?"
+  },
+  {
+   "tema": "conversa",
+   "pt": "Nossa, | que legal!",
+   "en": "Wow, | that's awesome!"
+  },
+  {
+   "tema": "conversa",
+   "pt": "Que isso, | você é demais!",
+   "en": "Come on, | you're the best!"
+  },
+  {
+   "tema": "conversa",
+   "pt": "Deu ruim.",
+   "en": "It went wrong."
+  },
+  {
+   "tema": "conversa",
+   "pt": "Tô de boa.",
+   "en": "I'm good."
+  },
+  {
+   "tema": "comida",
+   "pt": "Tô morrendo de fome!",
+   "en": "I'm starving!"
+  },
+  {
+   "tema": "comida",
+   "pt": "Bora comer alguma coisa?",
+   "en": "Wanna grab something to eat?"
+  },
+  {
+   "tema": "comida",
+   "pt": "Tá uma delícia!",
+   "en": "This is so good!"
+  },
+  {
+   "tema": "comida",
+   "pt": "Me vê um café, | por favor.",
+   "en": "Can I get a coffee, | please?"
+  },
+  {
+   "tema": "comida",
+   "pt": "A conta, | por favor.",
+   "en": "Can we get the check, | please?"
+  },
+  {
+   "tema": "comida",
+   "pt": "Vou pedir uma pizza. | Você quer?",
+   "en": "I'm gonna order pizza. | You want some?"
+  },
+  {
+   "tema": "comida",
+   "pt": "Já comi, | valeu.",
+   "en": "I already ate, | thanks."
+  },
+  {
+   "tema": "rua",
+   "pt": "Tô chegando!",
+   "en": "I'm on my way!"
+  },
+  {
+   "tema": "rua",
+   "pt": "Tô atrasado, | foi mal!",
+   "en": "I'm running late, | sorry!"
+  },
+  {
+   "tema": "rua",
+   "pt": "O trânsito | tá horrível hoje.",
+   "en": "Traffic | is terrible today."
+  },
+  {
+   "tema": "rua",
+   "pt": "Onde fica o banheiro?",
+   "en": "Where's the bathroom?"
+  },
+  {
+   "tema": "rua",
+   "pt": "É longe daqui?",
+   "en": "Is it far from here?"
+  },
+  {
+   "tema": "rua",
+   "pt": "Partiu?",
+   "en": "Ready to go?"
+  },
+  {
+   "tema": "rua",
+   "pt": "Já volto.",
+   "en": "I'll be right back."
+  },
+  {
+   "tema": "compras",
+   "pt": "Quanto custa?",
+   "en": "How much is it?"
+  },
+  {
+   "tema": "compras",
+   "pt": "Tá caro demais.",
+   "en": "That's way too expensive."
+  },
+  {
+   "tema": "compras",
+   "pt": "Pode ser no cartão?",
+   "en": "Can I pay by card?"
+  },
+  {
+   "tema": "compras",
+   "pt": "Tô só olhando, | obrigado.",
+   "en": "I'm just looking, | thanks."
+  },
+  {
+   "tema": "dia a dia",
+   "pt": "Que calor!",
+   "en": "It's so hot!"
+  },
+  {
+   "tema": "dia a dia",
+   "pt": "Tô morto de cansaço.",
+   "en": "I'm exhausted."
+  },
+  {
+   "tema": "dia a dia",
+   "pt": "Hoje o dia | foi corrido.",
+   "en": "Today | was so busy."
+  },
+  {
+   "tema": "dia a dia",
+   "pt": "Vou tomar um banho | e já venho.",
+   "en": "I'm gonna take a shower | and I'll be right there."
+  },
+  {
+   "tema": "dia a dia",
+   "pt": "Esqueci o celular | em casa.",
+   "en": "I left my phone | at home."
+  },
+  {
+   "tema": "dia a dia",
+   "pt": "Fica à vontade, | a casa é sua.",
+   "en": "Make yourself | at home."
+  },
+  {
+   "tema": "dia a dia",
+   "pt": "Que preguiça!",
+   "en": "I feel so lazy!"
+  },
+  {
+   "tema": "planos",
+   "pt": "Vamos marcar | alguma coisa?",
+   "en": "Let's make | some plans?"
+  },
+  {
+   "tema": "planos",
+   "pt": "Tô dentro!",
+   "en": "I'm in!"
+  },
+  {
+   "tema": "planos",
+   "pt": "Hoje não dá, | fica pra próxima.",
+   "en": "I can't today, | maybe next time."
+  },
+  {
+   "tema": "planos",
+   "pt": "Me dá um toque | quando chegar.",
+   "en": "Text me | when you get there."
+  },
+  {
+   "tema": "planos",
+   "pt": "Que horas | a gente se encontra?",
+   "en": "What time | should we meet?"
+  },
+  {
+   "tema": "planos",
+   "pt": "Vou dar uma passada aí | mais tarde.",
+   "en": "I'll stop by | later."
+  },
+  {
+   "tema": "sentimentos",
+   "pt": "Que saudade!",
+   "en": "I miss you so much!"
+  },
+  {
+   "tema": "sentimentos",
+   "pt": "Tô orgulhoso de você.",
+   "en": "I'm proud of you."
+  },
+  {
+   "tema": "sentimentos",
+   "pt": "Tô feliz demais!",
+   "en": "I'm so happy!"
+  },
+  {
+   "tema": "sentimentos",
+   "pt": "Tô nervoso.",
+   "en": "I'm nervous."
+  },
+  {
+   "tema": "sentimentos",
+   "pt": "Fica tranquilo, | vai dar tudo certo.",
+   "en": "Don't worry, | it's gonna be fine."
+  },
+  {
+   "tema": "sentimentos",
+   "pt": "Que vergonha!",
+   "en": "That's so embarrassing!"
+  },
+  {
+   "tema": "carinho",
+   "pt": "Bom dia, amor!",
+   "en": "Good morning, babe!"
+  },
+  {
+   "tema": "carinho",
+   "pt": "Te amo.",
+   "en": "I love you."
+  },
+  {
+   "tema": "carinho",
+   "pt": "Você tá linda hoje.",
+   "en": "You look beautiful today."
+  },
+  {
+   "tema": "carinho",
+   "pt": "Como foi o seu dia?",
+   "en": "How was your day?"
+  },
+  {
+   "tema": "carinho",
+   "pt": "Dorme bem.",
+   "en": "Sleep well."
+  }
+ ],
+ "missoes": [
+  {
+   "pt": "Bom dia! Tudo bem?",
+   "en": "Good morning! How are you?",
+   "contexto": {
+    "pt": "Diga para alguém de manhã.",
+    "en": "Say it to someone in the morning."
+   }
+  },
+  {
+   "pt": "Eu queria um café, por favor.",
+   "en": "I'd like a coffee, please.",
+   "contexto": {
+    "pt": "Use ao pedir algo hoje.",
+    "en": "Use it when you order something today."
+   }
+  },
+  {
+   "pt": "Tô com fome, bora comer?",
+   "en": "I'm hungry, wanna eat?",
+   "contexto": {
+    "pt": "Convide alguém para comer.",
+    "en": "Invite someone to eat."
+   }
+  },
+  {
+   "pt": "Como foi o seu dia?",
+   "en": "How was your day?",
+   "contexto": {
+    "pt": "Pergunte para alguém à noite.",
+    "en": "Ask someone in the evening."
+   }
+  },
+  {
+   "pt": "Eu gosto de…",
+   "en": "I like…",
+   "contexto": {
+    "pt": "Conte três coisas de que você gosta.",
+    "en": "Say three things you like."
+   }
+  },
+  {
+   "pt": "Tô chegando!",
+   "en": "I'm on my way!",
+   "contexto": {
+    "pt": "Mande por mensagem quando estiver a caminho.",
+    "en": "Text it when you're on your way."
+   }
+  },
+  {
+   "pt": "Você quer dar uma volta?",
+   "en": "Do you want to go for a walk?",
+   "contexto": {
+    "pt": "Faça um convite hoje.",
+    "en": "Invite someone today."
+   }
+  },
+  {
+   "pt": "Que saudade!",
+   "en": "I missed you so much!",
+   "contexto": {
+    "pt": "Diga para alguém que você não vê há um tempo.",
+    "en": "Say it to someone you haven't seen in a while."
+   }
+  }
+ ]
 }
