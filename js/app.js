@@ -9,6 +9,7 @@ import { executar, construirPratica, construirRevisao, construirDesafio } from '
 import { montarConstrutor, montarCrescer, complementosDe, rotuloEstrutura, totalFrases } from './builder.js';
 import { registrar, devidos, aprendidas } from './srs.js';
 import { tocar, parar, carregarIndice, limparFrase } from './speech.js';
+import { talvezEnviar } from './relatorio.js';
 
 const app = document.getElementById('app');
 const LANG = { pt: 'pt-BR', en: 'en-US' };
@@ -80,6 +81,7 @@ function rota() {
   const pediuEntrada = new URLSearchParams(location.search).has('entrada') && !nome;
   if (nome === 'novo' || pediuEntrada || !perfis.length) return telaBoasVindas();
   if (!db.perfilAtivo()) return telaPerfis();
+  talvezEnviar(db.idAtivo(), db.perfilAtivo(), conteudo);
 
   switch (nome) {
     case 'base': return telaBase(arg);
