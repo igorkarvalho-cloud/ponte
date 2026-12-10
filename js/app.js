@@ -121,8 +121,9 @@ function telaBoasVindas() {
   const voltar = db.listarPerfis().length;
   document.documentElement.lang = 'pt-BR';
   app.innerHTML = `
-    <div class="pagina boas-vindas">
+    <div class="pagina boas-vindas entrada">
       ${voltar ? '<a class="voltar" href="#/perfis">←</a>' : ''}
+      <span class="passos" aria-label="Passo 1 de 2 · Step 1 of 2"><i class="ativo"></i><i></i></span>
       <img class="marca grande" src="icons/icon.svg" alt="" aria-hidden="true">
       <h1>Ponte</h1>
       <p class="slogan" lang="pt-BR">Bem-vindo à ponte que vai levar você até a fluência.</p>
@@ -151,11 +152,15 @@ const APRESENTACAO = {
     paragrafos: [
       'Olá! Eu sou o Igor e desenvolvi este app para ajudar quem quer aprender inglês ou português.',
       'Criei esta metodologia a partir da minha própria experiência. Quando comecei a aprender minha segunda língua, tive muita dificuldade, porque os apps e sites de idiomas que eu usava não eram didáticos o suficiente para eu ter o progresso que desejava.',
-      'Garanto a você que, com a metodologia dos 100 verbos, você vai conseguir manter uma conversa em nível básico a intermediário. E, depois que a base do idioma estiver estruturada, vamos começar a construir os pilares que vão levar você à fluência.',
+      'Garanto a você que, com a **metodologia dos 100 verbos**, você vai conseguir manter uma conversa em nível básico a intermediário. E, depois que a base do idioma estiver estruturada, vamos começar a construir os pilares que vão levar você à fluência.',
     ],
-    nome: 'Qual é o seu primeiro nome?',
-    comecar: 'Começar',
+    papel: 'Criador do Ponte',
+    nome: 'E você, como se chama?',
+    placeholder: 'Seu primeiro nome',
+    prazer: (n) => `Prazer, ${n}! Vamos atravessar essa ponte juntos 🌉`,
+    comecar: 'Começar minha jornada 🚀',
     voltar: '← Voltar',
+    passo: 'Passo 2 de 2',
   },
   'en-pt': {
     lang: 'en',
@@ -163,30 +168,42 @@ const APRESENTACAO = {
     paragrafos: [
       "Hi! I'm Igor, and I built this app to help anyone who wants to learn English or Portuguese.",
       "I created this method from my own experience. When I started learning my second language, I struggled a lot, because the language apps and websites I used weren't teaching in a way that helped me make the progress I wanted.",
-      "I promise that with the 100-verb method, you'll be able to hold a conversation at a basic to intermediate level. And once the foundation of the language is in place, we'll start building the pillars that will take you to fluency.",
+      "I promise that with the **100-verb method**, you'll be able to hold a conversation at a basic to intermediate level. And once the foundation of the language is in place, we'll start building the pillars that will take you to fluency.",
     ],
-    nome: "What's your first name?",
-    comecar: 'Start',
+    papel: 'Creator of Ponte',
+    nome: "And you, what's your name?",
+    placeholder: 'Your first name',
+    prazer: (n) => `Nice to meet you, ${n}! Let's cross this bridge together 🌉`,
+    comecar: 'Start my journey 🚀',
     voltar: '← Back',
+    passo: 'Step 2 of 2',
   },
 };
 
 function telaApresentacao(sentido) {
   const t = APRESENTACAO[sentido];
   document.documentElement.lang = t.lang;
+  const realce = (txt) => esc(txt).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
   app.innerHTML = `
-    <div class="pagina boas-vindas">
-      <a class="voltar" href="#" data-voltar>${esc(t.voltar)}</a>
-      <img class="marca pequena" src="icons/icon.svg" alt="" aria-hidden="true">
-      <section class="cartao apresentacao">
+    <div class="pagina boas-vindas entrada">
+      <div class="topo-entrada">
+        <a class="voltar" href="#" data-voltar>${esc(t.voltar)}</a>
+        <span class="passos" aria-label="${esc(t.passo)}"><i></i><i class="ativo"></i></span>
+      </div>
+      <section class="cartao carta">
+        <div class="autor">
+          <span class="avatar" aria-hidden="true">I</span>
+          <div><strong>Igor</strong><small>${esc(t.papel)}</small></div>
+        </div>
         <h2>${esc(t.titulo)}</h2>
-        ${t.paragrafos.map((p) => `<p>${esc(p)}</p>`).join('')}
+        ${t.paragrafos.map((p) => `<p>${realce(p)}</p>`).join('')}
         <p class="assinatura">— Igor</p>
       </section>
-      <form class="cartao" novalidate>
-        <label for="nome"><strong>${esc(t.nome)}</strong></label>
-        <input id="nome" class="campo" maxlength="20" autocomplete="given-name" autocapitalize="words" required>
-        <button class="btn btn-principal" type="submit" disabled>${esc(t.comecar)}</button>
+      <form class="cartao cartao-nome" novalidate>
+        <label for="nome"><span aria-hidden="true">👋</span> ${esc(t.nome)}</label>
+        <input id="nome" class="campo campo-grande" maxlength="20" autocomplete="given-name" autocapitalize="words" placeholder="${esc(t.placeholder)}" required>
+        <p class="prazer" aria-live="polite"></p>
+        <button class="btn btn-jornada" type="submit" disabled>${esc(t.comecar)}</button>
       </form>
     </div>`;
   window.scrollTo(0, 0);
@@ -194,7 +211,13 @@ function telaApresentacao(sentido) {
   const form = app.querySelector('form');
   const campo = app.querySelector('#nome');
   const botao = form.querySelector('[type=submit]');
-  campo.addEventListener('input', () => { botao.disabled = !db.limparNome(campo.value); });
+  const prazer = app.querySelector('.prazer');
+  campo.addEventListener('input', () => {
+    const n = db.limparNome(campo.value);
+    botao.disabled = !n;
+    prazer.textContent = n ? t.prazer(n) : '';
+    prazer.classList.toggle('visivel', Boolean(n));
+  });
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const nome = db.limparNome(campo.value);
