@@ -5,13 +5,12 @@
 
 import { esc } from './util.js';
 
-const CHAVE = 'ponte:instalar-fechado';
+const CHAVE = 'ponte:instalar-fechado-v2';
 let pedido = null; // evento beforeinstallprompt guardado (Android)
 
 window.addEventListener('beforeinstallprompt', (e) => {
   e.preventDefault();
   pedido = e;
-  document.querySelectorAll('[data-instalar-banner]').forEach((b) => b.removeAttribute('hidden'));
 });
 window.addEventListener('appinstalled', () => {
   pedido = null;
@@ -23,7 +22,7 @@ const ehIOS = () => /iPhone|iPad|iPod/.test(navigator.userAgent) ||
   (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 const navegadorDeApp = () => /Instagram|FBAN|FBAV|Line\/|TikTok|Snapchat/i.test(navigator.userAgent);
 const fechadoRecente = () => {
-  try { return Date.now() - Number(localStorage.getItem(CHAVE) || 0) < 7 * 864e5; } catch { return false; }
+  try { return Date.now() - Number(localStorage.getItem(CHAVE) || 0) < 3 * 864e5; } catch { return false; }
 };
 
 const TEXTOS = {
@@ -37,6 +36,13 @@ const TEXTOS = {
       'Toque em <strong>Compartilhar</strong> <span class="icone-compartilhar" aria-hidden="true"></span> (no iOS mais novo, ele fica dentro do botão <strong>⋯</strong>).',
       'Role e toque em <strong>Adicionar à Tela de Início</strong>.',
       'Toque em <strong>Adicionar</strong>. Pronto: o ícone do Ponte aparece com seus outros apps. 🎉'
+    ],
+    passosTituloAndroid: 'Instalar no Android',
+    passosAndroid: [
+      'Abra este link no <strong>Chrome</strong>.',
+      'Toque nos <strong>⋮</strong> (três pontinhos) no canto de cima.',
+      'Toque em <strong>Instalar app</strong> ou <strong>Adicionar à tela inicial</strong>.',
+      'Confirme. Pronto: o ícone do Ponte aparece com seus outros apps. 🎉'
     ],
     appAberto: 'Você abriu o link dentro de outro app. Toque nos <strong>⋯</strong> e escolha <strong>Abrir no navegador</strong> para conseguir instalar.',
     ok: 'Entendi'
@@ -52,6 +58,13 @@ const TEXTOS = {
       'Scroll and tap <strong>Add to Home Screen</strong>.',
       'Tap <strong>Add</strong>. Done: the Ponte icon shows up next to your other apps. 🎉'
     ],
+    passosTituloAndroid: 'Install on Android',
+    passosAndroid: [
+      'Open this link in <strong>Chrome</strong>.',
+      'Tap the <strong>⋮</strong> (three dots) at the top.',
+      'Tap <strong>Install app</strong> or <strong>Add to Home screen</strong>.',
+      'Confirm. Done: the Ponte icon shows up next to your other apps. 🎉'
+    ],
     appAberto: 'You opened the link inside another app. Tap <strong>⋯</strong> and choose <strong>Open in browser</strong> to install.',
     ok: 'Got it'
   }
@@ -63,8 +76,7 @@ export function bannerInstalar(idioma) {
   const ios = ehIOS();
   const t = TEXTOS[idioma === 'en' ? 'en' : 'pt'];
   const t2 = idioma === 'ambos' ? TEXTOS.en : null;
-  // No Android o banner só aparece quando o navegador confirma que dá para instalar.
-  const escondido = !ios && !pedido ? 'hidden' : '';
+  const escondido = '';
   return `
     <aside class="cartao banner-instalar" data-instalar-banner data-idioma="${esc(idioma)}" ${escondido}>
       <img src="icons/icon-192.png" alt="" aria-hidden="true">
@@ -72,7 +84,7 @@ export function bannerInstalar(idioma) {
         <strong>📲 ${esc(t.titulo)}</strong>
         <small>${esc(t.texto)}${t2 ? `<br><span lang="en">${esc(t2.titulo)}</span>` : ''}</small>
         <div class="banner-botoes">
-          <button type="button" class="btn-instalar" data-instalar>${esc(ios ? t.como : t.instalar)}${t2 ? ` · ${esc(ios ? t2.como : t2.instalar)}` : ''}</button>
+          <button type="button" class="btn-instalar" data-instalar>${esc(ios || !pedido ? t.como : t.instalar)}${t2 ? ` · ${esc(ios || !pedido ? t2.como : t2.instalar)}` : ''}</button>
           <button type="button" class="btn-fechar-banner" data-fechar-banner aria-label="${esc(t.fechar)}">✕</button>
         </div>
       </div>
@@ -89,16 +101,24 @@ export function ligarBanner(raiz) {
     banner.remove();
   });
   banner.querySelector('[data-instalar]').addEventListener('click', async () => {
-    if (pedido) {
-      pedido.prompt();
-      const { outcome } = await pedido.userChoice;
-      pedido = null;
-      if (outcome === 'accepted') banner.remove();
-      return;
-    }
-    mostrarPassos(idioma === 'en' ? 'en' : idioma === 'ambos' && !navigator.language.startsWith('pt') ? 'en' : 'pt');
+    const ok = await abrirInstalacao(idioma === 'en' ? 'en' : idioma === 'ambos' && !navigator.language.startsWith('pt') ? 'en' : 'pt');
+    if (ok) banner.remove();
   });
 }
+
+/** Abre a instalação: janela do próprio navegador (Android) ou o passo a passo. */
+export async function abrirInstalacao(idioma) {
+  if (pedido) {
+    pedido.prompt();
+    const { outcome } = await pedido.userChoice;
+    pedido = null;
+    return outcome === 'accepted';
+  }
+  mostrarPassos(idioma === 'en' ? 'en' : 'pt');
+  return false;
+}
+
+export const jaInstalado = instalado;
 
 function mostrarPassos(idioma) {
   const t = TEXTOS[idioma];
@@ -107,9 +127,9 @@ function mostrarPassos(idioma) {
   caixa.innerHTML = `
     <div class="folha" role="dialog" aria-modal="true" aria-labelledby="titulo-instalar">
       <img class="marca pequena" src="icons/icon.svg" alt="" aria-hidden="true">
-      <h2 id="titulo-instalar">${esc(t.passosTitulo)}</h2>
+      <h2 id="titulo-instalar">${esc(ehIOS() ? t.passosTitulo : t.passosTituloAndroid)}</h2>
       ${navegadorDeApp() ? `<p class="dica">${t.appAberto}</p>` : ''}
-      <ol class="passos-instalar">${t.passos.map((p) => `<li>${p}</li>`).join('')}</ol>
+      <ol class="passos-instalar">${(ehIOS() ? t.passos : t.passosAndroid).map((p) => `<li>${p}</li>`).join('')}</ol>
       <button type="button" class="btn btn-principal" data-ok>${esc(t.ok)}</button>
     </div>`;
   const fechar = () => caixa.remove();

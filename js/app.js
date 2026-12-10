@@ -10,7 +10,7 @@ import { montarConstrutor, montarCrescer, complementosDe, rotuloEstrutura, total
 import { registrar, devidos, aprendidas } from './srs.js';
 import { tocar, parar, carregarIndice, limparFrase, ICONE_SOM } from './speech.js';
 import { talvezEnviar } from './relatorio.js';
-import { bannerInstalar, ligarBanner } from './instalar.js';
+import { bannerInstalar, ligarBanner, abrirInstalacao, jaInstalado } from './instalar.js';
 
 const app = document.getElementById('app');
 const LANG = { pt: 'pt-BR', en: 'en-US' };
@@ -681,6 +681,12 @@ function telaAjustes() {
       <button class="btn" data-testar>🔊 ${esc(t('testarVoz'))}</button>
     </section>
 
+    ${jaInstalado() ? '' : `<section class="cartao">
+      <strong>📲 ${p.sentido === 'pt-en' ? 'Tela de início' : 'Home screen'}</strong>
+      <p class="sub">${p.sentido === 'pt-en' ? 'Coloque o Ponte na tela de início do celular, igual a um app.' : 'Put Ponte on your home screen, just like an app.'}</p>
+      <button class="btn btn-principal" data-instalar-ajustes>${p.sentido === 'pt-en' ? 'Instalar o app' : 'Install the app'}</button>
+    </section>`}
+
     <section class="cartao">
       <strong>${esc(t('backup'))}</strong>
       <p class="sub">${esc(t('sobreBackup'))}</p>
@@ -713,6 +719,7 @@ function telaAjustes() {
     $('[data-vel]').textContent = v;
     db.atualizar((x) => { x.config.velocidade = v; });
   });
+  app.querySelector('[data-instalar-ajustes]')?.addEventListener('click', () => abrirInstalacao(p.sentido === 'pt-en' ? 'pt' : 'en'));
   $('[data-testar]').addEventListener('click', () => {
     const v = conteudo.verbos[0];
     falar(v.frases[0][alvo], contexto());
