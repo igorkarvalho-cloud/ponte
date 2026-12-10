@@ -12,59 +12,59 @@
         "en": "Two verbs for \"to be\""
       },
       "intro": {
-        "pt": "Em inglês, \"ser\" e \"estar\" são o mesmo verbo: to be. \"I'm Brazilian\" é \"eu sou brasileiro\", e \"I'm tired\" é \"eu tô cansado\". Muda só a pessoa.",
+        "pt": "Em inglês, \"ser\" e \"estar\" são o mesmo verbo: to be. \"I'm Brazilian\" é \"eu sou brasileiro\", e \"I'm tired\" é \"eu estou cansado\" (na fala, \"tô cansado\"). Muda só a pessoa.",
         "en": "Portuguese has two verbs for \"to be\". Use SER for what something is (name, origin, job, personality) and ESTAR for how or where it is right now (feelings, location, temporary states). In speech, \"estou\" becomes \"tô\" and \"está\" becomes \"tá\"."
       },
       "tabela": {
         "pt": [
           [
             "I am · I'm",
-            "eu sou / eu tô"
+            "eu sou / eu estou (tô)"
           ],
           [
             "you are · you're",
-            "você é / você tá"
+            "você é / você está (tá)"
           ],
           [
             "he is · he's",
-            "ele é / ele tá"
+            "ele é / ele está (tá)"
           ],
           [
             "she is · she's",
-            "ela é / ela tá"
+            "ela é / ela está (tá)"
           ],
           [
             "it is · it's",
-            "é / tá (para coisas, tempo e hora)"
+            "é / está (tá) (para coisas, tempo e hora)"
           ],
           [
             "we are · we're",
-            "a gente é / a gente tá"
+            "a gente é / a gente está (tá)"
           ],
           [
             "they are · they're",
-            "eles são / eles tão"
+            "eles são / eles estão (tão)"
           ]
         ],
         "en": [
           [
-            "eu sou · eu tô",
+            "eu sou · eu estou (tô)",
             "I am"
           ],
           [
-            "você é · você tá",
+            "você é · você está (tá)",
             "you are"
           ],
           [
-            "ele é · ele tá",
+            "ele é · ele está (tá)",
             "he is"
           ],
           [
-            "ela é · ela tá",
+            "ela é · ela está (tá)",
             "she is"
           ],
           [
-            "a gente é · a gente tá",
+            "a gente é · a gente está (tá)",
             "we are (everyday)"
           ],
           [
@@ -72,7 +72,7 @@
             "we are (formal)"
           ],
           [
-            "eles são · eles tão",
+            "eles são · eles estão (tão)",
             "they are"
           ]
         ]
@@ -86,8 +86,8 @@
         ],
         "en": [
           "SER: Eu sou brasileiro. Ela é enfermeira. A gente é de Nova York.",
-          "ESTAR: Eu tô cansado. Ela tá no trabalho. A gente tá com fome.",
-          "\"A gente\" (literally \"the people\") is the everyday \"we\", and it takes the same verb as \"ele\": a gente é, a gente tá.",
+          "ESTAR: Eu estou (tô) cansado. Ela está (tá) no trabalho. A gente está (tá) com fome.",
+          "\"A gente\" (literally \"the people\") is the everyday \"we\", and it takes the same verb as \"ele\": a gente é, a gente está (tá).",
           "Past: SER → fui, foi · ESTAR → tava (spoken) / estava."
         ]
       },
