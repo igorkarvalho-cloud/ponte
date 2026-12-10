@@ -696,14 +696,6 @@ function telaAjustes() {
     </section>`}
 
     <section class="cartao">
-      <strong>${esc(t('backup'))}</strong>
-      <p class="sub">${esc(t('sobreBackup'))}</p>
-      <button class="btn" data-exportar>⬇︎ ${esc(t('exportar'))}</button>
-      <label class="btn">⬆︎ ${esc(t('importar'))}<input type="file" accept="application/json,.json" data-importar hidden></label>
-      <p class="retorno" data-retorno aria-live="polite"></p>
-    </section>
-
-    <section class="cartao">
       <a class="btn" href="#/perfis" data-trocar>${esc(t('trocarPerfil'))}</a>
       <button class="btn perigo" data-apagar>${esc(t('apagarPerfil'))}</button>
     </section>
@@ -731,27 +723,6 @@ function telaAjustes() {
   $('[data-testar]').addEventListener('click', () => {
     const v = conteudo.verbos[0];
     falar(v.frases[0][alvo], contexto());
-  });
-  $('[data-exportar]').addEventListener('click', () => {
-    const blob = new Blob([db.exportar()], { type: 'application/json' });
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = `ponte-backup-${hojeISO()}.json`;
-    document.body.appendChild(a);
-    a.click();
-    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
-  });
-  $('[data-importar]').addEventListener('change', async (e) => {
-    const arquivo = e.target.files?.[0];
-    if (!arquivo) return;
-    try {
-      db.importar(await arquivo.text());
-      $('[data-retorno]').textContent = t('importado');
-      $('[data-retorno]').className = 'retorno ok';
-    } catch {
-      $('[data-retorno]').textContent = t('importErro');
-      $('[data-retorno]').className = 'retorno aviso';
-    }
   });
   $('[data-trocar]').addEventListener('click', (e) => { e.preventDefault(); db.sair(); ir('#/perfis'); rota(); });
   let confirmar = false;
