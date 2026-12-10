@@ -258,11 +258,10 @@ mark.pulsar { animation: pulsar .35s ease-out; }
 .boas-vindas { text-align: center; }
 .boas-vindas form { text-align: left; }
 .marca {
-  width: 72px; height: 72px; margin: 1.5rem auto .5rem; border-radius: 22px;
-  display: grid; place-items: center; font-size: 2rem; font-weight: 800;
-  background: var(--destaque); color: var(--destaque-texto);
+  display: block; width: 88px; height: 88px; margin: 1.5rem auto .5rem; border-radius: 20px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .18);
 }
-.marca.pequena { width: 56px; height: 56px; font-size: 1.5rem; }
+.marca.pequena { width: 64px; height: 64px; border-radius: 15px; }
 .escolha-sentido { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin: .4rem 0 .8rem; }
 .sentido {
   display: flex; flex-direction: column; align-items: center; gap: .1rem; padding: .9rem .5rem;

@@ -123,7 +123,7 @@ function telaBoasVindas() {
   app.innerHTML = `
     <div class="pagina boas-vindas">
       ${voltar ? '<a class="voltar" href="#/perfis">←</a>' : ''}
-      <div class="marca" aria-hidden="true">⇄</div>
+      <img class="marca" src="icons/icon.svg" alt="" aria-hidden="true">
       <h1>Ponte</h1>
       <p class="promessa-entrada"><strong>100 verbos para conversar</strong><br><span>100 verbs to start talking</span></p>
       <form class="cartao" novalidate>
@@ -169,7 +169,7 @@ function telaPerfis() {
   document.documentElement.lang = 'pt-BR';
   app.innerHTML = `
     <div class="pagina">
-      <div class="marca pequena" aria-hidden="true">⇄</div>
+      <img class="marca pequena" src="icons/icon.svg" alt="" aria-hidden="true">
       <h1 class="centro">Ponte</h1>
       <p class="sub centro">Quem vai estudar? · Who's studying?</p>
       <ul class="lista-perfis">
