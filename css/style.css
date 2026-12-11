@@ -183,6 +183,8 @@ h3 { font-size: 1.02rem; }
 .retorno { min-height: 1.4em; font-size: .92rem; color: var(--suave); }
 .retorno.ok { color: var(--certo); }
 .retorno.aviso { color: var(--quase); }
+.retorno.erro { color: var(--errado); line-height: 1.5; }
+.palavra-errada { background: var(--errado-suave); color: var(--errado); font-weight: 700; text-decoration: underline wavy; border-radius: 4px; padding: 0 2px; }
 .placar { font-size: 2.6rem; font-weight: 800; margin: 0; color: var(--destaque); }
 .riscado { color: var(--errado) !important; }
 

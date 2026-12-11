@@ -2,7 +2,7 @@
 // Sem pontos nem "vidas": o aluno vê a frase certa e segue em frente.
 
 import { esc, embaralhar, sortear } from './util.js';
-import { corrigir, semelhanca } from './check.js';
+import { corrigir, semelhanca, conferirFala } from './check.js';
 import { tocar, ouvir, temMicrofone, parar, limparFrase, ICONE_SOM } from './speech.js';
 import { blocosDe } from './reader.js';
 
@@ -150,11 +150,16 @@ export function telaRepetir(par) {
       const retorno = corpo.querySelector('.retorno');
       ligarMicrofone(api, corpo.querySelector('[data-mic]'), (alternativas, erro) => {
         if (erro) { retorno.textContent = erro; retorno.className = 'retorno'; return; }
+        // Só conta como certo se a frase falada for exatamente a pedida (qualquer alternativa do reconhecedor).
         const alvoTexto = limparFrase(par[alvo]);
-        const melhor = alternativas.map((a) => ({ a, s: semelhanca(a, alvoTexto, alvo) })).sort((x, y) => y.s - x.s)[0];
-        const bom = melhor && melhor.s >= 0.75;
-        retorno.className = 'retorno ' + (bom ? 'ok' : 'aviso');
-        retorno.textContent = `${t('ouvimos', { t: melhor?.a ?? '' })} — ${bom ? t('muitoBem') : t('tenteDeNovo')}`;
+        const conferidas = alternativas.map((a) => ({ a, c: conferirFala(a, alvoTexto, alvo), s: semelhanca(a, alvoTexto, alvo) }));
+        const certa = conferidas.find((x) => x.c.certo);
+        const melhor = certa || conferidas.sort((x, y) => y.s - x.s)[0];
+        const pintar = (lista) => lista.map((w) => (w.ok ? esc(w.p) : `<mark class="palavra-errada">${esc(w.p)}</mark>`)).join(' ');
+        retorno.className = 'retorno ' + (certa ? 'ok' : 'erro');
+        retorno.innerHTML = certa
+          ? `${esc(t('ouvimos', { t: certa.a }))} — ${esc(t('muitoBem'))}`
+          : `<strong>✗ ${esc(t('falaErrada'))}</strong><br>${esc(t('voceDisse'))} “${pintar(melhor?.c.dito ?? [])}”<br>${esc(t('fraseCerta'))} “${pintar(melhor?.c.esperado ?? [])}”`;
       });
       api.botaoContinuar(mic ? t('continuar') : t('falei'));
       api.tocar(par[alvo], false, progresso);
@@ -245,12 +250,15 @@ export function telaEscrever(par, chave, ref) {
       ligarMicrofone(api, corpo.querySelector('[data-mic]'), (alternativas, erro) => {
         if (erro) { retorno.textContent = erro; return; }
         const alvoTexto = limparFrase(par[alvo]);
-        const melhor = alternativas.map((a) => ({ a, s: semelhanca(a, alvoTexto, alvo) })).sort((x, y) => y.s - x.s)[0];
-        if (melhor) { campo.value = melhor.a; verificar.disabled = false; }
+        const certa = alternativas.find((a) => conferirFala(a, alvoTexto, alvo).certo);
+        const melhor = certa ?? alternativas.map((a) => ({ a, s: semelhanca(a, alvoTexto, alvo) })).sort((x, y) => y.s - x.s)[0]?.a;
+        if (melhor) { campo.value = melhor; falado = melhor; verificar.disabled = false; }
       });
+      let falado = null; // texto que veio do microfone: falando, a frase tem que ser exata
       verificar.addEventListener('click', () => {
         campo.disabled = true;
         const c = corrigir(campo.value, limparFrase(par[alvo]), alvo);
+        if (falado !== null && campo.value === falado && c.resultado === 'quase') c.resultado = 'errado';
         api.responder(c.resultado !== 'errado', {
           chave, par, tipo: 'escrever', resposta: campo.value.trim(), ref,
           quase: c.resultado === 'quase', acentos: c.acentos

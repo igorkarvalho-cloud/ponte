@@ -89,3 +89,36 @@ export function corrigir(resposta, esperado, idioma) {
 export function blocos(frase) {
   return frase.replace(/[.!?…]+$/u, '').split(/\s+/).filter(Boolean);
 }
+
+/**
+ * Fala do aluno: certa só se for EXATAMENTE a frase pedida
+ * (ignora só maiúsculas, pontuação, acentos e formas curtas como "we're"/"we are", "tô"/"estou",
+ * que o reconhecimento de voz escreve de um jeito ou de outro).
+ * Retorna { certo, dito: [{p, ok}], esperado: [{p, ok}] } com as palavras marcadas
+ * (ok = false: palavra errada/a mais no que foi dito, ou que faltou na frase pedida).
+ */
+export function conferirFala(dito, esperado, idioma) {
+  const quebrar = (frase) => {
+    const palavras = String(frase ?? '').split(/\s+/).filter(Boolean);
+    const tokens = [];
+    palavras.forEach((p, i) => canonica(p, idioma).split(' ').filter(Boolean).forEach((tk) => tokens.push({ tk, i })));
+    return { palavras, tokens };
+  };
+  const a = quebrar(dito);
+  const b = quebrar(esperado);
+  // maior subsequência comum entre as palavras ditas e as pedidas
+  const n = a.tokens.length, m = b.tokens.length;
+  const L = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--)
+    L[i][j] = a.tokens[i].tk === b.tokens[j].tk ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  const okA = new Set(), okB = new Set();
+  for (let i = 0, j = 0; i < n && j < m;) {
+    if (a.tokens[i].tk === b.tokens[j].tk) { okA.add(i++); okB.add(j++); }
+    else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++;
+  }
+  const marcar = (lado, ok) => lado.palavras.map((p, w) => ({
+    p, ok: lado.tokens.every((t, k) => t.i !== w || ok.has(k))
+  }));
+  const certo = n > 0 && canonica(dito, idioma) === canonica(esperado, idioma);
+  return { certo, dito: marcar(a, okA), esperado: marcar(b, okB) };
+}
